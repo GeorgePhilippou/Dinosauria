@@ -1,9 +1,12 @@
 // Service worker for offline use. Strategy: precache the app shell, then
-// cache-as-you-browse everything else same-origin (stale-while-revalidate)
-// so the whole site becomes available offline simply by having visited it,
-// without hand-maintaining a file list that content updates would outdate.
+// cache-as-you-browse everything else same-origin so the whole site becomes
+// available offline simply by having visited it. Code (HTML, JS, CSS) is
+// network-first so a new deploy shows up on the next launch; per-genus data
+// stays stale-while-revalidate so a launch doesn't re-check 300+ files.
+// app-update.js (index.html) notices new deploys while the app stays open.
 
-const CACHE_VERSION = 'dinosauria-v6';
+const CACHE_VERSION = 'dinosauria-v7';
+const CODE = /\.(?:html?|m?js|css|webmanifest)$/i;
 const SHELL_URLS = [
   './',
   './index.html',
@@ -38,7 +41,9 @@ self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
       .then((keys) => Promise.all(
-        keys.filter((key) => key !== CACHE_VERSION).map((key) => caches.delete(key))
+        // Only Dinosauria's own caches: every app on georgephilippou.github.io
+        // shares one Cache Storage, so deleting the rest wipes other apps.
+        keys.filter((key) => key.startsWith('dinosauria-') && key !== CACHE_VERSION).map((key) => caches.delete(key))
       ))
       .then(() => self.clients.claim())
   );
@@ -50,7 +55,8 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
   if (url.origin === self.location.origin) {
-    event.respondWith(staleWhileRevalidate(request));
+    const isCode = request.mode === 'navigate' || url.pathname.endsWith('/') || CODE.test(url.pathname);
+    event.respondWith(isCode ? networkFirst(request) : staleWhileRevalidate(request));
   } else if (request.destination === 'image') {
     // Species and figure photos are hotlinked from Wikimedia Commons rather
     // than bundled. They're immutable once published, so once a photo has
@@ -90,6 +96,31 @@ async function staleWhileRevalidate(request) {
     statusText: 'Offline',
     headers: { 'Content-Type': 'text/plain' },
   });
+}
+
+async function networkFirst(request) {
+  const cache = await caches.open(CACHE_VERSION);
+  try {
+    // 'no-cache' revalidates with the server instead of trusting the HTTP
+    // cache. A navigation Request can't be re-issued with options, so fetch its URL.
+    const response = request.mode === 'navigate'
+      ? await fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' })
+      : await fetch(request, { cache: 'no-cache' });
+    if (response && response.ok) cache.put(request, response.clone());
+    return response;
+  } catch {
+    const cached = await cache.match(request) || await cache.match(request, { ignoreSearch: true });
+    if (cached) return cached;
+    if (request.mode === 'navigate') {
+      const shell = await cache.match('./index.html');
+      if (shell) return shell;
+    }
+    return new Response('Offline and not yet cached.', {
+      status: 503,
+      statusText: 'Offline',
+      headers: { 'Content-Type': 'text/plain' },
+    });
+  }
 }
 
 async function cacheFirstCrossOrigin(request) {
