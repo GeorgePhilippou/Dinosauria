@@ -38,7 +38,7 @@ tier: drafted
 
 ## Overview
 
-Masiakasaurus was a small predatory ceratosaurian theropod dinosaur that lived during the Late Cretaceous (Maastrichtian), approximately 72–66 million years ago, on the island of Madagascar. It reached about 1.8–2.1 metres in length and weighed around 20 kilograms. Most unusually, its front teeth projected forward rather than pointing straight down, a highly distinctive dentition unlike any other known theropod. The type species is Masiakasaurus knopfleri.
+Masiakasaurus was a small predatory ceratosaurian theropod dinosaur that lived during the Late Cretaceous (Maastrichtian), approximately 72–66 million years ago, on the island of Madagascar. Most unusually, its front teeth projected forward rather than pointing straight down, a highly distinctive dentition unlike any other known theropod. The type species is Masiakasaurus knopfleri.
 
 Named in 2001 by Scott Sampson, Matthew Carrano, and Catherine Forster, Masiakasaurus knopfleri honours musician Mark Knopfler of Dire Straits, whose music the field crew played during excavations. Masiakasaurus belongs to Noasauridae, a family of small ceratosaurian theropods found mainly in South America, its presence on Madagascar providing evidence for faunal connections between Gondwanan landmasses during the Late Cretaceous. Its procumbent front teeth suggest a specialised diet, possibly including fish, small vertebrates, or invertebrates.
 

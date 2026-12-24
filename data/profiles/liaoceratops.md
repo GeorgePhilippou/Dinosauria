@@ -45,7 +45,7 @@ tier: drafted
 
 ## Overview
 
-Liaoceratops was a small basal neoceratopsian dinosaur that lived during the Early Cretaceous, in what is now Liaoning Province, northeastern China. It was a diminutive animal, estimated at less than 1 metre in length, with a small frill and incipient horn-like structures that represent very early stages in the evolution of the elaborate head ornamentation seen in later ceratopsians. The type species is Liaoceratops yanzigouensis.
+Liaoceratops was a small basal neoceratopsian dinosaur that lived during the Early Cretaceous, in what is now Liaoning Province, northeastern China. It was a diminutive animal, with a small frill and incipient horn-like structures that represent very early stages in the evolution of the elaborate head ornamentation seen in later ceratopsians. The type species is Liaoceratops yanzigouensis.
 
 Described in 2002 by Xu Xing and colleagues, Liaoceratops is significant for illuminating the early evolutionary history of ceratopsian dinosaurs in Asia. The discovery of two nearly complete skulls provided unusually detailed anatomical information for such an early ceratopsian, and its characteristics suggest that the frill and horn-like features that define more derived ceratopsians began to evolve in Asia during the Early Cretaceous, long before the elaborately horned forms appeared in North America.
 

@@ -6,11 +6,10 @@ One JSON file per genus, named by its catalogue id (`tyrannosaurus.json`).
 sources a reader sees on a genus page come from
 [`data/profiles/<id>.md`](../profiles/README.md) — edit that to change a page.
 
-These JSON files still supply the catalogue card's period, age, description and
-facts (`review.record`), the review trail, and the evidence data used elsewhere
-on the site. Diet, size, mass and localities on the cards are taken from the
-profile file, which overrides the values here. A change of age or period must be
-made in both files.
+These JSON files still supply the catalogue card's description and facts
+(`review.record`), the review trail, and the evidence data used elsewhere on the
+site. Period, age, diet, size, mass and localities on the cards are taken from
+the profile file, which overrides the values here.
 
 After editing `review.record`, `data/genera-index.js` needs rebuilding; the
 `genera-index` GitHub Action does that automatically on push. Keep the JSON

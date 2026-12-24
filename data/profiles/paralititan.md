@@ -55,7 +55,7 @@ Ernst Stromer's original Bahariye specimens — including Spinosaurus, Carcharod
 
 Paralititan stromeri was described in 2001 by a team of American and Egyptian researchers. The genus name means 'tidal giant', reflecting the coastal mangrove environment in which its remains were found. The species name honours Ernst Stromer von Reichenbach, who conducted pioneering expeditions to the Bahariye Oasis in the early twentieth century and described Spinosaurus and other Cretaceous giants from Egypt.
 
-Known material includes a partial postcranial skeleton comprising vertebrae, a humerus, scapula, and limb elements. No skull material has been found. The humerus alone is one of the largest known from any dinosaur, and mass estimates based on it and comparisons with complete titanosaurs suggest a body mass potentially exceeding 50 tonnes, though this is uncertain. The remains were found preserved in ancient mangrove sediments.
+Known material includes a partial postcranial skeleton comprising vertebrae, a humerus, scapula, and limb elements. No skull material has been found. The humerus alone is one of the largest known from any dinosaur, pointing to a very heavy animal, although its mass is uncertain. The remains were found preserved in ancient mangrove sediments.
 
 Incomplete partial skeleton including large paired humeri, vertebrae and girdle elements.
 

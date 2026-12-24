@@ -47,13 +47,13 @@ tier: drafted
 
 ## Overview
 
-Chubutisaurus was a very large titanosauriform sauropod from the Early to mid-Cretaceous of Argentina, found in the Cerro Barcino Formation of Chubut Province. Size estimates range from about 18 metres (Paul, 2010) to 23 metres (Holtz, 2012), placing it among the larger sauropods of the Early Cretaceous. Its name means 'Chubut Province lizard', reflecting the Patagonian province where it was discovered.
+Chubutisaurus was a very large titanosauriform sauropod from the Early to mid-Cretaceous of Argentina, found in the Cerro Barcino Formation of Chubut Province. It was among the larger sauropods of the Early Cretaceous. Its name means 'Chubut Province lizard', reflecting the Patagonian province where it was discovered.
 
 Described by del Corro in 1974 and formally published in 1975, Chubutisaurus insignis is placed within Somphospondyli (the clade of titanosauriforms that includes titanosaurs and closely related groups). It had a more robust radius than its relative Venenosaurus, suggesting postcranial differences among titanosauriforms. As an Early Cretaceous Gondwanan titanosauriform, it contributes to understanding the early evolution of the lineage that would later include the largest terrestrial animals known.
 
 ## Anatomy & life
 
-Chubutisaurus was a large titanosauriform, with length estimates of 18–23 metres depending on the methodology applied. It was characterised by a more robust radius bone compared to some relatives, suggesting variation in forelimb construction among titanosauriforms. Without a complete skeleton, precise reconstructions remain approximate. Its placement in Somphospondyli is supported by pneumatised vertebrae and other derived features.
+Chubutisaurus was a large titanosauriform, though its length depends heavily on the method used to estimate it. It was characterised by a more robust radius bone compared to some relatives, suggesting variation in forelimb construction among titanosauriforms. Without a complete skeleton, precise reconstructions remain approximate. Its placement in Somphospondyli is supported by pneumatised vertebrae and other derived features.
 
 The Cerro Barcino Formation was deposited in a fluvial and lacustrine setting in Patagonia during the mid-Cretaceous. Patagonia was a hotspot of titanosaur diversity through the Cretaceous, and Chubutisaurus is one of the earlier representatives of this lineage from the region. The fauna of the Cerro Barcino Formation also includes other dinosaurs and reptiles that illuminate the evolution of South American ecosystems.
 

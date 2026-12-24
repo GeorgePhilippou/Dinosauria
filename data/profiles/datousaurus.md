@@ -50,7 +50,7 @@ tier: drafted
 
 ## Overview
 
-Datousaurus was a large sauropod dinosaur from the Middle Jurassic of Sichuan Province, China, approximately 170 million years ago (Bajocian to Callovian), found in the Shaximiao Formation. Reaching about 15 metres in length, it was a quadrupedal herbivore with a moderately long neck and a relatively large, massive skull compared to other contemporaneous Chinese sauropods. Its name means 'Datou lizard', with 'datou' (大头) meaning 'big head' in Chinese.
+Datousaurus was a large sauropod dinosaur from the Middle Jurassic of Sichuan Province, China, approximately 170 million years ago (Bajocian to Callovian), found in the Shaximiao Formation. It was a quadrupedal herbivore with a moderately long neck and a relatively large, massive skull compared with other contemporaneous Chinese sauropods. Its name means 'Datou lizard', with 'datou' (大头) meaning 'big head' in Chinese.
 
 Named by Dong Zhiming and Tang Zilu in 1984, Datousaurus bashanensis is placed as a basal eusauropod without a confirmed family assignment. It shared the Shaximiao Formation ecosystem with Shunosaurus, Omeisaurus, and Huayangosaurus, forming part of the diverse Middle Jurassic dinosaur community of the Sichuan Basin that has been extensively studied since the late 20th century.
 

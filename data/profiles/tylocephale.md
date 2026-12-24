@@ -43,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Tylocephale ('swelling head') was a small pachycephalosaurid dinosaur from the Late Cretaceous of Mongolia, living approximately 75–72 million years ago during the Campanian stage. It reached about 1.4 metres in length and was a bipedal herbivore or omnivore. The type and only species, Tylocephale gilmorei, is known from a partial skull including the mandible, discovered in the Barun Goyot Formation of the Gobi Desert.
+Tylocephale ('swelling head') was a small pachycephalosaurid dinosaur from the Late Cretaceous of Mongolia, living approximately 75–72 million years ago during the Campanian stage. It was a bipedal herbivore or omnivore. The type and only species, Tylocephale gilmorei, is known from a partial skull including the mandible, discovered in the Barun Goyot Formation of the Gobi Desert.
 
 Tylocephale is notable for possessing one of the tallest domes among Mongolian pachycephalosaurs, which is reflected in its name. Named by Maryańska and Osmólska in 1974, it contributes to understanding the diversity of pachycephalosaurid dinosaurs in Asia during the Campanian and provides comparative data for evaluating the use of the dome in social behaviour.
 
@@ -62,7 +62,7 @@ Single partial skull and lower jaw.
 
 ## Where it lived
 
-The Barun Goyot Formation represents a semi-arid dune and interdune environment in Late Cretaceous central Asia. Tylocephale would have been a small to medium-sized herbivore or omnivore within this ecosystem, potentially consuming seeds, insects, and plant material. Its modest size of around 1.4 metres suggests it occupied a different niche from larger contemporaneous herbivores such as protoceratopsids.
+The Barun Goyot Formation represents a semi-arid dune and interdune environment in Late Cretaceous central Asia. Tylocephale would have been a small to medium-sized herbivore or omnivore within this ecosystem, potentially consuming seeds, insects, and plant material. Its modest size suggests it occupied a different niche from larger contemporaneous herbivores such as protoceratopsids.
 
 The Gobi Desert formation from which Tylocephale gilmorei was recovered.
 

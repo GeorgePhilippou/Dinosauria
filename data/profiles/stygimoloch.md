@@ -54,7 +54,7 @@ tier: drafted
 
 ## Overview
 
-Stygimoloch (meaning 'Styx demon') was a pachycephalosaurid dinosaur from the Late Cretaceous Hell Creek Formation of the western USA, living approximately 67–66 million years ago — right up to the end-Cretaceous mass extinction. Estimated at roughly 3 metres in length, it is distinguished by an array of prominent spikes and horns around the skull margin, combined with a moderately domed skull roof. Most current researchers consider Stygimoloch spinifer to represent a juvenile growth stage of the much larger Pachycephalosaurus wyomingensis rather than a distinct genus.
+Stygimoloch (meaning 'Styx demon') was a pachycephalosaurid dinosaur from the Late Cretaceous Hell Creek Formation of the western USA, living approximately 67–66 million years ago — right up to the end-Cretaceous mass extinction. It is distinguished by an array of prominent spikes and horns around the skull margin, combined with a moderately domed skull roof. Most current researchers consider Stygimoloch spinifer to represent a juvenile growth stage of the much larger Pachycephalosaurus wyomingensis rather than a distinct genus.
 
 Named by Galton and Sues in 1983, Stygimoloch had a relatively brief formal existence as a separate genus. The ontogenetic synonymy hypothesis, developed by Horner and Goodwin in 2009, proposes that the distinctive spiky morphology of Stygimoloch and the flat-headed Dracorex hogwartsia represent successively younger growth stages of Pachycephalosaurus. Under this model, the skull dome grows and the marginal spikes become proportionally smaller as the animal matures. This interpretation, while widely accepted, is still debated by some researchers.
 

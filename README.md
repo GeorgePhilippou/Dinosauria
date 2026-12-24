@@ -47,7 +47,7 @@ No build step and no dependencies. Genus content is fetched per file at runtime,
 
 Every genus page is rendered from one Markdown file in [`data/profiles/`](data/profiles/) — for example [`data/profiles/tyrannosaurus.md`](data/profiles/tyrannosaurus.md). Edit it (on GitHub, the pencil icon on the file page) to change what readers see; [`data/profiles/README.md`](data/profiles/README.md) documents the fields and house style.
 
-On push, the `genera-index` GitHub Action rebuilds `data/genera-index.js`, which copies each profile's diet, size, mass and localities into the catalogue so cards and profile pages agree. The catalogue's period, age, description and facts still come from the `review.record` block in [`data/genera/`](data/genera/) (see [its README](data/genera/README.md)), so a change of age or period must be made in both files.
+On push, the `genera-index` GitHub Action rebuilds `data/genera-index.js`, which copies each profile's period, age, diet, size, mass and localities into the catalogue so cards and profile pages agree. The catalogue's description and facts list still come from the `review.record` block in [`data/genera/`](data/genera/) (see [its README](data/genera/README.md)).
 
 The site also installs a service worker for offline use, which serves the copy it has and refreshes in the background — so after an edit, reload twice (or hard-refresh) to see it.
 

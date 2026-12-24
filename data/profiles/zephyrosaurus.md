@@ -42,7 +42,7 @@ tier: drafted
 
 ## Overview
 
-Zephyrosaurus ('west wind lizard') was a small orodromine ornithischian dinosaur from the Early Cretaceous of North America. It reached about 1.8 metres in length and was a lightly built, bipedal herbivore. The type and only species, Zephyrosaurus schaffi, is based on a partial skull and postcranial fragments discovered in the Cloverly Formation of Carbon County, Montana.
+Zephyrosaurus ('west wind lizard') was a small orodromine ornithischian dinosaur from the Early Cretaceous of North America. It was a lightly built, bipedal herbivore. The type and only species, Zephyrosaurus schaffi, is based on a partial skull and postcranial fragments discovered in the Cloverly Formation of Carbon County, Montana.
 
 Named by Hans-Dieter Sues in 1980, Zephyrosaurus is placed within Orodrominae, a group of small to medium ornithischians within or close to the base of Ornithopoda. Its skull material, though fragmentary, shows features comparable to other small ornithopods of the Early Cretaceous, and tentatively referred tracks from Maryland and Virginia suggest a potentially wider range. The genus is named for the Greek god of the west wind, Zephyrus.
 
@@ -52,7 +52,7 @@ The known skull material of Zephyrosaurus includes portions of the premaxilla, m
 
 Zephyrosaurus has been placed within Orodrominae, a group of small ornithopods that also includes Orodromeus makelai from Montana and Oryctodromeus cubicularis, a burrowing ornithischian. Orodrominids were a distinctive Early Cretaceous radiation of small North American herbivores that occupied a niche somewhat different from larger ornithopods, likely browsing on ground-level vegetation in floodplain environments.
 
-Zephyrosaurus shared the Cloverly Formation environment with the large ornithopod Tenontosaurus and the predatory dromaeosaurid Deinonychus. As a small herbivore, it likely occupied a different niche from Tenontosaurus, perhaps feeding on different vegetation or in different microhabitats. Its modest size of about 1.8 metres would have made it vulnerable to predation from Deinonychus.
+Zephyrosaurus shared the Cloverly Formation environment with the large ornithopod Tenontosaurus and the predatory dromaeosaurid Deinonychus. As a small herbivore, it likely occupied a different niche from Tenontosaurus, perhaps feeding on different vegetation or in different microhabitats. Its small size would have made it vulnerable to predation from Deinonychus.
 
 ## Fossil record
 

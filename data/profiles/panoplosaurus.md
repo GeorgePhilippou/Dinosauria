@@ -50,7 +50,7 @@ tier: drafted
 
 ## Overview
 
-Panoplosaurus (meaning 'fully-armoured lizard') was a nodosaurid ankylosaur from the Late Cretaceous (middle Campanian, approximately 76–75 million years ago) of Alberta, Canada, with some material tentatively recorded from Montana and Texas. It was approximately 5–7 metres long and weighed around 1,600 kg, a quadrupedal herbivore covered in bony osteoderms, scutes and plates. Its skull was short-snouted with a domed surface and bony plates directly covering the cheeks. Fossils come primarily from the Dinosaur Park Formation.
+Panoplosaurus (meaning 'fully-armoured lizard') was a nodosaurid ankylosaur from the Late Cretaceous (middle Campanian, approximately 76–75 million years ago) of Alberta, Canada, with some material tentatively recorded from Montana and Texas. It was a quadrupedal herbivore covered in bony osteoderms, scutes and plates. Its skull was short-snouted with a domed surface and bony plates directly covering the cheeks. Fossils come primarily from the Dinosaur Park Formation.
 
 Named by Lawrence Lambe in 1919, Panoplosaurus mirus has had a complex synonymy history; at times it was considered conspecific with Edmontonia, and some specimens originally referred to Panoplosaurus have been reidentified. It is distinguished from Edmontonia by features including a fused shoulder blade, lumpy skull osteoderms, and regularly shaped neck and body plates lacking prominent spines. It is an important taxon for understanding the diversity of North American nodosaurids.
 
@@ -60,7 +60,7 @@ Panoplosaurus had one of the most extensive armour systems among nodosaurids. Th
 
 For much of the twentieth century, material referred to Panoplosaurus was considered synonymous with or closely related to Edmontonia. More recent analyses treating Panoplosaurus as a valid taxon distinct from Edmontonia are based on differences in skull osteoderm texture, shoulder anatomy and plate morphology.
 
-In the Dinosaur Park Formation ecosystem, Panoplosaurus was one of several large armoured herbivores coexisting with hadrosaurs, ceratopsians and large theropods such as Gorgosaurus. Its extensive passive armour would have been effective against attacks from such predators. Body mass estimates around 1,600 kg indicate it was a substantial animal despite its relatively modest length.
+In the Dinosaur Park Formation ecosystem, Panoplosaurus was one of several large armoured herbivores coexisting with hadrosaurs, ceratopsians and large theropods such as Gorgosaurus. Its extensive passive armour would have been effective against attacks from such predators.
 
 ## Fossil record
 

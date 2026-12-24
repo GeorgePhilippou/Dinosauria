@@ -45,13 +45,13 @@ tier: drafted
 
 ## Overview
 
-Saurophaganax (meaning 'king of the lizard eaters') was one of the largest predatory dinosaurs of the Late Jurassic, reaching an estimated 12 metres in length. It lived approximately 152–143 million years ago (Kimmeridgian–Tithonian) in what is now Oklahoma, USA, and is known from fragmentary but distinctive material from the Morrison Formation. Named by Daniel Chure in 1995–1996, it is classified within Allosauridae alongside the better-known Allosaurus.
+Saurophaganax (meaning 'king of the lizard eaters') was one of the largest predatory dinosaurs of the Late Jurassic. It lived approximately 152–143 million years ago (Kimmeridgian–Tithonian) in what is now Oklahoma, USA, and is known from fragmentary but distinctive material from the Morrison Formation. Named by Daniel Chure in 1995–1996, it is classified within Allosauridae alongside the better-known Allosaurus.
 
 Saurophaganax is scientifically significant as a possible contender for the largest known allosaurid theropod and for documenting allosaurid diversity within the Morrison Formation ecosystem. Some researchers have debated whether it should be considered a very large species of Allosaurus (A. maximus) or a distinct genus; current consensus generally treats it as a separate genus, Saurophaganax maximus. Its size makes it a possible apex predator even within the predator-rich Morrison Formation.
 
 ## Anatomy & life
 
-Saurophaganax is estimated at 10.5–12 metres in length, making it comparable to or slightly larger than most Allosaurus specimens. Some palaeontologists have retained it as Allosaurus maximus rather than a separate genus; the debate hinges on whether the distinguishing features (particularly neural spine morphology) are sufficient for generic separation or merely represent large-body-size variation within Allosaurus.
+Saurophaganax appears to have been comparable to or slightly larger than most Allosaurus specimens. Some palaeontologists have retained it as Allosaurus maximus rather than a separate genus; the debate hinges on whether the distinguishing features (particularly neural spine morphology) are sufficient for generic separation or merely represent large-body-size variation within Allosaurus.
 
 The Morrison Formation of the western United States preserves one of the most diverse large-theropod assemblages of any Jurassic ecosystem, including Allosaurus, Torvosaurus, Ceratosaurus, and Marshosaurus. Saurophaganax, if valid as a distinct taxon, would represent the largest of these predators, capable of taking very large sauropod prey.
 

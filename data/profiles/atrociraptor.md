@@ -37,7 +37,7 @@ tier: drafted
 
 ## Overview
 
-Atrociraptor marshalli was a small dromaeosaurid theropod dinosaur from the Late Cretaceous of Alberta, Canada, living approximately 69 million years ago during the Maastrichtian stage. Estimated at about 2 metres in length, it is known only from fragments of the front portion of the jaws and some teeth, all recovered from the Horseshoe Canyon Formation. Its name means 'savage robber', reflecting its inferred predatory lifestyle.
+Atrociraptor marshalli was a small dromaeosaurid theropod dinosaur from the Late Cretaceous of Alberta, Canada, living approximately 69 million years ago during the Maastrichtian stage. It is known only from fragments of the front portion of the jaws and some teeth, all recovered from the Horseshoe Canyon Formation. Its name means 'savage robber', reflecting its inferred predatory lifestyle.
 
 Named by Currie and Varricchio in 2004, Atrociraptor is classified within Saurornitholestinae of the family Dromaeosauridae and is notable for its unusually short, deep snout, which differs markedly from the low, elongate skulls typical of most dromaeosaurids. Despite the scarcity of material, the distinctive skull shape suggests Atrociraptor occupied a distinct ecological niche among the dromaeosaurids of Late Cretaceous Alberta.
 

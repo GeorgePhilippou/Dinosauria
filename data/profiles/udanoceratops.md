@@ -51,7 +51,7 @@ Named by Kurzanov in 1992, Udanoceratops tschizhovi is scientifically interestin
 
 One of the most notable features of Udanoceratops is its very poorly developed or entirely absent head frill, despite being a member of Ceratopsia, the group most famous for elaborate frills and horns. This suggests that frill elaboration was not a universal trend in Ceratopsia, and that different lineages evolved varying degrees of cranial ornamentation. Udanoceratops may have relied on other means of display or species recognition.
 
-Udanoceratops appears to have been relatively large for a non-ceratopsid neoceratopsian, potentially reaching 3–4 metres in length, though the incomplete material makes precise estimates uncertain. Its body plan would have been broadly similar to Protoceratops — a stocky, quadrupedal herbivore with a parrot-like beak for cropping vegetation — but substantially larger.
+Udanoceratops appears to have been relatively large for a non-ceratopsid neoceratopsian, though the incomplete material makes its size uncertain. Its body plan would have been broadly similar to Protoceratops — a stocky, quadrupedal herbivore with a parrot-like beak for cropping vegetation — but substantially larger.
 
 The Campanian of Mongolia is remarkably rich in ceratopsian dinosaurs, including the abundant Protoceratops andrewsi and the horned Magnirostris and Turanoceratops from Central Asia. Udanoceratops adds to this diversity by representing a large-bodied form with unusual cranial proportions. Understanding the relationships among these Asian taxa is important for reconstructing the origin and dispersal of ceratopsians into North America.
 

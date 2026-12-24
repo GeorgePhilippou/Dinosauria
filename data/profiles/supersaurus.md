@@ -50,7 +50,7 @@ The discovery of Supersaurus demonstrated that diplodocids could reach even larg
 
 ## Anatomy & life
 
-Scaling from the complete "Jimbo" specimen suggests a length of 33–34 m and a mass of 35–40 tonnes. This places Supersaurus among the longest terrestrial animals ever, though the more massive titanosaurs (Patagotitan, Argentinosaurus) may have been heavier. The elongation is primarily in the tail and neck rather than the torso.
+Scaling from the more complete "Jimbo" specimen indicates an exceptionally long animal. This places Supersaurus among the longest terrestrial animals ever, though the more massive titanosaurs (Patagotitan, Argentinosaurus) may have been heavier. The elongation is primarily in the tail and neck rather than the torso.
 
 As a diplodocid, Supersaurus would have been a horizontal low-browser like Diplodocus, sweeping through ground-level vegetation with its peg-like front teeth. At 33+ metres, its tail alone would have been a formidable defensive weapon against theropods. Its enormous size would have given it resistance to attack by all but the largest Morrison predators.
 

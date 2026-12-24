@@ -8,7 +8,7 @@ period: Late Cretaceous
 age_ma: [71, 68]
 age_note: early Maastrichtian, about 71-68 million years ago
 length_m: 10
-mass_kg: null
+mass_kg: 6400
 diet: Omnivore
 found_in: [Mongolia]
 fossil_record: 3

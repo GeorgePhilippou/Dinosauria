@@ -51,7 +51,7 @@ tier: drafted
 
 ## Overview
 
-Pelorosaurus (meaning 'monstrous lizard') was a large titanosauriform sauropod from the Early Cretaceous of England, UK, and possibly France. Fossils assigned to Pelorosaurus include material from the Wealden Group and Lower Greensand of southern England. Estimated at up to approximately 24–25 metres in length, it was one of the largest dinosaurs known from the Early Cretaceous of Europe. It was a quadrupedal herbivore.
+Pelorosaurus (meaning 'monstrous lizard') was a large titanosauriform sauropod from the Early Cretaceous of England, UK, and possibly France. Fossils assigned to Pelorosaurus include material from the Wealden Group and Lower Greensand of southern England. It was one of the larger dinosaurs known from the Early Cretaceous of Europe. It was a quadrupedal herbivore.
 
 Named by Gideon Mantell in 1850, Pelorosaurus is one of the earliest-named sauropods and has a notoriously complex taxonomic history: numerous species from England and other countries were assigned to the genus over more than a century, most of which have since been reassigned or declared nomina dubia. The first-named species, P. conybeari, is now considered a junior synonym of Cetiosaurus brevis. The genus is placed within Titanosauriformes (PBDB and NHM both confirm this). Despite the nomenclatural confusion, 'Pelorosaurus' material remains scientifically important as among the earliest evidence for large-bodied titanosauriforms in western Europe.
 

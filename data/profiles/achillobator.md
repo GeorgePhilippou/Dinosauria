@@ -39,7 +39,7 @@ tier: basic
 
 ## Overview
 
-Achillobator was a large dromaeosaurid from the Late Cretaceous of Mongolia, known from the Baynshire Formation. At roughly five metres long in the NHM dataset, it was far larger than the small bird-like dromaeosaurs often used to represent the group.
+Achillobator was a large dromaeosaurid from the Late Cretaceous of Mongolia, known from the Baynshire Formation. It was far larger than the small bird-like dromaeosaurs often used to represent the group.
 
 The genus is important because it shows that dromaeosaurids were not just small agile predators: some lineages produced robust, large-bodied hunters. PBDB records a single sampled occurrence from Dornogov, so its abundance and precise ecological role remain uncertain.
 

@@ -47,13 +47,13 @@ tier: drafted
 
 ## Overview
 
-Bambiraptor was a small dromaeosaurid theropod dinosaur that lived during the Late Cretaceous period, in what is now Montana, USA. Reaching about 1 metre in length as a known specimen, it was a swift, bird-like predator equipped with sickle-shaped claws typical of the dromaeosaurid family. Its fossils were recovered from the Two Medicine Formation and described in 2000 by Burnham and colleagues.
+Bambiraptor was a small dromaeosaurid theropod dinosaur that lived during the Late Cretaceous period, in what is now Montana, USA. It was a swift, bird-like predator equipped with the sickle-shaped claws typical of the dromaeosaurid family. Its fossils were recovered from the Two Medicine Formation and described in 2000 by Burnham and colleagues.
 
 Bambiraptor is scientifically significant for its remarkably bird-like skeleton, which contributed to debates on theropod-bird relationships. The holotype is a juvenile, raising questions about whether it represents a distinct genus or a young individual of Saurornitholestes; some researchers have suggested the specimen may even be a chimera. The genus was named after the Disney character Bambi, reflecting the specimen's small, young appearance, and its study at major US universities underscored early 21st-century interest in avian origins among dromaeosaurids.
 
 ## Anatomy & life
 
-The known specimen is less than 1 metre long, but this appears to be a juvenile individual, so adult size is uncertain. Like other dromaeosaurids, Bambiraptor likely possessed a rigid tail, raptorial hind claws, and grasping forelimbs. Its proportionally large brain case and wrist anatomy have been cited as evidence for close evolutionary ties between dromaeosaurids and birds.
+The known specimen appears to be a juvenile, so adult size is uncertain. Like other dromaeosaurids, Bambiraptor likely possessed a rigid tail, raptorial hind claws, and grasping forelimbs. Its proportionally large brain case and wrist anatomy have been cited as evidence for close evolutionary ties between dromaeosaurids and birds.
 
 ## Fossil record
 

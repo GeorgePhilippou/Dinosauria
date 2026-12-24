@@ -42,7 +42,7 @@ tier: drafted
 
 ## Overview
 
-Bellusaurus was a small-to-medium sauropod from the Middle to Late Jurassic of China, found in the Shishugou Formation of Xinjiang. Its name means 'fine lizard', and it reached an estimated 5 metres in length. Notably, the known specimens represent juvenile or subadult individuals, as indicated by the unfused bone joints in the recovered material.
+Bellusaurus was a small-to-medium sauropod from the Middle to Late Jurassic of China, found in the Shishugou Formation of Xinjiang. Its name means 'fine lizard'. Notably, the known specimens represent juvenile or subadult individuals, as indicated by the unfused bone joints in the recovered material.
 
 Named in 1990 by Dong Zhiming, Bellusaurus is significant because it is represented by at least 17 partial skeletons, likely forming a juvenile assemblage that may reflect herd behaviour or a mass-death event. Its phylogenetic position has been debated; it has been placed within Mamenchisauridae or as a macronarian, though the juvenile nature of the material complicates analysis. The gregarious lifestyle implied by the bone bed is of considerable palaeoecological interest.
 

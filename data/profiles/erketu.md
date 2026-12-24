@@ -55,7 +55,7 @@ tier: drafted
 
 ## Overview
 
-Erketu (named after Tengri, a Mongolian creator-god) was a long-necked sauropod dinosaur from the Cretaceous of Mongolia and possibly China, estimated at around 15 metres in length. Known from articulated cervical vertebrae (neck bones), a sternal plate (breastbone), and an articulated lower leg, Erketu is placed within Euhelopodidae, a family of titanosauriform sauropods from Asia. Its most distinctive feature appears to be an extremely elongated neck, with individual neck vertebrae proportionally longer than those of most other sauropods.
+Erketu (named after Tengri, a Mongolian creator-god) was a long-necked sauropod dinosaur from the Cretaceous of Mongolia and possibly China. Known from articulated cervical vertebrae (neck bones), a sternal plate (breastbone), and an articulated lower leg, Erketu is placed within Euhelopodidae, a family of titanosauriform sauropods from Asia. Its most distinctive feature appears to be an extremely elongated neck, with individual neck vertebrae proportionally longer than those of most other sauropods.
 
 Erketu ellisoni was described by Ksepka and Norell in 2006, based on material from the Baynshire Formation of Dornogov Province, Mongolia. A second occurrence is recorded from the Wangshi Formation of Shandong, China. The unusual neck proportions of Erketu, if correctly attributed, would make it one of the most extremely long-necked sauropods known, exceeding even Mamenchisaurus in relative neck length — though interpretations depend on specimen completeness.
 
@@ -65,7 +65,7 @@ The cervical vertebrae of Erketu are proportionally very long relative to their 
 
 Euhelopodidae is a family of Asian titanosauriforms that includes Euhelopus from China and possibly Erketu from Mongolia. These sauropods are characterised by long necks and robust bodies, and they represent an important part of the Cretaceous Asian sauropod fauna. The family's relationships within Titanosauriformes remain debated.
 
-The known material of Erketu is limited, which restricts confident reconstruction of the whole animal. Estimates of total body length (~15 m, per NHM) rely partly on comparison with better-known relatives. Future discoveries of more complete Erketu material would significantly improve understanding of this unusual long-necked sauropod.
+The known material of Erketu is limited, which restricts confident reconstruction of the whole animal. Future discoveries of more complete Erketu material would significantly improve understanding of this unusual long-necked sauropod.
 
 ## Fossil record
 

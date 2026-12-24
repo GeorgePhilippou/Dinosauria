@@ -42,7 +42,7 @@ tier: drafted
 
 ## Overview
 
-Marshosaurus was a medium-sized carnivorous theropod dinosaur that lived during the Late Jurassic (Kimmeridgian to Tithonian), approximately 155–148 million years ago, in what is now Utah and Colorado, USA. It was a moderately built predator estimated at around 4–5 metres in length, living alongside many of the famous dinosaurs of the Morrison Formation including Allosaurus, Stegosaurus, and large sauropods. The type species is Marshosaurus bicentesimus.
+Marshosaurus was a medium-sized carnivorous theropod dinosaur that lived during the Late Jurassic (Kimmeridgian to Tithonian), approximately 155–148 million years ago, in what is now Utah and Colorado, USA. It was a moderately built predator, living alongside many of the famous dinosaurs of the Morrison Formation including Allosaurus, Stegosaurus and large sauropods. The type species is Marshosaurus bicentesimus.
 
 Named in 1976 by James Madsen in commemoration of the United States Bicentennial celebration, Marshosaurus is known from partial skull and postcranial material recovered from the Cleveland-Lloyd Dinosaur Quarry in Utah. Its classification has been debated, with it placed at various times within Megalosauria and later within Tetanurae. Its fragmentary material limits detailed interpretation, but it contributes to our understanding of the diversity of medium-sized predators that coexisted with the dominant Allosaurus in the Morrison ecosystem.
 

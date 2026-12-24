@@ -48,7 +48,7 @@ tier: drafted
 
 ## Overview
 
-Dromiceiomimus (meaning 'emu mimic') was a medium-sized ornithomimosaurian theropod from the Late Cretaceous of Alberta, Canada, living approximately 74–70 million years ago. Estimated at around 3.5 metres in length and about 100 kilograms, it superficially resembled a modern ostrich or emu, with long hindlimbs, a lightly built body, and a toothless beak. It is currently regarded as a nomen dubium by many researchers, meaning the material attributed to it is no longer considered to reliably diagnose a species distinct from other ornithomimids.
+Dromiceiomimus (meaning 'emu mimic') was a medium-sized ornithomimosaurian theropod from the Late Cretaceous of Alberta, Canada, living approximately 74–70 million years ago. It superficially resembled a modern ostrich or emu, with long hindlimbs, a lightly built body and a toothless beak. It is currently regarded as a nomen dubium by many researchers, meaning the material attributed to it is no longer considered to reliably diagnose a species distinct from other ornithomimids.
 
 Dromiceiomimus brevitertius was named by Dale Russell in 1972 from the Horseshoe Canyon Formation of Alberta. Questions about its validity stem from difficulties in separating it from Ornithomimus based on available skeletal material. The taxon illustrates broader challenges in ornithomimid taxonomy, where multiple closely related species in the same formation can be difficult to distinguish without multiple well-preserved specimens.
 

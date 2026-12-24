@@ -49,7 +49,7 @@ tier: drafted
 
 ## Overview
 
-Antarctosaurus wichmannianus was a large titanosaurian sauropod from the Late Cretaceous of South America, described by Friedrich von Huene in 1929. Despite its name — which means 'non-northern lizard', not 'Antarctic lizard' — it lived in what is now Argentina, with additional referred material from Brazil, India, and Uruguay. Estimated at approximately 18 metres in length, it inhabited floodplain environments of the Neuquén Basin during the Coniacian to Campanian stages.
+Antarctosaurus wichmannianus was a large titanosaurian sauropod from the Late Cretaceous of South America, described by Friedrich von Huene in 1929. Despite its name — which means 'non-northern lizard', not 'Antarctic lizard' — it lived in what is now Argentina, with additional referred material from Brazil, India, and Uruguay. It inhabited floodplain environments of the Neuquén Basin during the Coniacian to Campanian stages.
 
 Von Huene also named a second species, Antarctosaurus giganteus, based on enormous femora that if correctly attributed would make it one of the largest land animals ever known. However, many subsequently named species of Antarctosaurus have been considered dubious or have been transferred to other genera. The taxonomy of the genus remains unsettled, and the type species alone is considered reliable.
 

@@ -43,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Proceratosaurus (meaning 'before Ceratosaurus') was a medium-sized carnivorous theropod from the Middle Jurassic of England, living approximately 168–165 million years ago. Named by Arthur Smith Woodward in 1910, it is estimated to have reached about 4.1 metres in length and is known only from a single partial skull found in Gloucestershire, England, from the White Limestone / Great Oolite Formation. It bore a prominent nasal crest.
+Proceratosaurus (meaning 'before Ceratosaurus') was a medium-sized carnivorous theropod from the Middle Jurassic of England, living approximately 168–165 million years ago. Named by Arthur Smith Woodward in 1910, it is known only from a single partial skull found in Gloucestershire, England, from the White Limestone / Great Oolite Formation. It bore a prominent nasal crest.
 
 Proceratosaurus is now recognised as an early tyrannosauroid rather than a ceratosaur (the name was given before the skull's affinity was understood). Together with related genera such as Guanlong and Kileskus, it defines the family Proceratosauridae, an early radiation of crested tyrannosauroids. This discovery significantly extended the temporal and geographic range of the tyrannosauroid lineage back into the Middle Jurassic.
 
@@ -53,7 +53,7 @@ Proceratosaurus was reclassified as a basal tyrannosauroid following work by Rau
 
 The skull bears a prominent crest over the nasal bones, which may have served a display function or aided in species recognition. Crests appear independently across several theropod lineages, suggesting convergent evolution of display structures in dinosaurs.
 
-Because only the skull is known, full body reconstructions of Proceratosaurus are necessarily speculative and are informed by comparison with better-known relatives like Guanlong. Its overall size estimate of roughly 4 metres should be treated as approximate.
+Because only the skull is known, full body reconstructions of Proceratosaurus are necessarily speculative and are informed by comparison with better-known relatives like Guanlong.
 
 ## Fossil record
 

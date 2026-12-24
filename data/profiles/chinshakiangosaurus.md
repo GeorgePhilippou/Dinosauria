@@ -42,13 +42,13 @@ tier: drafted
 
 ## Overview
 
-Chinshakiangosaurus was an early sauropod dinosaur from the Early Jurassic of Yunnan Province, China, found in the Fengjiahe Formation. Estimated at 11 to perhaps 13 metres in length, it is one of the earliest large sauropods from China. Its name means 'Chinshakiang lizard', after the local name for the Jinsha River (Chinsha River) in Yunnan.
+Chinshakiangosaurus was an early sauropod dinosaur from the Early Jurassic of Yunnan Province, China, found in the Fengjiahe Formation. It is one of the earliest large sauropods from China. Its name means 'Chinshakiang lizard', after the local name for the Jinsha River (Chinsha River) in Yunnan.
 
 Described by Yeh in 1975, Chinshakiangosaurus zhongheensis is known only from fragmentary skeletal material, making its phylogenetic placement uncertain—it is currently placed as a basal sauropod with no family assignment. The fragmentary nature of the specimen means its relationships within early Sauropoda remain unresolved, but its Early Jurassic age makes it relevant to understanding the initial diversification of sauropods from sauropodomorph ancestors.
 
 ## Anatomy & life
 
-Chinshakiangosaurus is known only from a fragmentary skeleton, and size estimates range from about 11 metres (the NHM estimate) to possibly 13 metres. Without complete limb bones or vertebral columns, these estimates carry significant uncertainty. The limited available material has prevented confident assignment to any sauropod family.
+Chinshakiangosaurus is known only from a fragmentary skeleton, so its size is poorly constrained. Without complete limb bones or vertebral columns, these estimates carry significant uncertainty. The limited available material has prevented confident assignment to any sauropod family.
 
 The Early Jurassic of Yunnan is an important window into the early evolution of sauropods. The Fengjiahe and adjacent formations have yielded several early sauropods and sauropodomorphs, including the better-known Lufengosaurus. Chinshakiangosaurus, if its estimated size is accurate, was already a large animal at this early stage of sauropod evolution, consistent with the rapid size increase seen across early sauropodomorphs.
 

@@ -1,7 +1,8 @@
 // Build data/genera-index.js from data/genera/*.json and data/profiles/*.md.
 //
 // The profile's front matter is what readers see on the profile page, so the
-// quick facts the catalogue also shows (diet, size, mass, localities) are taken
+// quick facts the catalogue also shows (period, age, diet, size, mass,
+// localities) are taken
 // from it. Otherwise a card and its own profile can disagree.
 //
 // The catalogue grid needs each genus's reviewed record fields (period, age,
@@ -25,12 +26,25 @@ const yaml = sandbox.jsyaml || sandbox.window.jsyaml;
 // Catalogue field -> profile front-matter key.
 const FROM_PROFILE = { diet: 'diet', length: 'length_m', massKg: 'mass_kg', found: 'found_in' };
 
+// The site reads every number out of this string, so an age_note is used only
+// if its numbers, when it has any, are the ones in age_ma.
+function ageText({ age_ma: age, age_note: note }) {
+  if (!age) return note || 'exact stage and numerical age unresolved';
+  const range = age[0] === age[1] ? `about ${age[0]}` : `about ${age[0]}–${age[1]}`;
+  const numbers = String(note || '').match(/\d+(?:\.\d+)?/g)?.map(Number) || [];
+  if (!numbers.length) return `${note ? `${note}, ` : ''}${range} million years ago`;
+  const agrees = Math.max(...numbers) === Math.max(...age) && Math.min(...numbers) === Math.min(...age);
+  return agrees ? note : `${range} million years ago`;
+}
+
 function profileFacts(id) {
   const match = readFileSync(join('data/profiles', `${id}.md`), 'utf8').match(/^---\n([\s\S]*?)\n---/);
   if (!match) throw new Error(`data/profiles/${id}.md: missing front matter`);
   const facts = yaml.load(match[1]);
   const out = {};
   for (const [field, key] of Object.entries(FROM_PROFILE)) out[field] = facts[key] ?? null;
+  out.period = facts.period;
+  out.mya = ageText(facts);
   return out;
 }
 

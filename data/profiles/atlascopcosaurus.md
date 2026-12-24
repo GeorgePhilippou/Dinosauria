@@ -45,13 +45,13 @@ tier: drafted
 
 ## Overview
 
-Atlascopcosaurus loadsi was a small herbivorous ornithopod dinosaur from the Early Cretaceous of Victoria, Australia. About 3 metres long, it is known from fragmentary dental and jaw material recovered from the Eumeralla Formation (also known from the Strzelecki Group exposures) at sites near Dinosaur Cove along the Victorian coast. The genus is named in honour of Atlas Copco, the mining equipment company that provided drilling machinery used during excavations.
+Atlascopcosaurus loadsi was a small herbivorous ornithopod dinosaur from the Early Cretaceous of Victoria, Australia. It is known from fragmentary dental and jaw material recovered from the Eumeralla Formation (also known from the Strzelecki Group exposures) at sites near Dinosaur Cove along the Victorian coast. The genus is named in honour of Atlas Copco, the mining equipment company that provided drilling machinery used during excavations.
 
 Described by Rich and Rich (Vickers-Rich) in 1989, Atlascopcosaurus is placed within Elasmaria, a clade of basal ornithopods thought to have inhabited Gondwana. Its Australian provenance is significant, as it inhabited a polar or near-polar environment during the Early Cretaceous, when Victoria was within the Antarctic Circle. This makes it part of a unique dinosaur fauna adapted to the prolonged polar darkness that characterised these high-latitude habitats.
 
 ## Anatomy & life
 
-Atlascopcosaurus is known from fragmentary jaw material and teeth, limiting detailed anatomical description. The teeth are characterised by features consistent with a basal ornithopod, including relatively simple crown morphology suited to herbivory. Its estimated body length of approximately 3 metres places it among the smaller ornithopods known from Australia. Classification within Elasmaria reflects its similarities to other Gondwanan ornithopods.
+Atlascopcosaurus is known from fragmentary jaw material and teeth, limiting detailed anatomical description. The teeth are characterised by features consistent with a basal ornithopod, including relatively simple crown morphology suited to herbivory. It appears to have been among the smaller ornithopods known from Australia. Classification within Elasmaria reflects its similarities to other Gondwanan ornithopods.
 
 Atlascopcosaurus is part of a distinctive polar dinosaur assemblage from the Eumeralla Formation that provides crucial evidence for dinosaur life at high latitudes. Australian Early Cretaceous dinosaurs occupied an isolated landmass connected to Antarctica, meaning this fauna evolved largely in isolation from contemporaneous Asian and North American communities. The fragmentary nature of Atlascopcosaurus material highlights the challenges of recovering and interpreting polar fossil vertebrates.
 

@@ -46,7 +46,7 @@ tier: drafted
 
 ## Overview
 
-Othnielia was a small ornithischian dinosaur from the Late Jurassic (Kimmeridgian-Tithonian) of the Morrison Formation in Wyoming and Colorado, USA. The type species is Othnielia rex, and at around 1.4 metres in length it was a lightly built, bipedal herbivore. It was described by Peter Galton in 1977, honouring the palaeontologist Othniel Charles Marsh.
+Othnielia was a small ornithischian dinosaur from the Late Jurassic (Kimmeridgian-Tithonian) of the Morrison Formation in Wyoming and Colorado, USA. The type species is Othnielia rex, a lightly built, bipedal herbivore. It was described by Peter Galton in 1977, honouring the palaeontologist Othniel Charles Marsh.
 
 Othnielia has a complicated taxonomic history and its validity as a distinct genus is uncertain: the NHM notes that 'scientists no longer consider this a valid dinosaur', reflecting ongoing debate about whether the material is diagnosable. PBDB places it within Ornithopoda without a family assignment. Much of the material that was formerly attributed to Othnielia has been reassigned to Othnielosaurus or considered undiagnosable, making this one of the more problematic ornithopod taxa from the Morrison Formation.
 

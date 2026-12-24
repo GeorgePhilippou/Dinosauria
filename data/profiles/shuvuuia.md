@@ -43,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Shuvuuia (meaning 'bird' in Mongolian) was a tiny alvarezsaurid theropod from the Late Cretaceous of Mongolia. It measured only about 0.6 metres in length and weighed roughly 0.5 kilograms, making it one of the smallest known non-avian dinosaurs. A well-preserved skull and postcranial skeleton reveal a highly kinetic skull with a loosely attached upper jaw — an adaptation thought to allow the snout to bow upward — and powerful, short forelimbs with a single large functional claw.
+Shuvuuia (meaning 'bird' in Mongolian) was a tiny alvarezsaurid theropod from the Late Cretaceous of Mongolia. It was one of the smallest known non-avian dinosaurs. A well-preserved skull and postcranial skeleton reveal a highly kinetic skull with a loosely attached upper jaw — an adaptation thought to allow the snout to bow upward — and powerful, short forelimbs with a single large functional claw.
 
 Named by Chiappe, Norell, and Clark in 1998, Shuvuuia deserti is one of the best-known alvarezsaurids and has been central to research on alvarezsaurid feeding ecology. The combination of a kinetic skull, reduced forelimb dentition, and powerful single-digit arm is interpreted by many researchers as adaptations for myrmecophagous (ant- or termite-eating) behaviour, though this remains debated. Shuvuuia also preserves exceptional keratin and possible melanin residues, contributing to research on the biochemistry of ancient feathers.
 

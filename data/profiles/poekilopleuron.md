@@ -44,13 +44,13 @@ tier: drafted
 
 ## Overview
 
-Poekilopleuron (meaning 'varied ribs') was a large carnivorous theropod from the Middle Jurassic of what is now Normandy, France, living approximately 168–165 million years ago. Described by Eudes-Deslongchamps in 1837–1838, it is estimated to have reached around 9 metres in length. It is known from a single partial skeleton—including forelimb, hind limb, and vertebral elements—found in the Calcaires de Caen Formation near Caen in Basse-Normandie.
+Poekilopleuron (meaning 'varied ribs') was a large carnivorous theropod from the Middle Jurassic of what is now Normandy, France, living approximately 168–165 million years ago. It was described by Eudes-Deslongchamps in 1837–1838. It is known from a single partial skeleton—including forelimb, hind limb, and vertebral elements—found in the Calcaires de Caen Formation near Caen in Basse-Normandie.
 
 Poekilopleuron belongs to Megalosauridae within the Tetanurae and is currently placed in the subfamily Eustreptospondylinae by some authorities; its PBDB record synonymises it partly with Megalosaurus. The original specimen was also lost during World War II bombing of Caen, leaving science dependent on earlier descriptions and casts. Its large forelimbs were an early observation that informed understanding of megalosauroid anatomy.
 
 ## Anatomy & life
 
-Known elements include forelimb bones, vertebrae, pelvic fragments, and hind limb material. The forelimbs were notably robust, consistent with the megalosaurid body plan. Estimates of 9 metres in length make it one of the larger European theropods of the Jurassic, though this is approximate given the partial nature of the skeleton.
+Known elements include forelimb bones, vertebrae, pelvic fragments, and hind limb material. The forelimbs were notably robust, consistent with the megalosaurid body plan. It was evidently one of the larger European theropods of the Jurassic, though the skeleton is only partial.
 
 ## Fossil record
 

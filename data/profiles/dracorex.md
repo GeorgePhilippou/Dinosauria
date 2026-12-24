@@ -47,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Dracorex (meaning 'dragon king') was a pachycephalosaurian dinosaur from the very end of the Cretaceous period, approximately 66 million years ago, found in the Hell Creek Formation of South Dakota, USA. Estimated at around 4 metres long, it is known primarily from a spectacular skull bearing prominent spikes, knobs, and frills that give it a distinctly dragon-like appearance, rather than the domed skull typical of most pachycephalosaurs. The type and only species is Dracorex hogwartsia, fancifully named after the fictional school in J.K. Rowling's Harry Potter series.
+Dracorex (meaning 'dragon king') was a pachycephalosaurian dinosaur from the very end of the Cretaceous period, approximately 66 million years ago, found in the Hell Creek Formation of South Dakota, USA. It is known primarily from a spectacular skull bearing prominent spikes, knobs and frills that give it a distinctly dragon-like appearance, rather than the domed skull typical of most pachycephalosaurs. The type and only species is Dracorex hogwartsia, fancifully named after the fictional school in J.K. Rowling's Harry Potter series.
 
 Dracorex sits at the centre of an ongoing scientific debate: several researchers, most notably Jack Horner and Mark Goodman, have proposed that Dracorex may represent a juvenile growth stage of the more derived Pachycephalosaurus wyomingensis, with the flat-skulled, spiky morphology transforming into the characteristic dome as the animal matured. If correct, Dracorex (and the intermediate Stygimoloch) would be synonymised with Pachycephalosaurus, significantly simplifying Late Cretaceous pachycephalosaur diversity.
 

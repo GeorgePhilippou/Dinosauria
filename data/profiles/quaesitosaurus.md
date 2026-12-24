@@ -44,7 +44,7 @@ tier: drafted
 
 ## Overview
 
-Quaesitosaurus (meaning 'extraordinary lizard') was a large herbivorous sauropod from the Late Cretaceous of Mongolia. Named by Kurzanov and Bannikov in 1983, it is estimated to have reached around 23 metres in length and is known only from a partial skull—primarily the back of the braincase and lower jaws—from the Baruungoyot Formation of Omnogov province. It belongs to Nemegtosauridae within Diplodocoidea.
+Quaesitosaurus (meaning 'extraordinary lizard') was a large herbivorous sauropod from the Late Cretaceous of Mongolia. Named by Kurzanov and Bannikov in 1983, it is known only from a partial skull, primarily the back of the braincase and lower jaws, from the Baruungoyot Formation of Omnogov province. It belongs to Nemegtosauridae within Diplodocoidea.
 
 Quaesitosaurus is one of two Mongolian nemegtosaurids known primarily from skulls (the other being Nemegtosaurus), and its skull shows a diplodocid-like elongated snout with pencil-shaped teeth suited for cropping vegetation. Its partial skull has been studied for evidence of inner ear morphology, suggesting it may have had good low-frequency hearing—possibly an adaptation for long-range communication in a social sauropod.
 

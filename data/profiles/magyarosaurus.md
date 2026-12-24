@@ -43,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Magyarosaurus was a remarkably small titanosaurian sauropod dinosaur that lived during the Late Cretaceous (Maastrichtian), approximately 70–66 million years ago, in what is now Transylvania, Romania. It is one of the smallest known adult sauropods, measuring less than 3 metres in length and weighing under 1,000 kilograms — tiny compared to its gigantic titanosaur relatives. The type and only species is Magyarosaurus dacus.
+Magyarosaurus was a remarkably small titanosaurian sauropod dinosaur that lived during the Late Cretaceous (Maastrichtian), approximately 70–66 million years ago, in what is now Transylvania, Romania. It is one of the smallest known adult sauropods, tiny compared with its gigantic titanosaur relatives. The type and only species is Magyarosaurus dacus.
 
 Magyarosaurus is a classic example of insular dwarfism: it lived on what was then the Hateg Island, a land area isolated in the Tethys Sea, where limited resources and the absence of large predators favoured the evolution of reduced body size. Studies using bone histology have confirmed that small Magyarosaurus individuals were genuinely adults with fully developed bones, ruling out the possibility that they were merely juveniles of a larger species. This makes it one of the best-documented cases of dinosaur island dwarfism.
 

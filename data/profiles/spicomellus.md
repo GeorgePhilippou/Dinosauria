@@ -44,7 +44,7 @@ tier: drafted
 
 ## Overview
 
-Spicomellus (meaning 'spiked collar') was an ankylosaur from the Middle Jurassic of Morocco, living approximately 167–163 million years ago. Known from a partial skeleton lacking a skull and leg bones, it is estimated at around 4 metres in length. Spicomellus afer holds the remarkable distinction of being both the first ankylosaur discovered in Africa and the oldest ankylosaur yet found anywhere in the world, establishing the group's presence on the African continent over 165 million years ago.
+Spicomellus (meaning 'spiked collar') was an ankylosaur from the Middle Jurassic of Morocco, living approximately 167–163 million years ago. It is known from a partial skeleton lacking a skull and leg bones. Spicomellus afer holds the remarkable distinction of being both the first ankylosaur discovered in Africa and the oldest ankylosaur yet found anywhere in the world, establishing the group's presence on the African continent over 165 million years ago.
 
 Named in a study in which Natural History Museum scientists played a key role, Spicomellus afer was found in the El Mers III Formation in Morocco's Middle Atlas Mountains. The species name afer means 'African' in Latin, reflecting its geographic significance. In the Jurassic, the site was not a highland but part of a vast wetland network. The body would have been covered in spikes of varying sizes, a distinctive feature that sets it apart from many other ankylosaurs known from this interval.
 

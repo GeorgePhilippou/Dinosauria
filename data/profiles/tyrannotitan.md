@@ -44,7 +44,7 @@ tier: drafted
 
 ## Overview
 
-Tyrannotitan ('tyrant titan') was a massive carcharodontosaurid theropod from the Early Cretaceous of Argentina, living approximately 101 million years ago during the Aptian–Albian stages. It reached around 12 metres in length and weighed an estimated 7,000 kilograms, placing it among the largest terrestrial predators known from the Southern Hemisphere at that time. Fossils come from the Cerro Barcino Formation of Chubut Province, Patagonia.
+Tyrannotitan ('tyrant titan') was a massive carcharodontosaurid theropod from the Early Cretaceous of Argentina, living approximately 101 million years ago during the Aptian–Albian stages. It was among the largest terrestrial predators known from the Southern Hemisphere at that time. Fossils come from the Cerro Barcino Formation of Chubut Province, Patagonia.
 
 Named in 2005 by Novas and colleagues, Tyrannotitan chubutensis is closely related to the giant carcharodontosaurids Giganotosaurus and Mapusaurus, which also came from Patagonia. Its discovery expanded knowledge of the diversity and longevity of carcharodontosaurids in South America. The association of Tyrannotitan teeth with remains of the giant titanosaur Patagotitan suggests it was either an active predator or scavenger of the largest sauropods of the Cretaceous.
 

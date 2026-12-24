@@ -55,7 +55,7 @@ Pyroraptor is classified within Dromaeosauridae and represents one of the very f
 
 ## Anatomy & life
 
-Known elements include a large sickle-shaped second pedal claw (the hallmark of dromaeosaurids), arm and foot bones, and teeth. Because the material is so limited, full body reconstructions are largely extrapolated from related dromaeosaurids. Estimates of body size comparable to Velociraptor (roughly 1–2 metres long) are plausible but unconfirmed.
+Known elements include a large sickle-shaped second pedal claw (the hallmark of dromaeosaurids), arm and foot bones, and teeth. Because the material is so limited, full body reconstructions are largely extrapolated from related dromaeosaurids. A body size comparable to that of Velociraptor is plausible but unconfirmed.
 
 Dromaeosaurids are exceptionally rare in the Cretaceous of Europe compared to Asia and North America. Pyroraptor's discovery—along with that of Variraptor from the same region—demonstrated that the group had a presence in Late Cretaceous Europe, probably facilitated by intermittent land connections across the Tethys Sea archipelago.
 

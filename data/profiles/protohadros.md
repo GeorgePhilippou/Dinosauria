@@ -43,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Protohadros (meaning 'first hadrosaur') was a large herbivorous ornithopod from the Late Cretaceous of Texas, USA, living approximately 100–94 million years ago (Cenomanian stage). Named by Jason Head in 1998, it is estimated at around 6 metres in length and is known from partial skull and postcranial remains collected from the Lewisville/Woodbine Formation. It represents one of the earliest and most primitive known members of Hadrosauridae.
+Protohadros (meaning 'first hadrosaur') was a large herbivorous ornithopod from the Late Cretaceous of Texas, USA, living approximately 100–94 million years ago (Cenomanian stage). Named by Jason Head in 1998, it is known from partial skull and postcranial remains collected from the Lewisville/Woodbine Formation. It represents one of the earliest and most primitive known members of Hadrosauridae.
 
 Protohadros is scientifically significant as one of the oldest hadrosaurs known from North America, suggesting that the group may have originated in North America or undergone significant diversification there during the Cenomanian. Its skull shares primitive features with iguanodontids alongside derived hadrosaur features, making it important for understanding hadrosaur origins. Its Cenomanian age also makes it one of the oldest known hadrosaurids globally.
 

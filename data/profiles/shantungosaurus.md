@@ -54,7 +54,7 @@ Named by Hu in 1973, Shantungosaurus giganteus is classified within the saurolop
 
 ## Anatomy & life
 
-Shantungosaurus is the largest known hadrosauroid, with length estimates of 15–17 metres and mass estimates of 13–16 tonnes. This size rivals some large sauropods. How flat-headed hadrosaurs achieved such masses — without the elaborate nutritional adaptations of sauropods — is an active research question; the answer likely involves continuous high-productivity browsing and efficient dental batteries.
+Shantungosaurus is the largest known hadrosauroid. This size rivals some large sauropods. How flat-headed hadrosaurs achieved such masses — without the elaborate nutritional adaptations of sauropods — is an active research question; the answer likely involves continuous high-productivity browsing and efficient dental batteries.
 
 ## Fossil record
 

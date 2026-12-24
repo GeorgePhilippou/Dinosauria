@@ -47,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Dicraeosaurus (meaning 'forked lizard') was a medium-to-large sauropod dinosaur that lived during the Late Jurassic period, in what is now Tanzania and possibly Zimbabwe. Estimated at up to 20 metres in length, it was a member of Dicraeosauridae, a family of diplodocoid sauropods characterised by bifurcated (forked) neural spines that formed a prominent ridge along the neck and back. Its fossils come primarily from the world-famous Tendaguru Formation.
+Dicraeosaurus (meaning 'forked lizard') was a medium-to-large sauropod dinosaur that lived during the Late Jurassic period, in what is now Tanzania and possibly Zimbabwe. It was a member of Dicraeosauridae, a family of diplodocoid sauropods characterised by bifurcated (forked) neural spines that formed a prominent ridge along the neck and back. Its fossils come primarily from the world-famous Tendaguru Formation.
 
 Dicraeosaurus was described by Werner Janensch in 1914 following large-scale German excavations at Tendaguru in the early twentieth century. As one of the best-known dicraeosaurids, it provides important evidence for understanding the diversity of diplodocoid sauropods on Gondwana. The forked neural spines may have supported a fleshy dorsal crest or served as muscle attachment sites, though the exact function remains debated.
 

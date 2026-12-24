@@ -49,7 +49,7 @@ As a spinosaurid closely related to Suchomimus and Baryonyx (subfamily Baryonych
 
 The skull is narrow and elongate with a rounded sagittal crest running along the top. The teeth are conical and slightly oval in cross-section — typical of baryonychine spinosaurids. Isotope analysis of Irritator teeth shows values intermediate between terrestrial and aquatic prey, consistent with a mixed fish-and-terrestrial diet.
 
-The Romualdo Member preserves an extraordinary coastal to estuarine ecosystem. Giant fish (Calamopleurus, Vinctifer) reaching 4 m co-existed with Irritator, pterosaurs and early chelonians. The spinosaurid feeding on fish in this environment mirrors the ecology reconstructed for Baryonyx in England and Suchomimus in Niger, confirming the piscivorous specialisation of baryonychines across their Gondwanan and Laurasian range.
+The Romualdo Member preserves an extraordinary coastal to estuarine ecosystem. Large fish (Calamopleurus, Vinctifer) co-existed with Irritator, as did pterosaurs and early chelonians. The spinosaurid feeding on fish in this environment mirrors the ecology reconstructed for Baryonyx in England and Suchomimus in Niger, confirming the piscivorous specialisation of baryonychines across their Gondwanan and Laurasian range.
 
 ## Fossil record
 

@@ -47,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Leaellynasaura was a small herbivorous ornithischian dinosaur that lived during the late Aptian to early Albian stage of the Early Cretaceous, approximately 118–110 million years ago, in what is now Dinosaur Cove, Victoria, Australia. Its estimated length was around 2 metres, making it a lightly built bipedal animal adapted to a high-latitude polar environment that would have experienced extended periods of winter darkness. The only known species is Leaellynasaura amicagraphica.
+Leaellynasaura was a small herbivorous ornithischian dinosaur that lived during the late Aptian to early Albian stage of the Early Cretaceous, approximately 118–110 million years ago, in what is now Dinosaur Cove, Victoria, Australia. It was a lightly built bipedal animal adapted to a high-latitude polar environment that would have experienced extended periods of winter darkness. The only known species is Leaellynasaura amicagraphica.
 
 Described in 1989 by Tom Rich and Patricia Vickers-Rich, Leaellynasaura is notable for its proportionally large eye sockets, which led to speculation that it had enlarged eyes as an adaptation for seeing in low-light polar winters — though this inference remains debated. Its discovery at Dinosaur Cove, a site painstakingly excavated from sea cliffs, provided critical evidence that dinosaurs inhabited polar regions and raised questions about their thermoregulatory capabilities.
 

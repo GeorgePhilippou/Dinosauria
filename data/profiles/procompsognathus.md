@@ -44,7 +44,7 @@ tier: drafted
 
 ## Overview
 
-Procompsognathus (meaning 'before Compsognathus') was a small carnivorous theropod from the Late Triassic of Germany, living approximately 215–211 million years ago. Named by Eberhard Fraas in 1913, it is estimated to have been about 1 metre long and is known from a single, badly crushed partial skeleton from the Löwenstein Formation of Baden-Württemberg. It is classified within Coelophysoidea, making it one of the earliest members of that group.
+Procompsognathus (meaning 'before Compsognathus') was a small carnivorous theropod from the Late Triassic of Germany, living approximately 215–211 million years ago. Named by Eberhard Fraas in 1913, it is known from a single, badly crushed partial skeleton from the Löwenstein Formation of Baden-Württemberg. It is classified within Coelophysoidea, making it one of the earliest members of that group.
 
 Procompsognathus is scientifically significant as one of the earliest known small theropods from Europe, providing evidence of theropod diversity at the dawn of the dinosaur radiation. However, because the holotype is so poorly preserved—crushed and incomplete—its exact anatomy and phylogenetic placement remain uncertain. Some features attributed to it may be taphonomic artefacts rather than genuine anatomical details.
 

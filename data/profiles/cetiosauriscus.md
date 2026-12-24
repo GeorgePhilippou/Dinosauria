@@ -46,7 +46,7 @@ tier: drafted
 
 ## Overview
 
-Cetiosauriscus was a medium-to-large diplodocoid sauropod from the Middle Jurassic of England, approximately 166–162 million years ago (Callovian), found in the Oxford Clay Formation of England. Estimated at about 15 metres in length and between 4 and 10 tonnes in weight, it was a long-bodied, long-tailed herbivore with forelimbs as long as its hindlimbs—an unusual proportion among diplodocoids. Its name means 'like a whale lizard', reflecting a superficial resemblance to the unrelated Cetiosaurus.
+Cetiosauriscus was a medium-to-large diplodocoid sauropod from the Middle Jurassic of England, approximately 166–162 million years ago (Callovian), found in the Oxford Clay Formation of England. It was a long-bodied, long-tailed herbivore with forelimbs as long as its hindlimbs, an unusual proportion among diplodocoids. Its name means 'like a whale lizard', reflecting a superficial resemblance to the unrelated Cetiosaurus.
 
 Named by Friedrich von Huene in 1927, Cetiosauriscus stewarti was long considered poorly understood, but renewed analysis has confirmed its placement within Diplodocoidea, probably as a flagellicaudate. It is one of the few Middle Jurassic sauropods known from relatively complete postcranial material from England, making it important for understanding sauropod diversification in the European Jurassic island chain.
 

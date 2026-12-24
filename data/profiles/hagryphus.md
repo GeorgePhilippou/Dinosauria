@@ -45,13 +45,13 @@ tier: drafted
 
 ## Overview
 
-Hagryphus (meaning 'Ha's griffin', referencing the Egyptian god of the western desert) was a large omnivorous oviraptorosaurian theropod from the Late Cretaceous of Utah, USA. The known material is limited to a left hand, fragmentary metatarsals, and pedal phalanges, making it one of the more fragmentarily known oviraptorosaurs. Based on comparisons with the related Chirostenotes, it is estimated to have reached about 3 metres in length. It was named by Zanno and Sampson in 2005.
+Hagryphus (meaning 'Ha's griffin', referencing the Egyptian god of the western desert) was a large omnivorous oviraptorosaurian theropod from the Late Cretaceous of Utah, USA. The known material is limited to a left hand, fragmentary metatarsals, and pedal phalanges, making it one of the more fragmentarily known oviraptorosaurs. It was named by Zanno and Sampson in 2005.
 
 Hagryphus giganteus was, at the time of its description, one of the largest oviraptorosaurs known from North America. Placed within Caenagnathidae (family Caenagnathinae), it is related to Chirostenotes and other North American oviraptorosaurs. The very fragmentary nature of the holotype makes many aspects of its anatomy speculative, but the large size of its hand elements confirms it as a notably large representative of the clade on the North American continent.
 
 ## Anatomy & life
 
-The holotype comprises a left manus (hand), fragmentary metatarsals, and foot phalanges — skeletal elements sufficient to confirm caenagnathid affinities but insufficient to reconstruct the full animal. Comparisons with Chirostenotes, a closely related and better-known caenagnathid, inform size estimates of approximately 3 metres. The hand elements indicate large, robust forelimbs.
+The holotype comprises a left manus (hand), fragmentary metatarsals, and foot phalanges — skeletal elements sufficient to confirm caenagnathid affinities but insufficient to reconstruct the full animal. The hand elements indicate large, robust forelimbs.
 
 At the time of its description, Hagryphus was the largest oviraptorosaur known from North America, challenging the notion that giant oviraptorosaurs were confined to Asia. It supports the idea of independent evolution of large body size within oviraptorosaurs on different landmasses and adds to the remarkable diversity documented from the Kaiparowits Formation.
 

@@ -5,10 +5,10 @@ the **single source of truth** for a profile page: every fact is stated once,
 here, and the page layout reads it. Edit the file in any text editor or on
 GitHub (pencil icon → edit → commit).
 
-The catalogue grid also reads `diet`, `length_m`, `mass_kg` and `found_in` from
-here (through `data/genera-index.js`, rebuilt on push). Its period, age and card
-description still come from `data/genera/<id>.json`, so change an age or period
-in both places.
+The catalogue grid also reads `period`, `age_ma`, `age_note`, `diet`,
+`length_m`, `mass_kg` and `found_in` from here (through `data/genera-index.js`,
+rebuilt on push). Only its card description and facts list still come from
+`data/genera/<id>.json`.
 
 ## File shape
 

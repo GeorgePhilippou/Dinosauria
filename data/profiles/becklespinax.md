@@ -47,13 +47,13 @@ tier: drafted
 
 ## Overview
 
-Becklespinax was a large theropod dinosaur from the Early Cretaceous of England, approximately 139–133 million years ago (Berriasian to Valanginian), known from vertebrae with notably tall neural spines found in the Hastings Beds of East Sussex. Estimated at about 5 metres in length, it was a moderately large predator of the Wealden ecosystem. The genus is fragmentary and its exact relationships within Tetanurae remain uncertain.
+Becklespinax was a large theropod dinosaur from the Early Cretaceous of England, approximately 139–133 million years ago (Berriasian to Valanginian), known from vertebrae with notably tall neural spines found in the Hastings Beds of East Sussex. It was a predator of the Wealden ecosystem. The genus is fragmentary and its exact relationships within Tetanurae remain uncertain.
 
 Named by Gregory Paul in 1988 (with the genus formally erected in 1991 by Olshevsky) and associated with earlier material known as 'Altispinax', Becklespinax has a convoluted nomenclatural history. The tall neural spines on the dorsal vertebrae have invited comparisons with sail-backed theropods, though whether these formed a sail, hump, or muscle attachment ridge is unknown. Its taxonomic status within Tetanurae is poorly resolved due to fragmentary material.
 
 ## Anatomy & life
 
-Becklespinax is known only from three articulated dorsal vertebrae with markedly elongated neural spines, suggesting a prominent dorsal ridge or sail-like structure in life. Without skull, limb, or pelvis material, body length estimates of around 5 metres are approximate. The tall spines are reminiscent of those in Acrocanthosaurus and some spinosaurids, but direct phylogenetic comparison is hampered by the paucity of material.
+Becklespinax is known only from three articulated dorsal vertebrae with markedly elongated neural spines, suggesting a prominent dorsal ridge or sail-like structure in life. Without skull, limb or pelvic material, body length cannot be estimated reliably. The tall spines are reminiscent of those in Acrocanthosaurus and some spinosaurids, but direct phylogenetic comparison is hampered by the paucity of material.
 
 ## Fossil record
 

@@ -40,7 +40,7 @@ tier: drafted
 
 ## Overview
 
-Parksosaurus (meaning 'Park's lizard', honouring Canadian palaeontologist William Parks) was a small ornithischian dinosaur from the early Maastrichtian (approximately 72–66 million years ago) of Alberta, Canada. Known from most of a partially articulated skeleton and partial skull recovered from the Horseshoe Canyon Formation, Parksosaurus warrenae was approximately 2.5–3 metres long and weighed around 50–75 kg. It was a bipedal herbivore placed within Thescelosaurinae of Thescelosauridae.
+Parksosaurus (meaning 'Park's lizard', honouring Canadian palaeontologist William Parks) was a small ornithischian dinosaur from the early Maastrichtian (approximately 72–66 million years ago) of Alberta, Canada. It is known from most of a partially articulated skeleton and partial skull recovered from the Horseshoe Canyon Formation. It was a bipedal herbivore placed within Thescelosaurinae of Thescelosauridae.
 
 Described by Sternberg in 1937, Parksosaurus is one of the few non-hadrosaurid ornithopods known from the latest Cretaceous of North America — a time when the ornithopod fauna was dominated by hadrosaurs. Its survival alongside hadrosaurs suggests it occupied a slightly different ecological niche, possibly feeding on different plant types or habitats.
 

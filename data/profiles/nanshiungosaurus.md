@@ -44,7 +44,7 @@ tier: drafted
 
 ## Overview
 
-Nanshiungosaurus (meaning 'Nanxiong lizard') was a therizinosaur — a member of the distinctive sickle-clawed, herbivorous theropod clade — that lived during the Late Cretaceous in what is now China. Specimens attributed to the genus come from the Zhonggou/Xinminbao group in Gansu Province and the Yuanpu/Nanxiong Formation in Guangdong Province. Estimated length is up to about 5.3 metres. Only vertebral column and pelvic material have been recovered, so skull reconstructions are necessarily speculative.
+Nanshiungosaurus (meaning 'Nanxiong lizard') was a therizinosaur — a member of the distinctive sickle-clawed, herbivorous theropod clade — that lived during the Late Cretaceous in what is now China. Specimens attributed to the genus come from the Zhonggou/Xinminbao group in Gansu Province and the Yuanpu/Nanxiong Formation in Guangdong Province. Only vertebral column and pelvic material have been recovered, so skull reconstructions are necessarily speculative.
 
 Named by Dong Zhiming in 1979, Nanshiungosaurus is one of the earliest-named therizinosaurs from China and has been significant for establishing the Asian diversity of this clade. Its classification within Therizinosauridae places it among the most specialised theropod herbivores. The absence of skull material makes precise dietary inferences uncertain, though the broader family is well established as herbivorous based on better-known relatives.
 

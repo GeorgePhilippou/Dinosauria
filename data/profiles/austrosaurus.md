@@ -39,13 +39,13 @@ tier: drafted
 
 ## Overview
 
-Austrosaurus mckillopi was a titanosaurian sauropod from the Early Cretaceous of Queensland, Australia, living approximately 106–100 million years ago during the Albian stage. Estimated at about 15 metres in length, it is known from dorsal vertebrae and limb remains recovered from the Allaru Mudstone of the Eromanga Basin. It was the first sauropod formally described from Australia.
+Austrosaurus mckillopi was a titanosaurian sauropod from the Early Cretaceous of Queensland, Australia, living approximately 106–100 million years ago during the Albian stage. It is known from dorsal vertebrae and limb remains recovered from the Allaru Mudstone of the Eromanga Basin. It was the first sauropod formally described from Australia.
 
 Named by Longman in 1933, Austrosaurus is placed within Titanosauria (Somphospondyli), making it one of the earlier known titanosaurs from the Southern Hemisphere. The fragmentary nature of its remains has made its precise phylogenetic position uncertain, but it contributes important evidence for the presence of titanosaurs in Australia during the Cretaceous. Its discovery helped establish that large sauropods had colonised the Australian continent by the mid-Cretaceous.
 
 ## Anatomy & life
 
-The known material of Austrosaurus is limited to several dorsal vertebrae and limb elements. The vertebrae display the internal chambers and struts typical of titanosaurian spondyli, supporting its classification within this group. The overall proportions suggest a large-bodied animal, though precise size estimates are constrained by the incompleteness of the material. Comparison with other titanosaurs indicates an estimated length of approximately 15 metres.
+The known material of Austrosaurus is limited to several dorsal vertebrae and limb elements. The vertebrae display the internal chambers and struts typical of titanosaurian spondyli, supporting its classification within this group. The overall proportions suggest a large-bodied animal, though precise size estimates are constrained by the incompleteness of the material.
 
 As the first scientifically described Australian sauropod, Austrosaurus has historical significance in the study of Australian dinosaurs. It demonstrates that titanosaurs were present in Australia during the Albian stage, consistent with the hypothesis that titanosaurs dispersed across Gondwana before the full separation of the southern continents. More recently described Australian titanosaurs such as Diamantinasaurus and Savannasaurus have expanded knowledge of this clade in Australia.
 

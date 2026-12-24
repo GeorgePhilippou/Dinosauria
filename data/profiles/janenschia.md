@@ -42,13 +42,13 @@ tier: drafted
 
 ## Overview
 
-Janenschia (named after German palaeontologist Werner Janensch) was a large herbivorous sauropod dinosaur from the Late Jurassic of Tanzania, living approximately 149–143 million years ago. Known from the Tendaguru Formation of the Lindi Region, it reached an estimated 20 metres in length. It was a member of the rich Tendaguru dinosaur fauna — one of the most productive Late Jurassic dinosaur assemblages outside North America — and was named by Rupert Wild in 1991.
+Janenschia (named after German palaeontologist Werner Janensch) was a large herbivorous sauropod dinosaur from the Late Jurassic of Tanzania, living approximately 149–143 million years ago. It is known from the Tendaguru Formation of the Lindi Region. It was a member of the rich Tendaguru dinosaur fauna — one of the most productive Late Jurassic dinosaur assemblages outside North America — and was named by Rupert Wild in 1991.
 
 Janenschia is placed within Titanosauria (or at least Titanosauriformes) by some analyses, which would make it one of the earliest members of this lineage known, though its exact phylogenetic position has been debated. The Tendaguru Formation has yielded a remarkable array of sauropods, including Giraffatitan (Brachiosaurus brancai), Dicraeosaurus, and Tendaguria, and Janenschia represents a further element of this diverse community. Understanding Janenschia's relationships helps trace the evolutionary history of large sauropods between Africa and other Gondwanan landmasses.
 
 ## Anatomy & life
 
-Janenschia is known from postcranial material including limb bones and vertebrae, reaching an estimated 20 metres in length. As a titanosauriform, it was a large, robust sauropod with columnar limbs. No skull is known, so reconstructions of the head are based on related taxa. Its large size is consistent with other sauropods from the diverse Tendaguru assemblage.
+Janenschia is known from postcranial material including limb bones and vertebrae. As a titanosauriform, it was a large, robust sauropod with columnar limbs. No skull is known, so reconstructions of the head are based on related taxa. Its large size is consistent with other sauropods from the diverse Tendaguru assemblage.
 
 If its titanosaurian placement is confirmed, Janenschia would be one of the earliest-known titanosaurs, with significant implications for understanding when and where this successful clade originated. Its African provenance from the Late Jurassic contributes to biogeographic models of sauropod dispersal and the reconstruction of Late Jurassic Gondwanan dinosaur faunas.
 

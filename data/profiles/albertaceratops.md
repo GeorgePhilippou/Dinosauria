@@ -45,7 +45,7 @@ tier: drafted
 
 ## Overview
 
-Albertaceratops nesmoi was a centrosaurine ceratopsid dinosaur from the Late Cretaceous of Alberta, Canada, and Montana, USA, living approximately 80–75 million years ago. It reached an estimated length of about 7 metres and is known from a well-preserved skull collected from the Oldman Formation of Alberta together with additional skeletal material from Montana. Its most notable anatomical feature is the possession of unusually long brow horns, which is atypical for a centrosaurine.
+Albertaceratops nesmoi was a centrosaurine ceratopsid dinosaur from the Late Cretaceous of Alberta, Canada, and Montana, USA, living approximately 80–75 million years ago. It is known from a well-preserved skull collected from the Oldman Formation of Alberta together with additional skeletal material from Montana. Its most notable anatomical feature is the possession of unusually long brow horns, which is atypical for a centrosaurine.
 
 Named by Ryan in 2007, Albertaceratops occupies the tribe Albertaceratopsini and is considered an important taxon for understanding the evolutionary relationships among centrosaurine ceratopsids. The combination of centrosaurine frill morphology with chasmosaurine-like long brow horns makes it a key datum point in debates about ceratopsid phylogeny and the evolution of cranial ornamentation.
 

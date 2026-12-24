@@ -39,7 +39,7 @@ tier: basic
 
 ## Overview
 
-Yangchuanosaurus shangyouensis was a large metatetanuran theropod from the Late Jurassic Shangshaximiao Formation of Sichuan, China (~160 Ma), reaching 10–11 metres. It was the apex predator of the Sichuan dinosaur fauna, which rivals the North American Morrison Formation in scale and richness and includes the stegosaur Tuojiangosaurus and the sauropod Mamenchisaurus.
+Yangchuanosaurus shangyouensis was a large metatetanuran theropod from the Late Jurassic Shangshaximiao Formation of Sichuan, China. It was the apex predator of the Sichuan dinosaur fauna, which rivals the North American Morrison Formation in scale and richness and includes the stegosaur Tuojiangosaurus and the sauropod Mamenchisaurus.
 
 Two species are known: Y. shangyouensis from 1978 and the larger Y. magnus described in 1983 from the same formation. Yangchuanosaurus belongs to Metatetanurae — large-bodied theropods related to Sinraptor — and shows that large tetanuran theropods were present in Asia during the Middle to Late Jurassic, contemporaneous with Allosaurus in North America.
 
@@ -51,7 +51,7 @@ Substantial skulls and partial skeletons from more than one named species.
 
 Large theropod skull, serrated teeth and allosauroid proportions confirm its identity as the apex predator of the Chinese Late Jurassic.
 
-- The type species is well represented but the catalogue 11 m and 3.4-tonne figures reflect the largest referred material, not every species.
+- The type species is well represented, but the largest size figures come from referred material and do not apply to every species.
 - Size fields are cleared pending species-specific treatment.
 
 ## Where it lived

@@ -45,7 +45,7 @@ tier: drafted
 
 ## Overview
 
-Lophorhothon was a hadrosauroid dinosaur that lived during the Late Cretaceous (Santonian to Campanian), approximately 83–78 million years ago, in what is now Alabama, USA. It is one of the few dinosaurs known from the southern United States east of the Mississippi, a region with a relatively sparse dinosaur fossil record for this time period. Estimates suggest it reached roughly 4–5 metres in length, making it a medium-sized herbivore. The type species is Lophorhothon atopus.
+Lophorhothon was a hadrosauroid dinosaur that lived during the Late Cretaceous (Santonian to Campanian), approximately 83–78 million years ago, in what is now Alabama, USA. It is one of the few dinosaurs known from the southern United States east of the Mississippi, a region with a relatively sparse dinosaur fossil record for this time period. It was a medium-sized herbivore. The type species is Lophorhothon atopus.
 
 Described in 1960 by Langston, Lophorhothon is significant as one of the earliest hadrosauroids known from the eastern coastal plain of North America, an area that was covered by a shallow sea (the Western Interior Seaway) in the Late Cretaceous, with dinosaur-inhabited landmasses restricted to coastal margins. A disarticulated skull and skeleton were found together, making it the most complete dinosaur specimen known from Alabama.
 

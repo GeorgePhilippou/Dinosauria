@@ -44,13 +44,13 @@ tier: drafted
 
 ## Overview
 
-Cedarpelta was a large ankylosaurid dinosaur from the Late Cretaceous of North America, found in the Cedar Mountain Formation of Utah, USA. Estimated at about 10 metres in length, it was one of the largest ankylosaurs of its time in North America. Its name means 'Cedar Mountain Formation shield', referencing its discovery horizon and the body armour characteristic of ankylosaurs.
+Cedarpelta was a large ankylosaurid dinosaur from the Late Cretaceous of North America, found in the Cedar Mountain Formation of Utah, USA. It was a large ankylosaur for its time in North America. Its name means 'Cedar Mountain Formation shield', referencing its discovery horizon and the body armour characteristic of ankylosaurs.
 
 Named by Carpenter, Kirkland, Burge, and Bird in 2001, Cedarpelta is known from a skull and partial skeleton. Importantly, the skull morphology led researchers to reconsider the classification of some other ankylosaur taxa. As an ankylosaurid from the Cedar Mountain Formation—a unit deposited during a key interval of North American dinosaur diversification—Cedarpelta contributes to understanding the temporal and biogeographic patterns of ankylosaur evolution.
 
 ## Anatomy & life
 
-The skull of Cedarpelta is relatively undecorated compared to later ankylosaurs, lacking the fused dermal plates that characterise more derived ankylosaurids. This more open skull texture led to comparisons with primitive ankylosaurs and renewed interest in the taxonomic assignment of fragmentary Early Cretaceous ankylosaur material. The body was estimated at about 10 metres, making it a large representative of the group for its time.
+The skull of Cedarpelta is relatively undecorated compared to later ankylosaurs, lacking the fused dermal plates that characterise more derived ankylosaurids. This more open skull texture led to comparisons with primitive ankylosaurs and renewed interest in the taxonomic assignment of fragmentary Early Cretaceous ankylosaur material.
 
 ## Fossil record
 

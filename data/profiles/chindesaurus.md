@@ -44,7 +44,7 @@ tier: drafted
 
 ## Overview
 
-Chindesaurus was one of the earliest dinosaurs, a small to medium saurischian from the Late Triassic of the American Southwest, found in the Chinle Formation of Arizona and New Mexico. Reaching about 4 metres in length, it had long legs and a whip-like tail. No skull material is known, so its head shape and diet are inferred from comparisons with similar early dinosaurs, though it is generally considered a carnivore.
+Chindesaurus was one of the earliest dinosaurs, a small to medium saurischian from the Late Triassic of the American Southwest, found in the Chinle Formation of Arizona and New Mexico. It had long legs and a whip-like tail. No skull material is known, so its head shape and diet are inferred from comparisons with similar early dinosaurs, though it is generally considered a carnivore.
 
 Named by Long and Murry in 1995, Chindesaurus bryansmalli has been placed within Herrerasauridae by some researchers, making it one of the earliest dinosaur lineages. Its classification is debated: others consider it an early saurischian of uncertain family placement. Located in the Chinle Formation—the same unit that preserves the famous Petrified Forest fauna—Chindesaurus offers a window into the earliest dinosaur communities of Late Triassic North America.
 

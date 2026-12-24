@@ -42,7 +42,7 @@ tier: drafted
 
 ## Overview
 
-Aralosaurus tuberiferus was a hadrosaurid dinosaur from the Late Cretaceous of what is now Kazakhstan, living approximately 86–83 million years ago during the Santonian stage. Estimated at approximately 8 metres in length, it is known from a partial skull and some postcranial bones found in the Bostobe Formation, northeast of the Aral Sea. Its name means 'Aral Sea lizard', reflecting its discovery in the region around this Central Asian inland sea.
+Aralosaurus tuberiferus was a hadrosaurid dinosaur from the Late Cretaceous of what is now Kazakhstan, living approximately 86–83 million years ago during the Santonian stage. It is known from a partial skull and some postcranial bones found in the Bostobe Formation, northeast of the Aral Sea. Its name means 'Aral Sea lizard', reflecting its discovery in the region around this Central Asian inland sea.
 
 Described by Rozhdestvensky in 1968, Aralosaurus is placed within Lambeosaurinae based on PBDB classification, though its phylogenetic position has been debated — the distinctive nasal morphology, described as a tuber-like swelling, has been interpreted as a rudimentary crest. As one of the few hadrosaurids known from Central Asia, it provides important evidence for the geographic spread of hadrosaurs across the ancient Tethyan region.
 
