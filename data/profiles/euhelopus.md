@@ -54,42 +54,26 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/euhelopus.html"
   - cite: "PBDB: Euhelopus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Euhelopus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Euhelopus (meaning 'good marsh foot') was a long-necked sauropod dinosaur from China, living during the Late Jurassic to Early Cretaceous. Estimated at around 10 metres in length, it is known from a skull and partial postcranial skeletons from Shandong Province, representing one of the few Asian sauropods known from cranial material. Its placement within Euhelopodidae groups it with other distinctively long-necked Asian sauropods, and its anatomy contributes to understanding of early titanosauriform evolution in Asia.
-
-Euhelopus zdanskyi was originally named Helopus by Friedrich von Huene in 1929, before being renamed Euhelopus by Alfred Sherwood Romer in 1956 because Helopus was preoccupied. The specimen was collected from the Mengyin Formation of Shandong by Otto Zdansky, a Swedish palaeontologist working in China in the 1920s. Euhelopus holds a special place in sauropod studies as it was one of the first Asian sauropods to be scientifically described based on reasonably complete material.
+Euhelopus was a long-necked sauropod from the Early Cretaceous of Shandong, China, and the first dinosaur to be described from the country.
 
 ## Anatomy & life
 
-Euhelopus is notable for having associated skull material, a rarity among sauropods. The skull has a relatively elongated snout, spatulate teeth, and large narial openings. These features have contributed to phylogenetic analyses placing Euhelopus within Asian titanosauriforms, though its exact position has been debated — some analyses have historically placed euhelopodids in varying positions within Eusauropoda or Titanosauriformes.
-
-Euhelopus is part of a distinct lineage of Asian sauropods that includes long-necked forms such as Mamenchisaurus and Erketu. During the Cretaceous, Asia was largely isolated from other landmasses, promoting the evolution of endemic dinosaur faunas. The euhelopodid lineage appears to have been a persistent element of Asian sauropod diversity from the Jurassic through much of the Cretaceous.
-
-As a moderately large sauropod with an elongated neck, Euhelopus was likely a high-browser or mid-level browser in forested or woodland environments. The relatively gracile build compared to titanosaurian sauropods suggests it was not the heaviest plant-eater in its ecosystem. Its distribution across multiple formations and provinces in China suggests a wide geographic range during its existence.
+It was a four-legged plant-eater. Its skull is well known for a sauropod and has been CT scanned and rebuilt digitally.
 
 ## Fossil record
 
-The type specimen of Euhelopus was collected from Shandong Province, China, by Otto Zdansky during the Sino-Swedish Expedition in the 1920s and described by Friedrich von Huene in 1929 as Helopus zdanskyi. Romer renamed it Euhelopus in 1956 after discovering that Helopus was already in use for a bird. The name means 'good marsh foot', though the inference of a marsh-dwelling habitat is outdated.
-
-Two associated partial skeletons including substantial skull and neck material.
-
-- The type material comprises two individuals with complementary skull and postcranial material.
-- A complete body is not preserved and the commonly illustrated skeleton is composite.
-- Modern redescription places it among East Asian somphospondylan titanosauriforms, often in Euhelopodidae.
+Two partial skeletons of different individuals complement each other, giving much of the skull and neck. No complete body is preserved, so the familiar skeletal drawings are composites.
 
 ## Where it lived
 
-Primary type locality; the holotype skull and vertebral column were collected from this Early Cretaceous formation by Otto Zdansky in the 1920s.
+It comes from the Mengyin Formation, whose age has been assigned very differently over the years.
 
-Early Cretaceous follows the modern redescription; older Late Jurassic assignments remain part of the stratigraphic debate and the numerical range is approximate.
+## Classification
 
-## Open questions
-
-- The age of the Mengyin Formation is not tightly constrained.
-- The association and completeness of the two individuals limit size estimates.
-- Position within Somphospondyli varies among analyses.
+It is a somphospondylan titanosauriform, often placed with other East Asian sauropods in Euhelopodidae, close to the titanosaurs. Whether that family is a natural group has long been debated.

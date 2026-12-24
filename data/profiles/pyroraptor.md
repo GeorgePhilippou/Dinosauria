@@ -43,41 +43,26 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/pyroraptor.html"
   - cite: "PBDB: Pyroraptor occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Pyroraptor&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Pyroraptor (meaning 'fire thief') was a small dromaeosaurid theropod from the Late Cretaceous of southern France and Spain. Named by Allain and Taquet in 2000, its discovery was precipitated by a forest fire in Provence that exposed the fossiliferous rocks. Only a handful of bones and teeth are known—including a distinctive large sickle-shaped pedal claw, arm and foot elements—making size estimates uncertain but probably comparable to Velociraptor.
-
-Pyroraptor is classified within Dromaeosauridae and represents one of the very few dromaeosaurids known from Late Cretaceous Europe, where the group was rare. Its fragmentary nature means many of its anatomical details and its exact relationships within Dromaeosauridae cannot be determined with confidence. It is thought to have been a fleet-footed predator but gained wider cultural recognition through a fictionalised swimming depiction in the 2022 film Jurassic World: Dominion.
+Pyroraptor was a small dromaeosaurid from the Late Cretaceous of southern France, named by Allain and Taquet in 2000. Its name means "fire thief".
 
 ## Anatomy & life
 
-Known elements include a large sickle-shaped second pedal claw (the hallmark of dromaeosaurids), arm and foot bones, and teeth. Because the material is so limited, full body reconstructions are largely extrapolated from related dromaeosaurids. A body size comparable to that of Velociraptor is plausible but unconfirmed.
-
-Dromaeosaurids are exceptionally rare in the Cretaceous of Europe compared to Asia and North America. Pyroraptor's discovery—along with that of Variraptor from the same region—demonstrated that the group had a presence in Late Cretaceous Europe, probably facilitated by intermittent land connections across the Tethys Sea archipelago.
-
-Pyroraptor gained widespread public recognition through its appearance in Jurassic World: Dominion (2022), where it was depicted swimming under ice. While some dinosaurs may have been capable of swimming, this portrayal—including its colourful plumage and aquatic hunting behaviour—far exceeds what can be inferred from the sparse fossil record.
+It had the curved second-toe claw of its family and was probably feathered, as its relatives were. Nothing shows that it could swim.
 
 ## Fossil record
 
-Pyroraptor olympius was formally described by Ronan Allain and Philippe Taquet in 2000. The specimen was first noticed after a forest fire burned through scrubland in the Var region of Provence in 1992, exposing the underlying Cretaceous rocks. The genus name means 'fire thief', commemorating these unusual circumstances of discovery.
-
-Several isolated teeth and limb bones, including a pedal ungual; no articulated skeleton.
-
-- The French type material is extremely fragmentary and does not preserve a full skeleton.
-- Some Spanish teeth and bones have been referred, but their genus-level identity is uncertain.
-- Feathering is probable from dromaeosaurid bracketing; swimming ability and exact colour are unsupported.
+A handful of separate bones and teeth, including the toe claw, make up the material.
 
 ## Where it lived
 
-Late Cretaceous terrestrial deposits of northeastern Spain yielding referred Pyroraptor material.
+It comes from Provence. Spanish teeth and bones have been referred to it, but with uncertainty.
 
-The type locality near the Campanian-Maastrichtian boundary supports a much narrower range than 84-71 Ma.
+## Classification
 
-## Open questions
-
-- The diagnosis and exact dromaeosaurid position are limited by sparse material.
-- Spanish referrals need specimen-level review.
+It is a dromaeosaurid with an uncertain position in the family.

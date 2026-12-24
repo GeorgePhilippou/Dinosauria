@@ -49,41 +49,26 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/erketu.html"
   - cite: "PBDB: Erketu occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Erketu&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Erketu (named after Tengri, a Mongolian creator-god) was a long-necked sauropod dinosaur from the Cretaceous of Mongolia and possibly China. Known from articulated cervical vertebrae (neck bones), a sternal plate (breastbone), and an articulated lower leg, Erketu is placed within Euhelopodidae, a family of titanosauriform sauropods from Asia. Its most distinctive feature appears to be an extremely elongated neck, with individual neck vertebrae proportionally longer than those of most other sauropods.
-
-Erketu ellisoni was described by Ksepka and Norell in 2006, based on material from the Baynshire Formation of Dornogov Province, Mongolia. A second occurrence is recorded from the Wangshi Formation of Shandong, China. The unusual neck proportions of Erketu, if correctly attributed, would make it one of the most extremely long-necked sauropods known, exceeding even Mamenchisaurus in relative neck length — though interpretations depend on specimen completeness.
+Erketu was a long-necked sauropod from the Cretaceous of Mongolia, described by Ksepka and Norell in 2006. It is named after Erketu Tengri, a Mongolian creator-god.
 
 ## Anatomy & life
 
-The cervical vertebrae of Erketu are proportionally very long relative to their width, suggesting the animal possessed a neck that was extreme even by sauropod standards. If the neck proportions scale as estimated, Erketu may have had one of the longest necks relative to body size of any known dinosaur. Such a neck could have allowed feeding at heights or angles inaccessible to other herbivores, potentially reducing competition.
-
-Euhelopodidae is a family of Asian titanosauriforms that includes Euhelopus from China and possibly Erketu from Mongolia. These sauropods are characterised by long necks and robust bodies, and they represent an important part of the Cretaceous Asian sauropod fauna. The family's relationships within Titanosauriformes remain debated.
-
-The known material of Erketu is limited, which restricts confident reconstruction of the whole animal. Future discoveries of more complete Erketu material would significantly improve understanding of this unusual long-necked sauropod.
+It was a four-legged plant-eater. The preserved neck vertebrae are exceptionally long, but the neck is incomplete, so its total length is unknown.
 
 ## Fossil record
 
-Erketu ellisoni was formally described by Ksepka and Norell in 2006 from specimens collected by American Museum of Natural History expeditions to Mongolia. The genus name honours Tengri (Erketu), a supreme deity in Mongolian shamanism, and the species name recognises Mark Ellison of the AMNH. The holotype material consists primarily of articulated cervical vertebrae.
-
-One incomplete postcranial skeleton dominated by partial neck and associated girdle and limb material.
-
-- Its exceptionally elongate known neck vertebrae do not reveal the exact total neck length because the series is incomplete.
-- Both the original and later analyses place it among titanosauriforms, on the somphospondylian side of the brachiosaurid-somphospondylian split; its precise relationships remain uncertain.
-- Quadrupedal herbivory is secure at broad level; feeding height and plants are not.
+One partial skeleton includes six neck vertebrae with parts of the back, pelvis and limbs. No skull is known.
 
 ## Where it lived
 
-Primary type locality; articulated cervical vertebrae and other elements described by Ksepka and Norell in 2006.
+It comes from the Bayan Shireh Formation.
 
-The Bayan Shireh Formation is broadly mid-Late Cretaceous; a narrow numerical date would overstate current correlation.
+## Classification
 
-## Open questions
-
-- The skull and most of the tail are unknown.
-- Formation age and the genus position within Somphospondyli remain under study.
+It is a titanosauriform on the somphospondylan branch, the side leading to titanosaurs, though its precise place is uncertain.

@@ -46,40 +46,31 @@ sources:
     url: "https://en.wikipedia.org/wiki/Bagaceratops"
   - cite: "PBDB: Bagaceratops occurrence data"
     url: "https://paleobiodb.org/navigator/?taxon_id=38846"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Bagaceratops rozhdestvenskyi was a small protoceratopsid ceratopsian dinosaur from the Late Cretaceous of Mongolia and Inner Mongolia, China. Estimated at about 1 metre in length, it was a ground-dwelling herbivore with a small bony frill at the back of its skull and a small nasal horn. It is known from numerous specimens including adults and juveniles recovered from the Baruungoyot Formation and Djadokhta Formation.
-
-Named by Maryanska and Osmólska in 1975, Bagaceratops is classified within Protoceratopsidae and is one of the most abundantly known small ceratopsians from the Late Cretaceous of Asia. The rich fossil record of this genus, spanning multiple individuals and growth stages, has made it valuable for studying ontogenetic changes in ceratopsian skull morphology. Its name means 'small-horned face'.
+Bagaceratops was a small early relative of the horned dinosaurs from the Late Cretaceous of the Gobi Desert. Its name means "small-horned face".
 
 ## Anatomy & life
 
-Bagaceratops was a small, stout quadruped with a relatively large head bearing a small but distinct nasal horn and a short bony frill projecting from the back of the skull. The frill was more developed in adults than in juveniles, and its margins bore small epoccipital bones. Compared to Protoceratops, Bagaceratops had a shorter, more robust skull and a more reduced frill. The beak was sharp and well suited to cropping tough vegetation.
-
-The relatively large number of Bagaceratops specimens spanning multiple growth stages has allowed researchers to study how the skull changed through development. Studies have shown that the frill and nasal horn became proportionally larger as individuals grew. The presence of juveniles alongside adults in some deposits suggests that young individuals may have stayed with or near adult animals, though direct evidence of herding behaviour is limited.
+It had a short face, a small frill and only the beginnings of a nose ornament, and ate plants.
 
 ## Fossil record
 
-Bagaceratops rozhdestvenskyi was described by Teresa Maryanska and Halszka Osmólska in 1975 from material found during Polish-Mongolian palaeontological expeditions to the Gobi Desert. The generic name combines Mongolian baga (small) with Greek ceratops (horned face), meaning 'small-horned face'. The species name honours Anatoly Rozhdestvensky, the Soviet palaeontologist who contributed greatly to the study of Asian dinosaurs.
-
-Numerous skulls and partial postcranial skeletons from multiple growth stages.
-
-- Multiple growth stages are known, making the skull better sampled than those of many early ceratopsians.
-- Several genera named from similar Mongolian skulls have been proposed as synonyms of Bagaceratops, but taxonomic boundaries still require specimen-level care.
+Numerous skulls and some partial skeletons cover several growth stages, so its skull is unusually well sampled.
 
 ## Where it lived
 
-Bagaceratops inhabited the arid, sand-dune and dry-riverbed environments of the Late Cretaceous Gobi Desert. The Baruungoyot Formation represents a desert or semi-desert setting with periodic river activity. Bagaceratops coexisted with small theropods, ankylosaurs, and oviraptorosaurs in this challenging environment and was likely a browser of low-growing desert scrub vegetation.
+It comes from the Baruungoyot Formation of Mongolia, with related material from Bayan Mandahu in China.
 
-Multiple Bagaceratops specimens including adults and juveniles have been found here, making it the primary source of material for the genus.
+## Classification
 
-The Barun Goyot Formation is Campanian, but lacks a narrow universally agreed numerical range.
+Bagaceratops is a neoceratopsian close to Protoceratops.
 
 ## Open questions
 
-- Synonymy of Gobiceratops, Lamaceratops, Platyceratops and Magnirostris is influential but not universally adopted.
-- Formation age is broad.
+### How many animals?
+A 2020 study argued that differences among the skulls are variation within one species, making Gobiceratops, Lamaceratops, Platyceratops and Magnirostris junior synonyms. Not everyone accepts this.

@@ -43,43 +43,30 @@ sources:
     url: "https://en.wikipedia.org/wiki/Antarctosaurus"
   - cite: "PBDB: Antarctosaurus occurrence data"
     url: "https://paleobiodb.org/navigator/?taxon_id=38685"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Antarctosaurus wichmannianus was a large titanosaurian sauropod from the Late Cretaceous of South America, described by Friedrich von Huene in 1929. Despite its name — which means 'non-northern lizard', not 'Antarctic lizard' — it lived in what is now Argentina, with additional referred material from Brazil, India, and Uruguay. It inhabited floodplain environments of the Neuquén Basin during the Coniacian to Campanian stages.
-
-Von Huene also named a second species, Antarctosaurus giganteus, based on enormous femora that if correctly attributed would make it one of the largest land animals ever known. However, many subsequently named species of Antarctosaurus have been considered dubious or have been transferred to other genera. The taxonomy of the genus remains unsettled, and the type species alone is considered reliable.
+Antarctosaurus was a titanosaur sauropod from the Late Cretaceous of Argentina. Despite the name, it has nothing to do with Antarctica: it means "non-northern lizard".
 
 ## Anatomy & life
 
-The known material of Antarctosaurus wichmannianus includes cranial elements and postcranial bones, making it one of the more substantially known South American titanosaurs. The skull material is slender and lightly built, with teeth described as pencil-like and suited to bulk herbivory. The vertebrae exhibit the typical hollow, pneumatised construction of titanosaurs.
+It was a large four-legged plant-eater. A confident restoration of the whole body is not possible.
 
 ## Fossil record
 
-Antarctosaurus wichmannianus was described by German palaeontologist Friedrich von Huene in 1929 from material collected in Neuquén and Río Negro provinces of Argentina. The generic name means 'not northern lizard' (combining Greek antarktikos, opposite north, with sauros), emphasising its Gondwanan origin. The species name honours Ricardo Wichmann, who collected the original specimens. In the same publication, von Huene also named Antarctosaurus giganteus from separate enormous limb bones.
-
-A disarticulated, fragmentary type assemblage with uncertain element association.
-
-- The type includes braincase, jaw, vertebral and limb elements found in association but not articulation.
-- Other species historically placed in Antarctosaurus are not automatically part of A. wichmannianus and several have been reassigned or regarded as dubious.
+The type material is a scatter of skull and body bones, including a braincase, jaw, vertebrae and limb bones, found together but not joined. It may mix more than one individual.
 
 ## Where it lived
 
-Antarctosaurus inhabited the Neuquén Basin of Patagonia, which during the Late Cretaceous was a system of river floodplains and lakes in a seasonally dry climate. This region was one of the most dinosaur-rich environments on Gondwana, yielding numerous titanosaurs, abelisaurid theropods, rebbachisaurid sauropods, and other Cretaceous vertebrates.
-
-Multiple Antarctosaurus specimens have been found here in the Neuquén Basin, one of the most productive regions for South American titanosaurs.
-
-The Anacleto Formation is early Campanian.
+It comes from the Anacleto Formation of Patagonia.
 
 ## Classification
 
-The genus Antarctosaurus has a complicated taxonomic history. Von Huene originally assigned multiple species to it, but subsequent studies have considered all but the type species A. wichmannianus as either dubious or belonging to other genera. The potential identity of A. giganteus, based on enormous limb bones suggesting a body mass rivalling Patagotitan, has not been definitively resolved due to the fragmentary nature of the specimens.
+Antarctosaurus wichmannianus is a titanosaur. Many other species once placed in the genus have been moved elsewhere or are regarded as dubious.
 
 ## Open questions
 
-- The holotype may combine more than one individual.
-- The genus-level diagnosis and phylogenetic position require revision.
-- Historical species referrals are heterogeneous.
+- Whether the type bones belong to one animal affects both the diagnosis and its place among titanosaurs.

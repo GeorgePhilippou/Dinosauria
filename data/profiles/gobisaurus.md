@@ -39,41 +39,26 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=84234"
   - cite: "NHM: Gobisaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/gobisaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Gobisaurus (meaning 'Gobi lizard') was a herbivorous ankylosaurid dinosaur from the Early Cretaceous of China, living approximately 121–100 million years ago. It is known from a skull and associated postcranial material discovered in Inner Mongolia and Henan, with the skull's proportions suggesting a body length of up to 5 metres. Like other ankylosaurids, it was heavily armoured with osteoderms and walked on four stocky legs. It was named by Vickaryous, Russell, Currie and Zhao in 2001.
-
-Gobisaurus is classified within Ankylosauridae and represents one of the earlier members of this lineage from Asia, providing data on the early diversification of ankylosaurs in Cretaceous East Asia. Its description helped clarify the distinction between nodosaurids and ankylosaurids in the Asian record. The specimens from the Miaogou and Haoling formations contribute to understanding the distribution of armoured dinosaurs during the Aptian stage.
+Gobisaurus was a large armoured dinosaur from the Early Cretaceous of Inner Mongolia, China.
 
 ## Anatomy & life
 
-The skull of Gobisaurus is broad and low-slung, consistent with the ankylosaurid body plan. Although the full extent of body armour is not completely documented, Gobisaurus likely bore the characteristic fused osteoderms and a tail club seen in derived ankylosaurids. Skull proportions suggest a body length approaching 5 metres.
-
-Gobisaurus helps fill a gap in the Asian ankylosaur record from the early part of the Cretaceous. Its phylogenetic placement within Ankylosauridae and its age inform hypotheses about when and where the ankylosaurid lineage diversified across Laurasia.
+It was a plant-eater with a broad muzzle. Its armour and body are little documented, and no tail club can be confirmed.
 
 ## Fossil record
 
-Gobisaurus domoculus was described in 2001 by Vickaryous, Russell, Currie and Zhao from material collected in China. The species name 'domoculus' refers to the dome-shaped eyes of the skull. Its description added to the growing record of ankylosaurs from the Early Cretaceous of Asia.
-
-Diagnostic skull with poorly documented associated postcranium.
-
-- The skull is the primary diagnostic evidence.
-- A broad muzzle and herbivorous ankylosaur jaw apparatus are documented.
-- A tail club cannot be confidently described for Gobisaurus from the published type material.
+The evidence is chiefly a well-preserved skull. A large skeleton was collected in 1959 and 1960, but the body bones have not been fully described.
 
 ## Where it lived
 
-The Early Cretaceous formations of Inner Mongolia and Henan record varied terrestrial environments ranging from floodplains to more arid settings. Gobisaurus would have been a low-browsing herbivore exploiting ground-level vegetation in these habitats, sharing its environment with theropods, sauropods, and other ornithischians.
+It comes from the Ulansuhai Formation.
 
-One of the primary source formations for Gobisaurus material, dating to the Aptian of the Early Cretaceous.
+## Classification
 
-The Ulansuhai Formation is Early Cretaceous, but its detailed numerical age has varied among correlations.
-
-## Open questions
-
-- Most postcranial material is unpublished or insufficiently described.
-- Formation age and shamosaurine relationships remain approximate.
+It is an ankylosaur, very close to Shamosaurus. It differs from that animal in features of the palate.

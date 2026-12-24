@@ -39,41 +39,31 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/nemegtosaurus.html"
   - cite: "PBDB: Nemegtosaurus occurrences"
     url: "https://paleobiodb.org/navigator/?taxon_id=38671"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Nemegtosaurus (meaning 'Nemegt lizard') was a large sauropod dinosaur from the Late Cretaceous (approximately 72–68 million years ago) of southern Mongolia. It is known exclusively from a skull and lower jaw (mandible) recovered from the Nemegt Formation of the Omnogovi region — the iconic fossil-bearing badlands of the Gobi Desert. Based on comparisons with more complete relatives, the animal was probably around 13 metres or more in length.
-
-Described by Nowinski in 1971, Nemegtosaurus is placed in Nemegtosauridae, a titanosaur family characterised by diplodocoid-like slender skulls. Its skull-only record has generated longstanding debate: some researchers proposed it was the cranial counterpart of the headless Opisthocoelicaudia found in the same formation, potentially representing the same individual or species. Current opinion generally treats them as distinct genera, making Nemegtosaurus an important case study in the challenges of matching isolated skulls with postcranial material.
+Nemegtosaurus was a titanosaur from the Late Cretaceous of Mongolia, named from a skull.
 
 ## Anatomy & life
 
-The skull of Nemegtosaurus is long and low, with slender jaws bearing spatulate teeth restricted to the front of the mouth — a morphology broadly similar to diplodocids but occurring in a titanosaur lineage. This convergence has been informative for understanding how sauropod skull form relates to feeding ecology across independent lineages.
-
-For many years it was proposed that the headless body of Opisthocoelicaudia and the bodiless skull of Nemegtosaurus, both from the Nemegt Formation, might belong to the same animal. Detailed anatomical comparisons have largely led researchers to reject this synonymy and treat them as distinct taxa, but the question has prompted important methodological discussion about how to handle isolated material.
+It was a plant-eater with narrow-crowned teeth that were replaced as they wore.
 
 ## Fossil record
 
-The holotype skull of Nemegtosaurus mongoliensis was recovered from the Nemegt Formation of Mongolia and formally described by Nowinski in 1971. It was one of several remarkable dinosaur discoveries made in the Nemegt Basin during Polish-Mongolian expeditions of the 1960s and 1970s. The genus and species names both refer to the Nemegt locality.
-
-Holotype skull and mandible, with limited possible additional material.
-
-- The type is principally cranial and bears narrow-crowned replacement teeth.
-- It may represent the same animal as the skull-less titanosaur Opisthocoelicaudia, but non-overlapping type material prevents a secure synonymy.
-- A possible additional skull-associated specimen supports titanosaur affinity but does not settle the synonymy.
+The type is a skull with lower jaw. A few other bones have been proposed as belonging to it.
 
 ## Where it lived
 
-The Nemegt Formation preserves a relatively lush fluvial environment compared with the older Djadokhta and Barun Goyot Formations in the same region. Nemegtosaurus would have shared this landscape with other large dinosaurs including Tarbosaurus, Opisthocoelicaudia, Deinocheirus, and Saurolophus.
+It comes from the Nemegt Formation.
 
-Maastrichtian fluvial deposits of the Gobi Desert that produced the holotype skull and mandible of Nemegtosaurus.
+## Classification
 
-Both the type locality and rediscovered localities place the genus in the Maastrichtian Nemegt Formation.
+It is a titanosaur.
 
 ## Open questions
 
-- Whether Nemegtosaurus and Opisthocoelicaudia are synonyms remains unresolved.
-- Postcranial anatomy and adult size are weakly constrained.
+### Is it the same as Opisthocoelicaudia?
+Opisthocoelicaudia, from the same formation, is a skeleton without a skull. They may be one animal, but the type specimens share no bones that can be compared.

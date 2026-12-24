@@ -37,41 +37,26 @@ sources:
     doi: 10.1016/j.jafrearsci.2017.10.015
   - cite: "Natural History Museum Dino Directory: vulcanodon"
     url: "https://www.nhm.ac.uk/discover/dino-directory/vulcanodon.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Vulcanodon ('volcano tooth') was an early sauropod dinosaur from the Early Jurassic of what is now Zimbabwe. Reaching about 6.5 metres in length, it was a quadrupedal herbivore and represents one of the most primitive sauropods known, occupying a key position near the base of the sauropod family tree. The type and only species, Vulcanodon karibaensis, was discovered in 1969 in the uppermost Forest Sandstone Formation near Lake Kariba.
-
-Named by Michael Raath in 1972, Vulcanodon was for many years considered the earliest known true sauropod and remains one of the most basal members of the group. Its discovery helped illuminate the transition from the more slender sauropodomorph body plan to the massive, column-limbed sauropod design. It gives its name to the family Vulcanodontidae, though this grouping is now considered by many researchers to be a grade of basal sauropods rather than a natural clade.
+Vulcanodon was an early sauropod from the Early Jurassic of Zimbabwe. Its name means "volcano tooth".
 
 ## Anatomy & life
 
-Vulcanodon retains several features considered primitive for sauropods, including proportionally shorter neck vertebrae and hindlimbs that, while clearly adapted for quadrupedal stance with columnar limbs, are not as massively built as those of later eusauropods. Its feet retain claws rather than the hoof-like structures of more derived sauropods, and the overall proportions suggest a transitional body form between the facultatively bipedal prosauropods and the obligately quadrupedal eusauropods.
-
-Vulcanodon is one of the earliest sauropods known from Africa, a continent that later in the Jurassic became home to giant sauropods such as Brachiosaurus brancai (now Giraffatitan) and Janenschia from the Tendaguru Formation of Tanzania. Its presence in Early Jurassic Zimbabwe indicates that sauropods had diversified and spread across at least parts of Gondwana shortly after the Triassic–Jurassic boundary.
+Its limbs, pelvis and tail show that it walked on four legs. Its head is unknown.
 
 ## Fossil record
 
-Vulcanodon karibaensis was described in 1972 by Michael Raath from an incomplete skeleton discovered in 1969 on a small island in Lake Kariba, Zimbabwe. The genus name references the volcanic rocks interbedded with the fossil-bearing sediments; the teeth originally associated with the specimen were later found to belong to a carnivorous dinosaur, but the sauropod nature of the skeleton was confirmed by the postcranial anatomy.
-
-One partial postcranial skeleton with limbs, pelvis and tail; skull absent.
-
-- Limbs, pelvis and tail establish an obligate quadrupedal sauropod.
-- Reassessment of the type locality makes it substantially older than the once-assumed Toarcian age, but does not yield a narrow radiometric date.
+One partial skeleton without skull or most of the neck is known.
 
 ## Where it lived
 
-The Early Jurassic aeolian and fluvial deposits near Lake Kariba where Vulcanodon karibaensis was found.
-
-Stratigraphic reassessment places the type in the uppermost Forest Sandstone Formation, probably Sinemurian-Pliensbachian; the exact numerical age remains unresolved.
+It comes from the top of the Forest Sandstone near Lake Kariba. A 2018 study of the site showed that it is older than once thought.
 
 ## Classification
 
-Vulcanodon is the type genus of Vulcanodontidae, a family that has been used to group several basal sauropods, including Barapasaurus and Kotasaurus. However, many phylogenetic analyses do not recover Vulcanodontidae as a natural (monophyletic) group, instead treating these taxa as successive outgroups to Eusauropoda. Vulcanodon's phylogenetic position consistently places it among the most basal members of Sauropoda.
-
-## Open questions
-
-- Formation age and exact position among early sauropods remain uncertain.
+It is one of the early branches of Sauropoda.

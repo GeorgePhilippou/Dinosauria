@@ -38,41 +38,26 @@ sources:
     url: "https://en.wikipedia.org/wiki/Garudimimus"
   - cite: "PBDB: Garudimimus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Garudimimus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Garudimimus (meaning 'Garuda mimic', referring to the divine bird of Hindu and Buddhist mythology) was an ornithomimosaurian theropod from the Late Cretaceous of Mongolia. Estimated at around 4.7 metres in length, it is known from a single specimen — a nearly complete skeleton — discovered in 1981 during a Soviet-Mongolian palaeontological expedition in the Bayanshiree Formation. Its diet was likely omnivorous or herbivorous, consistent with other ornithomimosaurs.
-
-Garudimimus brevipes was formally described by Rinchen Barsbold in 1981 in the same year of its discovery. Initially noted for a small horn-like structure over the eye, this feature was later reinterpreted in a comprehensive redescription in 2005. PBDB now places Garudimimus within Deinocheiridae rather than Ornithomimidae, reflecting revised phylogenetic analyses that group it with Deinocheirus and Beishanlong — an interesting placement given that Deinocheirus was one of the largest theropods ever to exist.
+Garudimimus was an early "ostrich mimic" theropod from the Late Cretaceous of Mongolia, named by Barsbold in 1981 after the bird-like being Garuda.
 
 ## Anatomy & life
 
-Early descriptions of Garudimimus noted a small bony horn above the eye socket, but a comprehensive redescription in 2005 found that this feature had been misidentified and may not represent a genuine horn. The 2005 redescription also revised earlier anatomical interpretations and noted extensive undescribed ornithomimosaur material at the type locality that may represent additional Garudimimus specimens.
-
-Recent phylogenetic analyses place Garudimimus within Deinocheiridae rather than the traditional Ornithomimidae. This grouping unites it with the enormous Deinocheirus, whose arms were discovered in the 1960s but whose full anatomy (revealed in 2014) proved it to be a bizarre, hump-backed, fish-eating giant. The deinocheirid grouping suggests Garudimimus may be more closely related to this unusual lineage than to the more typical ostrich-like ornithomimids.
-
-Ornithomimosaurs broadly are inferred to have been omnivores or herbivores based on their toothless beaks and stomach contents in some specimens. The Bayanshiree Formation habitat was a semi-arid to arid environment in Late Cretaceous Mongolia, supporting a fauna that included ankylosaurs, therizinosaurs, and various theropods. Garudimimus, at nearly 5 metres long, would have been one of the larger herbivore-omnivore animals in this community.
+It had a toothless beak and was two-legged, probably a less specialised runner than later ornithomimids. Whether it ate plants, animals or both is unknown.
 
 ## Fossil record
 
-Garudimimus brevipes was described by Rinchen Barsbold in 1981 in the same year as its discovery during a joint Soviet-Mongolian expedition. The genus name references Garuda, a divine bird-being from Hindu and Buddhist mythology — chosen because of the animal's overall bird-like appearance — and the species name brevipes means 'short foot'. The complete skeleton is housed in the Mongolian Institute of Palaeontology and Geology.
-
-Single partial skeleton including a damaged skull and much of the limbs.
-
-- The type is associated but incomplete and was altered by damage and early reconstruction.
-- It was bipedal but probably less cursorially specialised than Gallimimus-like ornithomimids.
-- Its toothless jaws do not by themselves resolve whether it ate plants, animals or both.
+One partial skeleton includes a damaged skull and much of the legs. A 2005 redescription found that several features once used to define it were not good evidence.
 
 ## Where it lived
 
-The only known locality; the type specimen is the sole known representative of the genus, found during the 1981 Soviet-Mongolian palaeontological expedition.
+It comes from the Bayan Shireh Formation.
 
-Formation age is kept broad because Bayan Shireh correlations remain debated.
+## Classification
 
-## Open questions
-
-- Only one incomplete individual is known.
-- Diet, adult variation and exact formation age remain uncertain.
+It is an early-diverging ornithomimosaur.

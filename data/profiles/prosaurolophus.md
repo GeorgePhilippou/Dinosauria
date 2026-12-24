@@ -47,41 +47,26 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/prosaurolophus.html"
   - cite: "PBDB: Prosaurolophus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Prosaurolophus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Prosaurolophus (meaning 'before Saurolophus') was a large hadrosaurid dinosaur from the Late Cretaceous of North America. Named by Barnum Brown in 1916, it reached about 7.6 metres in length and is known from the Two Medicine, Dinosaur Park, and Belly River Formations of Montana and Alberta. It had a low, forwardly-directed nasal crest that is regarded as the precursor to the larger crest of the related genus Saurolophus.
+Prosaurolophus was a duck-billed dinosaur from the Late Cretaceous of western North America.
 
-Prosaurolophus is scientifically notable for being known from an exceptional number of individuals—24 to 29 specimens, some of them articulated—making it one of the better-sampled hadrosaurs of the Campanian. It belongs to the subfamily Hadrosaurinae (saurolophines) and its excellent fossil record has been used to study ontogeny, population biology, and the evolution of crests in duck-billed dinosaurs.
+## Anatomy & life
+
+It was a plant-eater with a small bony crest on the nose. A soft inflatable display structure there is speculation.
 
 ## Fossil record
 
-Prosaurolophus maximus was named by Barnum Brown in 1916 from material collected in Alberta by the American Museum of Natural History expeditions. The name acknowledges its morphological similarity to, and presumed ancestry of, Saurolophus. A second species, P. blackfeetensis, was later named from Montana material.
-
-With 24 to 29 known individuals including articulated skeletons, Prosaurolophus provides an unusually rich sample for a Cretaceous dinosaur. This has allowed researchers to study individual variation, growth stages from juvenile to adult, and sexual dimorphism, topics that are difficult to investigate in genera known from only one or two specimens.
-
-Numerous complete articulated skulls and multiple partial skeletons of different growth stages.
-
-- Ten articulated skulls document substantial individual and ontogenetic variation.
-- Prosaurolophus blackfeetensis is best treated as a junior synonym of P. maximus in the modern quantitative revision.
-- The small nasal crest is bony; any associated inflatable soft-tissue display structure remains speculative.
+Ten articulated skulls from Alberta, together with partial skeletons, show how it varied and grew.
 
 ## Where it lived
 
-Prosaurolophus lived on the western coastal plain of the Western Interior Seaway during the Campanian. Lush subtropical forests and river deltas provided abundant vegetation. It co-existed with ceratopsians such as Styracosaurus, large tyrannosaurs, and a diverse array of other hadrosaurs including lambeosaurines.
-
-Campanian formation famous for its diversity of dinosaurs; a major source of Prosaurolophus skeletons.
-
-Secure P. maximus material spans the late Campanian Dinosaur Park and Two Medicine formations.
+It is known from the Dinosaur Park Formation and the Two Medicine Formation.
 
 ## Classification
 
-The low, solid nasal crest of Prosaurolophus points forward over the snout and is regarded as an evolutionary precursor to the more elaborate crest of Saurolophus. Studying the series of forms from flat-headed hadrosaurs through Prosaurolophus to Saurolophus has informed hypotheses about how hadrosaur crests evolved for display or vocalisation.
-
-## Open questions
-
-- Soft-tissue structures associated with the crest are unknown.
-- Species-level range depends on accepting P. blackfeetensis synonymy.
+It is a saurolophine hadrosaurid. P. blackfeetensis is treated as the same species as P. maximus.

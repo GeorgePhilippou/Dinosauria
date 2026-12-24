@@ -40,39 +40,30 @@ sources:
     doi: 10.1016/j.cretres.2013.03.006
   - cite: "Natural History Museum Dino Directory: struthiosaurus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/struthiosaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Struthiosaurus (meaning 'ostrich lizard') was a small nodosaurid ankylosaur from the Late Cretaceous of Europe. It reached about 2.5 metres in length — considerably smaller than most ankylosaurs — and has been found across a wide area including Austria, France, Romania, and Spain. Named by Bunzel in 1871, it is one of the oldest scientifically described ankylosaurs and the best-known ankylosaur from Europe.
-
-The diminutive size of Struthiosaurus is widely attributed to insular dwarfism: during the Late Cretaceous, much of what is now central and southern Europe was an archipelago of islands in the Tethys Sea, and island populations frequently evolve reduced body sizes due to limited resources. Struthiosaurus was likely protected by bony armour including cervical half-rings and dorsal osteoderms, compensating for its small stature against predators. Its long taxonomic history is complicated by fragmentary material from multiple localities.
+Struthiosaurus was a small armoured dinosaur from the Late Cretaceous of Europe.
 
 ## Anatomy & life
 
-At roughly 2.5 metres, Struthiosaurus was about half the length of continental North American nodosaurids such as Edmontonia. This size reduction is almost certainly the result of island dwarfism — the well-documented evolutionary trend in which island-dwelling animals evolve smaller body sizes over generations when resources are limited and large predators are absent. The Hateg Basin of Romania has yielded multiple dwarf dinosaurs, including a dwarf sauropod (Magyarosaurus), underscoring the insular nature of Late Cretaceous European environments.
-
-Despite its small size, Struthiosaurus retained the armour characteristic of nodosaurids: bony cervical half-rings protecting the neck, dorsal osteoderms along the back, and likely lateral spines. As a nodosaurid, it lacked the tail club of ankylosaurids but compensated with passive armour. The precise arrangement of armour elements is uncertain because articulated specimens are rare.
-
-The Late Cretaceous European archipelago was home to a distinctive 'Hateg Island' fauna characterised by dwarfed dinosaurs (Magyarosaurus, Zalmoxes, Struthiosaurus), unusual crocodilians, and giant pterosaurs such as Hatzegopteryx. Struthiosaurus was part of this unique insular ecosystem, which provides a natural experiment in understanding how isolation shapes evolutionary trajectories.
+It was a four-legged plant-eater. Any picture of the whole animal combines different specimens and species.
 
 ## Fossil record
 
-Struthiosaurus austriacus was named by Emmanuel Bunzel in 1871 from fragmentary material collected in the Gosau Formation of Austria — one of the earliest Cretaceous dinosaur descriptions from central Europe. The odd name 'ostrich lizard' likely reflects early misinterpretation of the material. Subsequent discoveries in Romania, France, and Spain have expanded the genus, though the validity of some referred species remains debated.
-
-Multiple fragmentary skull and postcranial specimens across three species, plus a Santonian humerus referred as cf. Struthiosaurus.
-
-- No single specimen supplies a complete skeleton.
-- Genus-level range and anatomy are composites across geographically separated species; a Santonian Hungarian humerus was referred only as cf. Struthiosaurus.
+Many fragmentary skull and body bones are divided among three species. No single complete skeleton exists.
 
 ## Where it lived
 
-The type specimen of S. austriacus was recovered from Gosau Formation deposits in the Austrian Alps, representing Late Cretaceous island environments.
+Remains come from the islands of Late Cretaceous Europe, including Austria, Romania and France.
 
-Named species are Campanian-Maastrichtian, while a cf. Struthiosaurus humerus may extend the record into the Santonian.
+## Classification
+
+It is a nodosaurid ankylosaur.
 
 ## Open questions
 
-- Species boundaries and the Santonian referral remain difficult.
+- Species boundaries, and whether an older Hungarian arm bone belongs to the genus, are uncertain.

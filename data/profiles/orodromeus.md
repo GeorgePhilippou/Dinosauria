@@ -47,41 +47,27 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=64337"
   - cite: "Wikipedia: Orodromeus"
     url: "https://en.wikipedia.org/wiki/Orodromeus"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Orodromeus (meaning 'mountain runner') was a small ornithischian dinosaur classified within Thescelosauridae (Orodrominae) from the Late Cretaceous (Campanian, approximately 75 million years ago) of Montana, USA. The type species is Orodromeus makelai. It was about 2 metres long and weighed around 50 kilograms, bipedal and herbivorous, using a horny beak and grinding cheek teeth to process tough plant material. Fossils come primarily from the Two Medicine and Judith River Formations.
-
-Named by Horner and Weishampel in 1988, Orodromeus is placed in Orodrominae within Thescelosauridae. Its original description was associated with a nesting site at Egg Mountain, Montana, where numerous eggs and embryonic material were found — though these eggs were later reidentified as belonging to the troodontid Troodon. This reidentification was a landmark correction in dinosaur nesting research and illustrates how associated eggs can be misidentified.
+Orodromeus was a small plant-eating dinosaur from the Late Cretaceous of Montana. Its name means "mountain runner".
 
 ## Anatomy & life
 
-The eggs associated with Orodromeus at Egg Mountain were originally attributed to this genus, suggesting it incubated its eggs in a precocial style. However, subsequent embryological study by Varricchio and colleagues revealed that the embryos within those eggs belonged to the troodontid theropod Troodon formosus — a significant finding demonstrating how easily eggs and nearby adult skeletons can be incorrectly associated.
-
-Orodromeus was a small, lightly built bipedal ornithopod with long hindlimbs relative to its body size, consistent with active, fast movement. The dentition includes a self-sharpening battery of cheek teeth suitable for processing fibrous vegetation. Its sensory capabilities were probably typical of small cursorial ornithopods.
-
-In the Two Medicine Formation ecosystem, Orodromeus occupied the role of a small herbivore, sharing the landscape with the ceratopsian Einiosaurus, the hadrosaur Hypacrosaurus, and the tyrannosaur Daspletosaurus. Its small size and bipedal agility would have made it a prey item for mid-sized theropods such as Troodon.
+It walked on two legs. A study of its limb bones found a moderate growth rate, in keeping with a small animal. Some close relatives burrowed, but no Orodromeus skeleton has been found in a burrow.
 
 ## Fossil record
 
-Orodromeus makelai was named by Jack Horner and David Weishampel in 1988 from specimens found in the Two Medicine Formation of Montana. The species name honours Bob Makela, Horner's field collaborator who died in 1987. The genus was initially described alongside egg material from Egg Mountain, one of the richest known dinosaur nesting sites in North America.
-
-Several partial skeletons and skulls, including juvenile material.
-
-- The type and referred material establish a small bipedal herbivorous ornithopod.
-- Eggs and nests once assigned to Orodromeus are now attributed chiefly to the troodontid Troodon/Stenonychosaurus complex.
-- Burrowing is plausible for close relatives but is not directly demonstrated for Orodromeus by an in-burrow skeleton.
+Several skulls and partial skeletons of different ages are known.
+The eggs and embryos once famously assigned to it were later recognised as belonging to a troodontid.
 
 ## Where it lived
 
-Middle to Late Campanian floodplain deposits of northern Montana, principal source of Orodromeus skeletal material and the famous Egg Mountain nesting locality.
+It comes from the Two Medicine Formation.
 
-Two Medicine occurrences are late Campanian, approximately 76-74 Ma.
+## Classification
 
-## Open questions
-
-- Some juvenile and nesting associations were historically misidentified.
-- Its exact position within Thescelosauridae varies.
+It is a thescelosaurid ornithopod.

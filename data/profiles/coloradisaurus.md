@@ -41,43 +41,26 @@ sources:
     url: "https://en.wikipedia.org/wiki/Coloradisaurus"
   - cite: "PBDB: Coloradisaurus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Coloradisaurus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Coloradisaurus was a medium-sized prosauropod (sauropodomorph) dinosaur from the Late Triassic of Argentina, approximately 227–206 million years ago (Norian), found in the Los Colorados Formation of La Rioja Province. Estimated at about 4 metres in length, it was an omnivore or herbivore that likely moved on both two and four legs. Its name means 'Los Colorados lizard', referencing the red-coloured formation in which it was found.
-
-Named by José Bonaparte in 1978 and placed within Massospondylidae by PBDB analysis, Coloradisaurus brevis is known from two specimens from the Ischigualasto-Villa Unión Basin. Its classification within Plateosauridae (as assigned by NHM) or Massospondylidae (as per other analyses) reflects ongoing debate about the internal classification of prosauropods. The Los Colorados Formation is a key unit for understanding the composition of Late Triassic South American dinosaur faunas.
+Coloradisaurus was an early sauropodomorph from the Late Triassic of Argentina, named after the Los Colorados rocks.
 
 ## Anatomy & life
 
-Coloradisaurus had a relatively small skull with leaf-shaped teeth that could have processed plant material or small animals, consistent with an omnivorous diet. Its forelimbs were shorter than its hindlimbs, suggesting a primarily bipedal stance with the option of quadrupedal browsing. At about 4 metres long, it was a medium-sized representative of the prosauropod grade.
-
-The Los Colorados Formation overlies the Ischichuca and Ischigualasto Formations, which are famous for producing some of the world's earliest dinosaurs, including Eoraptor and Herrerasaurus. The slightly younger Los Colorados Formation shows a fauna already dominated by dinosaurs rather than the mixed archosaur communities of the underlying beds, illustrating the rapid rise of dinosaurs during the Triassic.
+It was a medium-sized animal that walked on two legs. Plants, or plants with some animal food, are the likely diet.
 
 ## Fossil record
 
-Coloradisaurus brevis was named by José Bonaparte in 1978 from material collected in the Los Colorados Formation of La Rioja Province. The formation's red colouration, which dominates the landscape, gives the genus its name. Two specimens are known from the Ischigualasto-Villa Unión Basin. The specific name brevis means 'short', possibly referencing proportional features of the specimens.
-
-One substantially complete skull and partial postcranial skeleton, with additional referred remains.
-
-- Detailed skull and postcranial studies support massospondylid affinities.
-- Broad herbivory or omnivory is plausible, but exact food and feeding behaviour are not preserved.
+The main specimen preserves a skull, and further body bones of a single individual were described in 2013.
 
 ## Where it lived
 
-Late Triassic red-bed formation in the Ischigualasto-Villa Unión Basin yielding both specimens of Coloradisaurus.
-
-The Los Colorados Formation is Norian-Rhaetian, though its long numerical span is not resolved at every locality.
+It comes from the Los Colorados Formation of La Rioja.
 
 ## Classification
 
-The precise family-level placement of Coloradisaurus has shifted between Plateosauridae and Massospondylidae in different analyses, reflecting the difficulty of resolving prosauropod relationships from the limited known material. Modern cladistic analyses tend to place it closer to Massospondylus than to Plateosaurus, aligning it with Massospondylidae. This debate highlights the still-evolving understanding of early sauropodomorph evolution.
-
-## Open questions
-
-- The formation age is broad.
-- Some referred remains have weaker association.
-- Massospondylid relationships vary modestly.
+It is a massospondylid, a family of early long-necked plant-eaters.

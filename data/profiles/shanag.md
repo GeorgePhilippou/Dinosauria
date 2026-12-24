@@ -35,41 +35,26 @@ sources:
     doi: "10.1206/0003-0082(2007)3557%5B1:ASDTFS%5D2.0.CO;2"
   - cite: "Natural History Museum Dino Directory: shanag"
     url: "https://www.nhm.ac.uk/discover/dino-directory/shanag.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Shanag was a very small carnivorous theropod from the Early Cretaceous of Mongolia. Known only from fragmentary skull material, it appears to have been a very small animal. The NHM places it broadly within Saurischia, and its precise phylogenetic position remains uncertain due to the limited fossil material.
-
-Named by Turner, Hwang, and Norell in 2007, Shanag ashile takes its genus name from the ritual masked dancers of the Mongolian Buddhist Tsam festival. The species name references the Ashile locality where the fossils were found. Though fragmentary, Shanag is significant as one of the few very small Early Cretaceous theropods known from the region, and its skull fragments display features suggestive of troodontid or dromaeosaurid affinity, though assignment has proven difficult.
+Shanag was a small dromaeosaurid from the Early Cretaceous of Mongolia, named by Turner and colleagues in 2007 after the dancers of the Buddhist Tsam festival.
 
 ## Anatomy & life
 
-Its small size suggests it occupied a niche as a predator of insects, small vertebrates, or other invertebrates in the Early Cretaceous Mongolian ecosystems. Its small body would also have reduced water requirements in what was likely a seasonally dry environment.
-
-The Early Cretaceous beds of central Mongolia are not as intensively sampled as the famous Late Cretaceous Gobi sites, making any find from these formations scientifically valuable. Shanag adds to growing evidence that small maniraptorans were diverse in Central Asia well before the Late Cretaceous radiation more familiar from better-known sites.
+It was a small predatory theropod. Little else is certain.
 
 ## Fossil record
 
-Shanag ashile was described in 2007 by Turner, Hwang, and Norell from skull fragments collected at the Öösh locality in central Mongolia. The genus name honours the colourful Tsam festival dancers of Mongolian Buddhist tradition, while the species name refers to the Ashile (Öösh) provenance of the specimen. The holotype consists solely of partial skull bones, limiting detailed anatomical reconstruction.
-
-Partial jaw, vertebra and limb fragments from one individual.
-
-- Its dromaeosaurid affinity is supported, but subfamily placement varies.
-- Body length is not estimated here because almost all full-body anatomy is extrapolated.
+One very fragmentary specimen preserves mainly jaw bone with a few body bones.
 
 ## Where it lived
 
-Skull fragments of Shanag were recovered from Early Cretaceous fluvial deposits at the Öösh locality.
-
-The Oosh Formation is Hauterivian-Barremian.
+It comes from the Öösh Formation.
 
 ## Classification
 
-The precise placement of Shanag within Maniraptora is debated. Turner and colleagues suggested possible dromaeosaurid or basal paravian affinity, but the fragmentary nature of the material prevents a definitive conclusion. Some analyses have placed it as a basal member of Paraves, near the common ancestor of dromaeosaurids, troodontids, and birds.
-
-## Open questions
-
-- The sole specimen is extremely incomplete.
+It is a dromaeosaurid, with its subfamily uncertain.

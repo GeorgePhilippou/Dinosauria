@@ -38,43 +38,26 @@ sources:
     url: "https://en.wikipedia.org/wiki/Eustreptospondylus"
   - cite: "PBDB: Eustreptospondylus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Eustreptospondylus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Eustreptospondylus (meaning 'well-curved vertebra') was a large carnivorous megalosaurid theropod from the Middle Jurassic of England, estimated at around 7 metres in length. It lived approximately 165 million years ago during the Callovian stage, at a time when Europe was a series of shallow tropical island archipelagos rather than a continent. The sole known specimen comes from the Oxford Clay Formation of Oxfordshire, England, and represents a juvenile individual — meaning adult animals may have been considerably larger.
-
-Eustreptospondylus oxoniensis was formally described by Alick Walker in 1964 from a nearly complete skeleton originally discovered near Oxford in the nineteenth century and housed in the University Museum of Natural History. It is one of the best-known large Jurassic theropods from Britain and provides critical information about Middle Jurassic predatory dinosaur diversity in Europe. PBDB places it within Eustreptospondylinae (Megalosauridae).
+Eustreptospondylus was a predatory theropod from the Middle Jurassic of England. Its name means "well-curved vertebra".
 
 ## Anatomy & life
 
-During the Callovian, much of what is now western Europe lay beneath warm shallow seas, with terrestrial environments restricted to low-lying island groups. The Oxford Clay Formation, which preserves Eustreptospondylus, was deposited in a shallow marine setting, and it has been suggested the specimen may have drifted or swum between islands after death. This unusual depositional context sheds light on the insular ecology of Jurassic European dinosaurs.
+It was a two-legged land carnivore with serrated teeth.
 
 ## Fossil record
 
-The specimen that would become Eustreptospondylus was found near Oxford in the nineteenth century and was initially attributed to Megalosaurus, the first theropod ever named. Alick Walker described it as a new genus and species, Eustreptospondylus oxoniensis ('well-curved vertebra of Oxford'), in 1964. The holotype is a sub-adult individual, complicating size estimates for full-grown animals.
-
-One relatively complete subadult partial skeleton with incomplete skull.
-
-- The holotype is not an adult and lacks parts of the skull, limbs and tail.
-- Marine burial does not show that the animal was aquatic.
-- Serrated teeth and theropod anatomy support terrestrial carnivory.
+One relatively complete but partial skeleton of an animal that was not yet adult is known, with part of the skull.
 
 ## Where it lived
 
-Eustreptospondylus is among the most important dinosaur specimens in British collections, as one of the most complete Middle Jurassic theropods known from the UK. Its nearly complete skeleton allows detailed comparison with other megalosaurids worldwide and continues to inform studies of Jurassic theropod evolution and biogeography. The specimen is a centrepiece of the Oxford University Museum of Natural History.
-
-The only known locality; the holotype nearly complete skeleton is housed at the University Museum of Natural History, Oxford.
-
-Restricted to the upper Callovian Peterborough Member of the Oxford Clay Formation.
+It was found in the Oxford Clay, a marine deposit. The carcass had drifted out to sea, which does not mean the animal lived in water.
 
 ## Classification
 
-Eustreptospondylus is placed within Megalosauridae, a family of large Jurassic and Cretaceous tetanuran theropods best known from Europe and Africa. Its close relative Megalosaurus holds the distinction of being the first dinosaur formally described (1824). Megalosaurids occupied the top predator niche across much of the Jurassic world before being partially replaced by carcharodontosaurids and spinosaurids in the Cretaceous.
-
-## Open questions
-
-- Only one subadult skeleton is securely known.
-- Adult dimensions and exact megalosaurid position are uncertain.
+It is a member of Megalosauridae. A 2008 study redescribed its anatomy in detail.

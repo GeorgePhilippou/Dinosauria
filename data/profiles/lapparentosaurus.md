@@ -39,41 +39,26 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=65915"
   - cite: "NHM: Lapparentosaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/lapparentosaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Lapparentosaurus was a large herbivorous sauropod dinosaur that lived during the Middle Jurassic, approximately 169–164 million years ago, in what is now Madagascar. It belongs to the clade Titanosauriformes within Macronaria, making it one of the earlier members of the line that would eventually give rise to titanosaurs. The genus is estimated to have reached a substantial body size typical of Jurassic sauropods, though precise length figures are uncertain due to fragmentary remains.
+Lapparentosaurus was a sauropod from the Middle Jurassic of Madagascar, named in honour of the palaeontologist Albert de Lapparent.
 
-Lapparentosaurus was named in 1986 by palaeontologist José Bonaparte in honour of Albert-Félix de Lapparent, the French geologist and palaeontologist who did pioneering work on African dinosaurs. Because all known specimens lack skulls, reconstructions of its head rely on comparisons with related titanosauriforms. Its Madagascan provenance is scientifically significant as it provides evidence of a diverse Jurassic sauropod fauna on the island, which was still connected to the Gondwana landmass at that time.
+## Anatomy & life
+
+It was a four-legged plant-eater. Its head is unknown, and the appearance of adults is uncertain.
 
 ## Fossil record
 
-Lapparentosaurus was described in 1986 by José Bonaparte based on partial skeletal material collected in Madagascar. Bonaparte named it in honour of Albert-Félix de Lapparent, the French palaeontologist who made significant contributions to the study of African and Saharan dinosaurs. The type species is Lapparentosaurus madagascariensis, with the species name reflecting its Madagascan origin.
-
-Disarticulated postcranial remains from several mostly juvenile individuals.
-
-- Growth rings and bone tissues provide information on juvenile development.
-- Most body reconstruction combines bones from different individuals.
-- Its exact position among early eusauropods is not stable.
+Separate body bones from several mostly young individuals are known. Growth rings in the bones give information about how they grew.
 
 ## Where it lived
 
-Because no skulls have been recovered, key features of Lapparentosaurus such as tooth morphology and feeding apparatus remain unknown. The postcranial skeleton suggests a large-bodied quadrupedal herbivore typical of Jurassic sauropods. Reconstructions therefore involve considerable inference based on related taxa, and should be treated as approximate.
-
-The presence of a titanosauriform in Middle Jurassic Madagascar is important for understanding how this major sauropod lineage dispersed across Gondwana before the breakup of the southern supercontinent. Madagascar at this time maintained land connections that allowed faunal exchange between Africa and other Gondwanan regions.
-
-Partial postcranial skeletons lacking skulls were recovered from these Middle Jurassic continental sediments.
-
-The Isalo III fauna is generally Bathonian; correlations and local horizon control remain approximate.
+It comes from the Isalo III beds of the Mahajanga Basin.
 
 ## Classification
 
-Bonaparte placed Lapparentosaurus within Macronaria, a major clade of sauropods, and subsequent studies have positioned it within Titanosauriformes — the group ancestral to the highly successful titanosaurs of the Cretaceous. This placement makes it one of the geologically older members of this lineage. Its exact position within Titanosauriformes remains somewhat uncertain given the incomplete nature of the material.
-
-## Open questions
-
-- The material is disarticulated, mostly immature and lacks a skull.
-- Age, hypodigm and phylogenetic position require further specimen-level work.
+It is an early eusauropod whose exact position is unstable.

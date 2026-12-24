@@ -1,6 +1,6 @@
 ---
 name: Chinshakiangosaurus
-species: Chinshakiangosaurus zhongheensis
+species: Chinshakiangosaurus chunghoensis
 meaning: Chinshakiang lizard
 pronunciation: jing-sha-kiang-oh-sore-us
 status: provisionally valid but fragmentary
@@ -14,7 +14,7 @@ found_in: [China]
 fossil_record: 1
 fossil_record_note: Fragmentary, poorly associated material prevents precise size, posture or phylogenetic claims.
 classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropodiformes, Sauropoda]
-summary: Chinshakiangosaurus chunghoensis was an early sauropod or near-sauropod from the Fengjiahe Formation of Yunnan, China. The accepted species spelling is chunghoensis, and the fragmentary skeleton is Early Jurassic rather than Late Jurassic.
+summary: "Chinshakiangosaurus chunghoensis was an early sauropod or near-sauropod from the Fengjiahe Formation of Yunnan, China. The accepted species spelling is chunghoensis, and the fragmentary skeleton is Early Jurassic rather than Late Jurassic."
 sites:
   - name: Fengjiahe Formation
     region: Yunnan Province, China
@@ -36,43 +36,26 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/chinshakiangosaurus.html"
   - cite: "PBDB: Chinshakiangosaurus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Chinshakiangosaurus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Chinshakiangosaurus was an early sauropod dinosaur from the Early Jurassic of Yunnan Province, China, found in the Fengjiahe Formation. It is one of the earliest large sauropods from China. Its name means 'Chinshakiang lizard', after the local name for the Jinsha River (Chinsha River) in Yunnan.
-
-Described by Yeh in 1975, Chinshakiangosaurus zhongheensis is known only from fragmentary skeletal material, making its phylogenetic placement uncertain—it is currently placed as a basal sauropod with no family assignment. The fragmentary nature of the specimen means its relationships within early Sauropoda remain unresolved, but its Early Jurassic age makes it relevant to understanding the initial diversification of sauropods from sauropodomorph ancestors.
+Chinshakiangosaurus was a very early sauropod, or close relative of the sauropods, from the Early Jurassic of Yunnan, China.
 
 ## Anatomy & life
 
-Chinshakiangosaurus is known only from a fragmentary skeleton, so its size is poorly constrained. Without complete limb bones or vertebral columns, these estimates carry significant uncertainty. The limited available material has prevented confident assignment to any sauropod family.
-
-The Early Jurassic of Yunnan is an important window into the early evolution of sauropods. The Fengjiahe and adjacent formations have yielded several early sauropods and sauropodomorphs, including the better-known Lufengosaurus. Chinshakiangosaurus, if its estimated size is accurate, was already a large animal at this early stage of sauropod evolution, consistent with the rapid size increase seen across early sauropodomorphs.
+It was a plant-eater. A ridge on the lower jaw has been read as the attachment of a fleshy cheek, which early sauropodomorphs may have had, although soft tissue is not preserved.
 
 ## Fossil record
 
-Chinshakiangosaurus zhongheensis was described in 1975 by Yeh from fragmentary skeletal remains collected in Yunnan Province, China. The genus name references the Chinshakiang (Jinsha) River, while the species name refers to the Zhonghe area. The material is limited to partial elements that do not include cranial bones, making detailed morphological assessment difficult.
-
-A fragmentary skeleton including a partial dentary, vertebrae and limb elements.
-
-- The best-known element is a partial lower jaw with teeth, accompanied by fragmentary postcranial bones.
-- Its jaw suggests a fleshy cheek is possible, but soft tissue and exact feeding mechanics are not preserved.
+The best-known piece is a partial lower jaw with teeth, accompanied by fragmentary body bones. Whether all of it belongs to one animal needs checking.
 
 ## Where it lived
 
-Early Jurassic continental formation in Yunnan that yielded the fragmentary type material of Chinshakiangosaurus.
-
-The Fengjiahe Formation is Early Jurassic, broadly Hettangian-Sinemurian.
+It comes from the Fengjiahe Formation, which is not narrowly dated.
 
 ## Classification
 
-Due to the fragmentary and poorly documented nature of Chinshakiangosaurus, some researchers have questioned its validity as a distinct genus. Without revision using modern phylogenetic methods and well-preserved comparative material, its classification must be treated cautiously. Future fieldwork in the Fengjiahe Formation could yield more complete material that would help resolve its status.
-
-## Open questions
-
-- The diagnosis and association of the material need renewed study.
-- Its position as basal sauropod or close sauropodiform varies.
-- The formation is not narrowly dated.
+A 2007 redescription of the jaw found a mix of early sauropodomorph and sauropod features and placed it among the earliest sauropods known.

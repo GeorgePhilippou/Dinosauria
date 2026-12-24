@@ -41,40 +41,27 @@ sources:
     url: "https://en.wikipedia.org/wiki/Beipiaosaurus"
   - cite: "PBDB: Beipiaosaurus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Beipiaosaurus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Beipiaosaurus was a medium-sized therizinosauroid theropod from the Early Cretaceous of northeastern China. Found in the Yixian Formation of Liaoning Province, it reached about 2 metres in length and is distinguished by elongated, broad claws and a herbivorous or omnivorous diet unusual for theropods. Its name means 'Beipiao lizard', after the city near which it was discovered.
-
-Described by Xu, Tang, and Wang in 1999, Beipiaosaurus was among the largest dinosaurs known from direct fossil evidence of feathering at the time of its description, predating the discovery of Yutyrannus. Impressions preserved alongside skeletal remains revealed two distinct types of feather structures, including unusually elongated, broad filamentous feathers on the body. These findings were pivotal for understanding the diversity of feather types among non-avian theropods.
+Beipiaosaurus was a feathered therizinosaur from the Early Cretaceous of Liaoning, China, described by Xu Xing and colleagues in 1999.
 
 ## Anatomy & life
 
-Beipiaosaurus preserves two types of filamentous integumentary structures: fine, hair-like protofeathers similar to those in other coelurosaurs, and unusually broad, elongated single-filament structures named EBFFs (elongated broad filamentous feathers). The EBFFs may have served a display function rather than insulation or flight. Feather colour has been inferred as brownish based on melanosome analysis.
-
-Unlike most theropods, Beipiaosaurus was herbivorous or omnivorous, as indicated by its leaf-shaped teeth, broad torso, and large claws suited to pulling vegetation. It belongs to the Therizinosauroidea, a clade of herbivorous coelurosaurs that convergently evolved a plant-eating lifestyle from carnivorous ancestors. Its forelimbs bore large, curved claws similar to those of its much larger relative Therizinosaurus.
-
-Before Yutyrannus was described in 2012, Beipiaosaurus was cited as one of the heaviest theropods known from direct evidence of feathering. Its combination of bird-like body plan, herbivorous adaptations, and diverse feather types made it a landmark specimen in the study of non-avian dinosaur integument and the evolution of feathers.
+Its skin carried fine filaments and also unusually long, broad ones, both preserved directly. The purpose of the broad filaments is unknown.
+Its group's anatomy suggests a diet of plants or a mixture of foods.
 
 ## Fossil record
 
-The first Beipiaosaurus remains were found in 1996 in the Yixian Formation of Liaoning, China, and formally described by Xu Xing, Tang Zhilu, and Wang Xiaolin in 1999 as Beipiaosaurus inexpectus, with the specific name meaning 'unexpected' to reflect its surprising mix of theropod and herbivorous features. Three specimens are currently reported from the region.
-
-Multiple partial skeletons, several with extensive feather impressions.
-
-- Both ordinary filamentous feathers and unusually long broad filaments are directly preserved.
-- Herbivory or omnivory is plausible from therizinosaur anatomy, but exact food items are not preserved.
+Several partial skeletons are known, some with extensive feather impressions. Not every specimen preserves the same parts.
 
 ## Where it lived
 
-Exceptionally well-preserved Early Cretaceous Lagerstätte yielding the primary Beipiaosaurus specimens with feather impressions.
+It is part of the Jehol Biota of the Yixian Formation.
 
-The Jianshangou beds of the Yixian Formation are early Aptian, close to 125 million years old.
+## Classification
 
-## Open questions
-
-- Not every specimen preserves the same anatomy.
-- The function of the elongated broad filaments is unknown.
+Beipiaosaurus is a relatively early member of Therizinosauria.

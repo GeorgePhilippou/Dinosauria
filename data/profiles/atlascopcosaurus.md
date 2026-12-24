@@ -39,40 +39,30 @@ sources:
     url: "https://en.wikipedia.org/wiki/Atlascopcosaurus"
   - cite: "PBDB: Atlascopcosaurus occurrence data"
     url: "https://paleobiodb.org/navigator/?taxon_id=57103"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Atlascopcosaurus loadsi was a small herbivorous ornithopod dinosaur from the Early Cretaceous of Victoria, Australia. It is known from fragmentary dental and jaw material recovered from the Eumeralla Formation (also known from the Strzelecki Group exposures) at sites near Dinosaur Cove along the Victorian coast. The genus is named in honour of Atlas Copco, the mining equipment company that provided drilling machinery used during excavations.
-
-Described by Rich and Rich (Vickers-Rich) in 1989, Atlascopcosaurus is placed within Elasmaria, a clade of basal ornithopods thought to have inhabited Gondwana. Its Australian provenance is significant, as it inhabited a polar or near-polar environment during the Early Cretaceous, when Victoria was within the Antarctic Circle. This makes it part of a unique dinosaur fauna adapted to the prolonged polar darkness that characterised these high-latitude habitats.
+Atlascopcosaurus was a small plant-eating ornithopod from the Early Cretaceous of Victoria, Australia. It is named after the Atlas Copco company.
 
 ## Anatomy & life
 
-Atlascopcosaurus is known from fragmentary jaw material and teeth, limiting detailed anatomical description. The teeth are characterised by features consistent with a basal ornithopod, including relatively simple crown morphology suited to herbivory. It appears to have been among the smaller ornithopods known from Australia. Classification within Elasmaria reflects its similarities to other Gondwanan ornithopods.
-
-Atlascopcosaurus is part of a distinctive polar dinosaur assemblage from the Eumeralla Formation that provides crucial evidence for dinosaur life at high latitudes. Australian Early Cretaceous dinosaurs occupied an isolated landmass connected to Antarctica, meaning this fauna evolved largely in isolation from contemporaneous Asian and North American communities. The fragmentary nature of Atlascopcosaurus material highlights the challenges of recovering and interpreting polar fossil vertebrates.
+Only jaws and teeth are known, so its body, size and gait are inferred from related animals.
 
 ## Fossil record
 
-Atlascopcosaurus loadsi was described by Thomas Rich and Patricia Vickers-Rich in 1989 from jaw fragments found at Dinosaur Cove, Victoria. The generic name honours Atlas Copco, whose compressed-air drilling equipment was essential for excavating the hard rock in which the fossils were entombed. The species name recognises William Loads of Atlas Copco Australia. Excavation at Dinosaur Cove was an extraordinarily difficult undertaking, involving tunnelling into sea cliffs.
-
-A partial maxilla plus isolated dentaries and teeth.
-
-- The holotype is a partial maxilla with teeth.
-- Modern Australian reviews retain it provisionally as valid while recognising weak phylogenetic resolution.
+The name-bearing specimen is part of an upper jaw with teeth. Isolated lower jaws and teeth have also been assigned to it.
 
 ## Where it lived
 
-During the Early Cretaceous, Victoria was located within the Antarctic Circle at approximately 75–80 degrees south latitude. This meant Atlascopcosaurus endured several months of complete polar darkness each year. Whether these dinosaurs were resident year-round or migrated is debated. The presence of large-eyed relatives like Leaellynasaura from the same formation has been used to argue for year-round residence with adaptations for low-light conditions.
+It comes from the Eumeralla Formation, laid down in the rift between Australia and Antarctica.
 
-Fragmentary jaw and dental material of Atlascopcosaurus was found in coastal cliffs at Dinosaur Cove, one of the most productive Early Cretaceous polar dinosaur sites in the world.
+## Classification
 
-The Eumeralla Formation material is Albian rather than spanning most of the Early Cretaceous.
+It is an ornithopod, retained as a valid name although its relationships are poorly resolved.
 
 ## Open questions
 
-- The diagnosis relies on limited dental characters.
-- Its exact position within Gondwanan ornithopods is unresolved.
+- The diagnosis rests on a small number of tooth features.

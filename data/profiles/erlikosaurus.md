@@ -36,41 +36,26 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/erlikosaurus.html"
   - cite: "PBDB: Erlikosaurus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Erlikosaurus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Erlikosaurus (named after Erlik, a demon-king in Mongolian mythology) was a therizinosaurian theropod from the Late Cretaceous of Mongolia. Estimated at around 3.4 metres in length, it is known from a skull and partial skeleton, making it one of the better-understood members of Therizinosauria. Unlike most theropods, therizinosaurs were herbivorous or omnivorous, with leaf-shaped teeth, a broad pelvis, and long curved claws used for pulling down vegetation rather than catching prey.
-
-Erlikosaurus andrewsi was described by Barsbold and Perle in 1980 from the Baynshire Formation of Mongolia. Its well-preserved skull provided important information about therizinosaurian cranial anatomy, including the structure of the elongated snout and the nature of its dentition. The genus is placed within Therizinosauria, sometimes called segnosaurs, a group of coelurosaurs that evolved a fundamentally herbivorous lifestyle convergently with sauropods and ornithischians.
+Erlikosaurus was a therizinosaur from the Late Cretaceous of Mongolia. It has the best-preserved skull known for that unusual group of theropods.
 
 ## Anatomy & life
 
-The skull of Erlikosaurus is among the most complete known from Therizinosauria, featuring a long, low snout and small, leaf-shaped teeth arranged in a battery suitable for processing plant material. Unlike many theropods with pointed, serrated teeth for gripping prey, Erlikosaurus's dentition reflects a dietary shift toward herbivory. The snout may have been used for selective cropping of vegetation.
-
-Therizinosaurs represent one of palaeontology's most striking examples of major dietary evolution within a traditionally carnivorous lineage. Descended from theropod ancestors, they evolved many features convergently with herbivorous ornithischians: broad hips, large guts, and leaf-shaped teeth. Erlikosaurus's anatomy documents this transition, showing a mosaic of retained theropod features alongside derived herbivore adaptations.
-
-In the Late Cretaceous of Mongolia, therizinosaurs like Erlikosaurus occupied an unusual ecological position among theropods — primarily herbivorous, they would have competed more with ornithopods and ankylosaurs than with predatory dinosaurs. The long forearms and clawed hands of therizinosaurs are thought to have been used for raking and pulling down leafy branches, possibly reaching higher vegetation than could contemporaneous low-browsing herbivores.
+The skull had a horny beak and small leaf-shaped teeth suited mainly to plants. Much of the body is restored from relatives.
 
 ## Fossil record
 
-Erlikosaurus andrewsi was described by Rinchen Barsbold and Altangerel Perle in 1980 from material collected in the Gobi Desert of Mongolia. The genus is named after Erlik Khan, the god of the underworld in Mongolian and Turkic mythology, while the species honours Roy Chapman Andrews, the American explorer whose expeditions to Mongolia in the 1920s revolutionised dinosaur palaeontology.
-
-Nearly complete skull with incomplete associated postcranial skeleton.
-
-- The skull has a keratin-covered beak and small leaf-shaped teeth consistent with predominantly plant processing.
-- Large claws and a broad trunk are inferred partly from other therizinosaurs because the type is incomplete.
-- A plant-heavy diet is well supported, but exact foods and any animal matter are unknown.
+The main specimen preserves a nearly complete skull and an incomplete skeleton. CT scanning has allowed the skull to be taken apart digitally and restored.
 
 ## Where it lived
 
-The only confirmed locality; Turonian-age deposits in the Mongolian Gobi Desert have produced material including the well-preserved skull of Erlikosaurus.
+It comes from the Bayan Shireh Formation.
 
-Uses the broad current age range of the Bayan Shireh Formation rather than false single-million-year precision.
+## Classification
 
-## Open questions
-
-- Much of the postcranium is missing.
-- The formation numerical age and detailed feeding ecology remain uncertain.
+Erlikosaurus belongs to Therizinosauridae.

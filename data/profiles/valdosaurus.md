@@ -10,7 +10,7 @@ age_note: Barremian, about 125.8-121.4 million years ago
 length_m: 3
 mass_kg: null
 diet: Herbivore
-found_in: [England, Niger, Romania, United Kingdom]
+found_in: [England, United Kingdom]
 fossil_record: 1
 fossil_record_note: "No secure complete skull or skeleton; size remains approximate."
 classification: [Dinosauria, Ornithischia, Ornithopoda, Dryosauridae]
@@ -43,39 +43,26 @@ sources:
     url: "https://stratigraphy.org/chart/"
   - cite: "Natural History Museum Dino Directory: valdosaurus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/valdosaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Valdosaurus ('Wealden lizard') was a small ornithopod dinosaur from the Early Cretaceous of England. Reaching about 3 metres in length, it was a bipedal herbivore known from postcranial bones, teeth, and dentary elements rather than a complete skeleton. Fossils are primarily known from the Wealden Group of southern England, with additional material tentatively referred to from Romania and Niger.
-
-Named by Peter Galton in 1975, Valdosaurus canaliculatus is placed within Dryosauridae, a family of relatively advanced ornithopods that also includes the African and North American Dryosaurus. Its presence in both England and possibly other regions during the Early Cretaceous provides data on the global distribution of dryosaurids and their persistence from the Jurassic into the Cretaceous.
+Valdosaurus was a small plant-eating ornithopod from the Early Cretaceous of southern England. Its name means "Wealden lizard".
 
 ## Anatomy & life
 
-Known material of Valdosaurus includes femora, other hindlimb elements, teeth, and dentary fragments, but no complete skull or skeleton has been described. Its assignment to Dryosauridae is based on femoral morphology consistent with that family. Without cranial material, many aspects of its dietary specialisation remain inferred from comparison with better-known dryosaurids such as Dryosaurus and Dysalotosaurus.
-
-Material from Romania and Niger has at various times been tentatively referred to Valdosaurus, potentially extending its known range, but these referrals are uncertain given the fragmentary nature of the specimens. If correct, this wide distribution would reflect the geographic connections between Early Cretaceous Laurasian landmasses. Most researchers treat these referrals with caution pending more diagnostic material.
+It was a two-legged dryosaurid. Its head is essentially unknown.
 
 ## Fossil record
 
-Valdosaurus canaliculatus was named by Peter Galton in 1975 from Early Cretaceous Wealden material from the Isle of Wight and elsewhere in southern England. The generic name references the Wealden, the collective term for a series of Early Cretaceous non-marine deposits across southern England and the southern North Sea area. The species name canaliculatus refers to a groove (channel) on the femur.
-
-Paired type femora plus limited referred British postcranial material.
-
-- African and other historical referrals have largely been excluded.
-- The limited type makes precise size and anatomy dependent on referred specimens.
+The name rests on a pair of thigh bones. Later finds, mostly of the legs, include a partly joined individual with much of the tail and pelvis, described in 2016.
 
 ## Where it lived
 
-Valdosaurus lived in the fluvial and lagoonal environments of the Wealden Basin, sharing its habitat with large predators such as Baryonyx and Neovenator, sauropods, and other ornithopods including Iguanodon and Hypsilophodon. As a relatively small herbivore, it likely occupied a different feeding niche from the large iguanodonts, perhaps browsing on lower vegetation along watercourses.
+It comes from the Wessex Formation of the Isle of Wight, with other British material.
 
-Primary source of Valdosaurus material; the Isle of Wight Wealden is one of England's richest Early Cretaceous dinosaur sites.
+## Classification
 
-Secure Isle of Wight material is Barremian.
-
-## Open questions
-
-- Referral of non-type bones and diagnostic strength remain uncertain.
+It is a dryosaurid. African and other foreign records once assigned to it have largely been rejected.

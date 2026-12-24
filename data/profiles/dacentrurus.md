@@ -51,41 +51,31 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/dacentrurus.html"
   - cite: "PBDB: Dacentrurus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Dacentrurus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Dacentrurus was a large stegosaur from the Late Jurassic of Western Europe, approximately 155–145 million years ago (Kimmeridgian to Tithonian), with fossils known from England, France, Portugal, and Spain. Reaching about 6 metres in length, it was a quadrupedal herbivore bearing paired rows of bony plates and spikes along its back and tail. Its name, meaning 'pointed tail', highlights the prominent tail spikes (thagomizer) that characterised the genus.
-
-Named by Frederick Augustus Lucas in 1902, Dacentrurus armatus holds the distinction of being the first stegosaur ever discovered, though it was initially described before the concept of Stegosauria was formalised. With 31 PBDB occurrences across multiple European countries and formations, it is one of the most geographically widespread stegosaurs known, confirming that during the Late Jurassic it ranged widely across the shallow-sea-divided European archipelago.
+Dacentrurus was a large stegosaur from the Late Jurassic of western Europe, and the first stegosaur described from the European Upper Jurassic. Its name means "pointed tail".
 
 ## Anatomy & life
 
-Dacentrurus had a combination of smaller dorsal plates along its neck and back transitioning to larger, more spike-like structures towards the tail, culminating in the thagomizer (tail spike cluster). This pattern differs somewhat from Stegosaurus, which had prominent, flat plates along the entire dorsum. The variation in plate-to-spike morphology along the body may have served both display and defensive functions.
-
-Dacentrurus is known from England, France, Portugal, Spain, and possibly other regions, making it one of the most geographically widespread Jurassic dinosaurs from Europe. During the Late Jurassic, Europe was a series of low-lying islands and peninsulas separated by shallow seas. Dacentrurus's wide range suggests either multiple island-hopping events or that the landmasses it inhabited were more connected than often depicted.
-
-Portugal's Lourinhã Formation is one of the best Late Jurassic sites in Europe, preserving Dacentrurus alongside sauropods, theropods, and other ornithischians. The Portuguese assemblage is particularly important because it includes multiple stegosaurs (including Miragaia) and shows stegosaur diversity comparable to contemporary Asian faunas. This suggests active exchange of faunal elements between Europe and other Mesozoic landmasses during the Jurassic.
+It was a four-legged plant-eater with low-crowned teeth, plates and tail spines. How the armour was arranged is not preserved.
 
 ## Fossil record
 
-Dacentrurus armatus was named by Frederick Augustus Lucas in 1902 from material originally collected from the Kimmeridge Clay of England and described by Richard Owen in 1875 as Omosaurus. When Lucas renamed it Dacentrurus to avoid a name conflict, it became the formally valid name for what is historically the first stegosaur ever described from scientific specimens. Earlier descriptions were informal or incomplete.
-
-Partial type skeleton plus several referred partial skeletons and isolated elements.
-
-- The name is based on a partial postcranial skeleton from the Kimmeridge Clay of England.
-- European material includes vertebrae, girdle and limb bones, plates and tail spines, but no single complete skeleton.
-- Its low-crowned teeth and stegosaur anatomy support herbivory and quadrupedal locomotion; exact size and armour arrangement are reconstructed from incomplete individuals.
+The name rests on a partial skeleton from England. Other partial skeletons and separate bones from Portugal and Spain have been referred, including a relatively complete body skeleton described in 2025. No single complete animal is known.
 
 ## Where it lived
 
-Late Jurassic coastal and fluvial deposits in Portugal yielding significant Dacentrurus material alongside other well-known dinosaurs.
+Remains come from England, France, Portugal and Spain.
 
-The broad range covers accepted western European records; it must not be inferred from PBDB occurrence counts alone.
+## Classification
+
+Dacentrurus is a stegosaur. A 2008 review confirmed it as a valid species.
 
 ## Open questions
 
-- Some Iberian referrals do not overlap sufficiently with the English type.
-- Maximum body size and plate arrangement are not directly preserved.
+### Is Miragaia the same animal?
+The Portuguese Miragaia was named from parts that cannot be compared with the English type of Dacentrurus, and its separate status has been challenged.

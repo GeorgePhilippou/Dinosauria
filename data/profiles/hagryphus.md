@@ -39,41 +39,26 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=71334"
   - cite: "NHM: Hagryphus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/hagryphus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Hagryphus (meaning 'Ha's griffin', referencing the Egyptian god of the western desert) was a large omnivorous oviraptorosaurian theropod from the Late Cretaceous of Utah, USA. The known material is limited to a left hand, fragmentary metatarsals, and pedal phalanges, making it one of the more fragmentarily known oviraptorosaurs. It was named by Zanno and Sampson in 2005.
-
-Hagryphus giganteus was, at the time of its description, one of the largest oviraptorosaurs known from North America. Placed within Caenagnathidae (family Caenagnathinae), it is related to Chirostenotes and other North American oviraptorosaurs. The very fragmentary nature of the holotype makes many aspects of its anatomy speculative, but the large size of its hand elements confirms it as a notably large representative of the clade on the North American continent.
+Hagryphus was a caenagnathid oviraptorosaur from the Late Cretaceous of Utah, named by Zanno and Sampson in 2005.
 
 ## Anatomy & life
 
-The holotype comprises a left manus (hand), fragmentary metatarsals, and foot phalanges — skeletal elements sufficient to confirm caenagnathid affinities but insufficient to reconstruct the full animal. The hand elements indicate large, robust forelimbs.
-
-At the time of its description, Hagryphus was the largest oviraptorosaur known from North America, challenging the notion that giant oviraptorosaurs were confined to Asia. It supports the idea of independent evolution of large body size within oviraptorosaurs on different landmasses and adds to the remarkable diversity documented from the Kaiparowits Formation.
+It was a bird-like theropod. Without a skull or jaws, its diet cannot be determined, and estimates of a large size are extrapolations.
 
 ## Fossil record
 
-Hagryphus giganteus was described in 2005 by Lindsay Zanno and Scott Sampson from material collected in the Kaiparowits Formation of Utah. The genus name invokes the Egyptian desert god Ha and a griffin, alluding to its large, bird-like form and the arid palaeoenvironment. The species epithet giganteus reflects its large size relative to other North American oviraptorosaurs known at the time.
-
-Partial hand with small associated foot fragments from one individual.
-
-- The genus is diagnosed from very limited appendicular material.
-- Large body-size estimates are extrapolated and should be presented as uncertain.
-- Diet cannot be determined because no skull or jaws are known for the taxon.
+One individual is known from a partial hand and associated foot fragments.
 
 ## Where it lived
 
-The Kaiparowits Formation records a lush, subtropical floodplain ecosystem on the island continent of Laramidia during the Late Campanian. It preserves an exceptionally diverse dinosaurian fauna including ceratopsids, hadrosaurs, ankylosaurs, and theropods of multiple kinds. Hagryphus was one of the largest non-tyrannosaur predators or omnivores in this ecosystem.
+It comes from the Kaiparowits Formation.
 
-The sole known source of Hagryphus material, a rich Late Campanian deposit yielding diverse Late Cretaceous fauna from the Laramidia landmass.
+## Classification
 
-Restricted to the late Campanian Kaiparowits Formation, approximately 76-74 Ma.
-
-## Open questions
-
-- Most anatomy, adult size and diet are unknown.
-- Fragmentary material makes comparison with other caenagnathids difficult.
+It is referred to Caenagnathidae, although so little is preserved that comparison with relatives is difficult.

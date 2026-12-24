@@ -34,43 +34,26 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38592"
   - cite: "Wikipedia: Piatnitzkysaurus"
     url: "https://en.wikipedia.org/wiki/Piatnitzkysaurus"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Piatnitzkysaurus (meaning 'Piatnitzky's lizard', honouring Argentine geologist Augusto Piatnitzky) was a medium-sized predatory theropod from the Middle Jurassic of Chubut Province, Patagonia, Argentina. Fossils come from the Cañadón Asfalto Formation. At about 4–4.5 metres in length it was a moderately sized, lightly built, bipedal carnivore. It is placed within Piatnitzkysauridae.
-
-Described by Bonaparte in 1979, Piatnitzkysaurus floresi is one of the best-known Middle Jurassic theropods from South America and has been significant for understanding tetanuran theropod evolution and early carnivore diversity in Gondwana. NHM notes it as a 'large theropod' within Megalosauridae (Eustreptospondylinae); PBDB assigns it to Piatnitzkysauridae. It is a tetanuran theropod, moderately large and lightly built.
+Piatnitzkysaurus was a medium-sized predatory theropod from the Jurassic of Patagonia.
 
 ## Anatomy & life
 
-Piatnitzkysaurus had a moderately robust skull, large serrated teeth, short forelimbs with grasping hands, and long hindlimbs. Its tetanuran anatomy is reflected in the presence of a reduced fourth metacarpal and loss of some primitive features. Bone histology has been studied in some specimens, suggesting moderate to rapid growth rates consistent with other non-avian tetanurans.
+It was a two-legged carnivore. Its braincase was described in detail in 2004.
 
 ## Fossil record
 
-Piatnitzkysaurus floresi was described by José Bonaparte in 1979 from material from the Cañadón Asfalto Formation of Chubut, Patagonia. The genus honours Augusto Piatnitzky, an Argentine geologist who worked in Patagonia. The species name floresi honours the Flores family. Two partial skeletons were known from the original description, making it relatively well documented for a Middle Jurassic theropod.
-
-Two partial skeletons including cranial and postcranial elements, plus isolated referrals.
-
-- The type preserves skull, vertebral, girdle and limb elements but is not close to complete.
-- Braincase anatomy supports tetanuran affinity.
-- Carnivory and bipedal locomotion are secure; exact body mass is model-dependent.
+Two partial skeletons with skull material, plus isolated bones, are known. Reconstructions combine them.
 
 ## Where it lived
 
-Piatnitzkysaurus shared the Cañadón Asfalto Formation ecosystem with the sauropod Patagosaurus and a diverse fauna of crocodyliformes, fish and other vertebrates. As the dominant predator in this Middle Jurassic Patagonian ecosystem, Piatnitzkysaurus likely preyed on the large sauropods and smaller vertebrates that inhabited the river and lake environments of the basin.
-
-Middle Jurassic fluvial and lacustrine deposits of Chubut Province, Patagonia, yielding the holotype and referred material of Piatnitzkysaurus.
-
-The Canon Asfalto occurrences lie near the Early-Middle Jurassic transition.
+It comes from the Cañadón Asfalto Formation.
 
 ## Classification
 
-The precise phylogenetic position of Piatnitzkysaurus has been debated. The NHM places it in Megalosauridae (Eustreptospondylinae), while PBDB recognises a separate family, Piatnitzkysauridae, which may also include Condorraptor from the same formation. Some analyses recover Piatnitzkysauridae as a basal tetanuran clade closely related to Megalosauridae. Resolution depends on the completeness of the available material.
-
-## Open questions
-
-- Formation horizons span a substantial interval.
-- Piatnitzkysaurid relationships vary among theropod analyses.
+It is an early tetanuran that gives its name to Piatnitzkysauridae, usually placed at the base of Megalosauroidea.

@@ -45,43 +45,26 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=81714"
   - cite: "NHM: Ligabuesaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/ligabuesaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Ligabuesaurus was a large herbivorous sauropod dinosaur that lived during the Early Cretaceous, in what is now Neuquén Province, Argentina. It is known from fragmentary remains including jaw elements, vertebrae, and limb bones, making precise size estimates uncertain, though it appears to have been a sizeable titanosauriform sauropod. The type species is Ligabuesaurus leanzai.
-
-Named in 2006 by José Bonaparte, González Riga, and Apesteguía, Ligabuesaurus is named in honour of Giancarlo Ligabue, an Italian ethnologist and explorer who contributed to palaeontological research in Patagonia. Its fragmentary nature limits what can be said about its anatomy and ecology, but it contributes to the documented diversity of Early Cretaceous sauropods in South America, a time period when titanosaurian sauropods were rapidly diversifying across Gondwana.
+Ligabuesaurus was a large sauropod from the Early Cretaceous of Argentina, named in honour of Giancarlo Ligabue.
 
 ## Anatomy & life
 
-Because Ligabuesaurus is known only from incomplete material without a complete skull or associated full skeleton, many aspects of its anatomy remain unknown. The vertebrae and limb bones suggest it was a substantial sauropod, but precise body length and mass estimates are unreliable. Its teeth, preserved in the maxilla, provide some dietary and taxonomic information but are insufficient to fully characterise the genus.
-
-The Neuquén Basin of Patagonia has yielded an extraordinary diversity of Cretaceous sauropods, ranging from the enormous Argentinosaurus to numerous smaller titanosaurs. Ligabuesaurus adds to this diversity from the Early Cretaceous portion of the record, a time period less well-documented than the later Cretaceous in the basin.
+It was a four-legged plant-eater. Estimates of its adult size are extrapolations.
 
 ## Fossil record
 
-Ligabuesaurus leanzai was described in 2006 by José Bonaparte, Bernardo González Riga, and Sebastián Apesteguía. The genus honours Giancarlo Ligabue, an Italian scientist and explorer who supported palaeontological work in Patagonia, while the species name leanzai acknowledges Héctor Leanza of CONICET for his contributions to Argentine geology. The holotype consists of a partial maxilla with teeth, several cervical and dorsal vertebrae, and girdle and limb bones.
-
-Incomplete cranial and postcranial remains from a small number of individuals.
-
-- Known material includes vertebral, girdle and limb elements and limited cranial remains.
-- No complete neck, tail or articulated body is known.
-- Adult length and mass estimates remain extrapolations from incomplete individuals.
+An incomplete skeleton and a second referred specimen include vertebrae, shoulder and hip bones, limbs and a little skull material. A 2022 study added new elements and revised its diagnosis.
 
 ## Where it lived
 
-The holotype fragmentary remains of Ligabuesaurus leanzai were recovered from Early Cretaceous continental deposits in this Patagonian formation.
-
-Restricted to the late Aptian-early Albian Lohan Cura Formation.
+It comes from the Lohan Cura Formation at Cerro de los Leones, southern Neuquén.
 
 ## Classification
 
-Ligabuesaurus has been placed within Titanosauriformes, the broad group of sauropods that includes brachiosaurs and titanosaurs. Its exact position within this group is not well-resolved given the fragmentary material. Its Early Cretaceous age from South America is consistent with the time when titanosaurian diversity was increasing significantly across Gondwana.
-
-## Open questions
-
-- Some referred material is incomplete and association is imperfect.
-- Placement near Titanosauria and adult size vary among analyses.
+It is a titanosauriform, outside or near the base of Titanosauria.

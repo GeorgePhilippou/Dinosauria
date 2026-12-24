@@ -37,39 +37,27 @@ sources:
     doi: 10.1126/science.abe7941
   - cite: "Natural History Museum Dino Directory: shuvuuia"
     url: "https://www.nhm.ac.uk/discover/dino-directory/shuvuuia.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Shuvuuia (meaning 'bird' in Mongolian) was a tiny alvarezsaurid theropod from the Late Cretaceous of Mongolia. It was one of the smallest known non-avian dinosaurs. A well-preserved skull and postcranial skeleton reveal a highly kinetic skull with a loosely attached upper jaw — an adaptation thought to allow the snout to bow upward — and powerful, short forelimbs with a single large functional claw.
-
-Named by Chiappe, Norell, and Clark in 1998, Shuvuuia deserti is one of the best-known alvarezsaurids and has been central to research on alvarezsaurid feeding ecology. The combination of a kinetic skull, reduced forelimb dentition, and powerful single-digit arm is interpreted by many researchers as adaptations for myrmecophagous (ant- or termite-eating) behaviour, though this remains debated. Shuvuuia also preserves exceptional keratin and possible melanin residues, contributing to research on the biochemistry of ancient feathers.
+Shuvuuia was a small alvarezsaurid from the Late Cretaceous of Mongolia. Its name is taken from the Mongolian word for "bird".
 
 ## Anatomy & life
 
-One of Shuvuuia's most unusual features is its highly kinetic skull: the upper jaw was not rigidly fused to the braincase, allowing it to flex upward (cranial kinesis). Combined with its tiny, peg-like teeth, this morphology is consistent with a diet of insects, particularly colonial insects such as termites or ants whose nests it may have ripped open with its powerful single forelimb claw.
-
-Shuvuuia specimens have yielded preserved filamentous integumentary structures interpreted as feathers or feather precursors. Remarkably, immunochemical and mass spectrometry analyses have detected beta-keratin proteins — the type found in feathers — in these fibres, providing some of the earliest direct biochemical evidence for feather-like structures in non-avian dinosaurs.
-
-A 2021 comparative study of scleral ring and cochlear dimensions in extinct dinosaurs found that Shuvuuia had extremely large eyes and an unusually developed hearing apparatus, suggesting a nocturnal or crepuscular lifestyle — perhaps the most specialised nocturnal sensory kit of any known non-avian dinosaur. This would be consistent with hunting insects in cool desert nights.
+Its short, powerful forelimbs each bore one large claw. A 2021 study of its eye and ear structures concluded that it had very good night vision and keen hearing, and hunted at night.
+Eating insects is plausible but not directly shown. Feather-like filaments were reported, and their identification has been debated.
 
 ## Fossil record
 
-Shuvuuia deserti was described in 1998 by Luis Chiappe, Mark Norell, and James Clark from specimens collected by the American Museum of Natural History expeditions to the Gobi Desert. The holotype preserves a nearly complete skull and much of the skeleton, making it one of the most complete alvarezsaurids known. The species name deserti refers to its desert habitat in the Djadokhta Formation.
-
-Several partial skeletons and skulls, with reported filament traces.
-
-- Feather-like filaments were reported with the type, although their preservation and biochemical identification have been debated.
-- Insectivory is plausible, but direct evidence of diet is absent.
+Several partial skeletons and skulls are known.
 
 ## Where it lived
 
-Multiple Shuvuuia specimens including the holotype skull and skeleton were recovered from wind-blown Late Cretaceous sand dunes at Ukhaa Tolgod.
+It comes from the Djadokhta Formation, at Ukhaa Tolgod and Tögrögiin Shiree.
 
-The Djadokhta and Baruungoyot records are Campanian.
+## Classification
 
-## Open questions
-
-- Filament evidence, diet and nocturnal inference remain debated.
+It is an alvarezsaurid.

@@ -39,41 +39,26 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/nipponosaurus.html"
   - cite: "PBDB: Nipponosaurus occurrences"
     url: "https://paleobiodb.org/navigator/?taxon_id=38775"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Nipponosaurus (meaning 'Japanese lizard') was a lambeosaurine hadrosaurid dinosaur from the Late Cretaceous of what is now Sakhalin Island, Russia — a region that was Japanese-controlled Karafuto at the time of discovery. It is known from a partial skull and postcranial skeleton of a juvenile individual recovered from the Ryugase Formation. Size is uncertain given the juvenile nature of the material.
-
-Described by Nagao in 1936, Nipponosaurus holds the distinction of being one of the first dinosaurs described from territory then under Japanese administration, making it culturally and historically significant in East Asian palaeontology. Its classification within Lambeosaurinae places it among the crested duck-billed dinosaurs, though the exact form of its crest cannot be determined from the known juvenile specimen.
+Nipponosaurus was a hollow-crested duck-billed dinosaur from the Late Cretaceous of Sakhalin, Russia. Its name means "Japanese lizard", as the site was under Japanese rule when it was found.
 
 ## Anatomy & life
 
-Nipponosaurus was one of only a handful of dinosaurs known from East Asian territory controlled by Japan in the prewar period and was important in establishing Japanese interest in palaeontology. It remains the only dinosaur species formally described from Sakhalin Island.
+It was a plant-eater. The adult crest and size are unknown.
 
 ## Fossil record
 
-Nipponosaurus sachalinensis was described by Nagao in 1936 from a partial skeleton excavated on Sakhalin (then Japanese Karafuto). The genus name reflects Japan ('Nippon') and the species name refers to Sakhalin. The specimen represents a sub-adult individual, complicating direct size comparisons with adult members of related genera.
-
-The known material includes parts of the skull, vertebrae, limb elements and girdle bones, all from a single juvenile or sub-adult individual. The incompleteness and juvenile status of the holotype have made phylogenetic placement within Lambeosaurinae uncertain; some analyses support a close relationship with Asian lambeosaurines such as Olorotitan.
-
-Single associated subadult skeleton, approximately 60% complete.
-
-- The holotype includes parts of the skull, vertebral column and limbs recovered in two excavations.
-- Histological and skeletal features show it was not fully grown.
-- Modern reanalysis supports its validity, but its exact position within Lambeosaurinae is sensitive to ontogeny.
+One skeleton of a young animal, about 60 per cent complete, was recovered in two excavations. A 2018 study of its bone tissue confirmed that it was not fully grown and supported it as a valid species.
 
 ## Where it lived
 
-The occurrence of a lambeosaurine hadrosaur on Late Cretaceous Sakhalin documents faunal connection between the Asian mainland and Sakhalin during the Santonian. This island-to-continent biogeographic link is relevant to understanding how hadrosaurs dispersed across the Late Cretaceous Pacific rim.
+It comes from the Ryugase Formation.
 
-Late Santonian marine-influenced deposits on Sakhalin Island that yielded the only known Nipponosaurus specimen.
+## Classification
 
-The marine Yezo Group horizon is Santonian; the specimen was found on Sakhalin when southern Sakhalin was under Japanese administration.
-
-## Open questions
-
-- Only one immature individual is known.
-- Adult crest form and mature size are unknown.
+It is a lambeosaurine; its position within that group is affected by its youth.

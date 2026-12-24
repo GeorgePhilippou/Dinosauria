@@ -44,41 +44,26 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38825"
   - cite: "Wikipedia: Panoplosaurus"
     url: "https://en.wikipedia.org/wiki/Panoplosaurus"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Panoplosaurus (meaning 'fully-armoured lizard') was a nodosaurid ankylosaur from the Late Cretaceous (middle Campanian, approximately 76–75 million years ago) of Alberta, Canada, with some material tentatively recorded from Montana and Texas. It was a quadrupedal herbivore covered in bony osteoderms, scutes and plates. Its skull was short-snouted with a domed surface and bony plates directly covering the cheeks. Fossils come primarily from the Dinosaur Park Formation.
-
-Named by Lawrence Lambe in 1919, Panoplosaurus mirus has had a complex synonymy history; at times it was considered conspecific with Edmontonia, and some specimens originally referred to Panoplosaurus have been reidentified. It is distinguished from Edmontonia by features including a fused shoulder blade, lumpy skull osteoderms, and regularly shaped neck and body plates lacking prominent spines. It is an important taxon for understanding the diversity of North American nodosaurids.
+Panoplosaurus was an armoured dinosaur from the Late Cretaceous of Alberta, named by Lambe in 1919. Its name means "fully armoured lizard".
 
 ## Anatomy & life
 
-Panoplosaurus had one of the most extensive armour systems among nodosaurids. The skull was covered in lumpy osteoderms, the neck bore circular groups of plates, and the body was almost completely covered in scutes and ossicles of varying sizes. Unlike ankylosaurids, it lacked a tail club, and prominent body spines were also absent, distinguishing it from some other nodosaurids such as Edmontonia.
-
-For much of the twentieth century, material referred to Panoplosaurus was considered synonymous with or closely related to Edmontonia. More recent analyses treating Panoplosaurus as a valid taxon distinct from Edmontonia are based on differences in skull osteoderm texture, shoulder anatomy and plate morphology.
-
-In the Dinosaur Park Formation ecosystem, Panoplosaurus was one of several large armoured herbivores coexisting with hadrosaurs, ceratopsians and large theropods such as Gorgosaurus. Its extensive passive armour would have been effective against attacks from such predators.
+It was a four-legged plant-eater covered in bony plates, without a tail club. Its armour layout is only partly known.
 
 ## Fossil record
 
-Panoplosaurus mirus was discovered in 1917 and named by Lawrence Lambe in 1919. The genus name means 'fully-armoured lizard' in Greek, describing the extensive osteoderm covering. Lambe based the species on material from the Dinosaur Park Formation of Alberta during the productive early-twentieth-century period of Canadian dinosaur collecting.
-
-Complete holotype skull with partial skeleton and armour; further referred skeletons.
-
-- CT redescription supports separation from the related Edmontonia.
-- It carried extensive osteoderms but no ankylosaurid-style tail club is known.
-- Quadrupedal herbivory is secure; exact armour layout and body mass remain reconstructed.
+The type is a complete skull with part of the skeleton and armour; other specimens add body bones. A CT study published in 2026 revealed the palate, braincase region and other hidden parts of the skull.
 
 ## Where it lived
 
-Middle Campanian floodplain deposits of southern Alberta, the primary source of confirmed Panoplosaurus material.
+It comes from the Dinosaur Park Formation.
 
-The Dinosaur Park Formation type and secure referrals are late Campanian.
+## Classification
 
-## Open questions
-
-- Some cranial ornament varies among individuals for unknown reasons.
-- Not all historical panoplosaurin material is securely referable.
+It is a nodosaurid ankylosaur, related to but distinct from Edmontonia.

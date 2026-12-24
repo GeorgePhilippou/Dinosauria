@@ -10,7 +10,7 @@ age_note: late Campanian, approximately 74-73 million years ago
 length_m: 8
 mass_kg: null
 diet: Herbivore
-found_in: [Argentina, USA]
+found_in: [USA]
 fossil_record: 1
 fossil_record_note: "High for kritosaurin identity; moderate for skull reconstruction; low for complete body anatomy."
 classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauroidea, Hadrosauridae, Saurolophinae, Kritosaurini]
@@ -46,43 +46,26 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/kritosaurus.html"
   - cite: "Wikipedia: Kritosaurus"
     url: "https://en.wikipedia.org/wiki/Kritosaurus"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Kritosaurus (often translated as 'noble lizard' though more accurately 'separated lizard') was a large herbivorous hadrosaurine dinosaur from the Late Cretaceous of North America. Known from the Kirtland and Fruitland formations of New Mexico and possibly equivalent deposits in Alberta and Texas, it reached an estimated 8 metres in length. It possessed a prominent nasal arch giving it a 'Roman nose' profile. It was named by Barnum Brown in 1910.
-
-Kritosaurus is placed within Hadrosaurinae > Kritosaurini, a tribe that also includes Gryposaurus. The relationship between Kritosaurus and Gryposaurus has been debated, with some researchers considering them synonymous; the exact diagnostic features separating the genera remain contested. Kritosaurus species have also been reported from Argentina, though the South American material may represent a distinct related genus. The PBDB records 25 occurrences from North America, making it one of the better-documented Maastrichtian hadrosaurs.
+Kritosaurus was a duck-billed dinosaur from the Late Cretaceous of New Mexico. Its name means "noble lizard".
 
 ## Anatomy & life
 
-Kritosaurus is characterised by a prominently arched nasal region producing a distinctive 'Roman nose' or hump profile on the snout. This nasal arch may have served display or species-recognition functions. Like other hadrosaurines, it lacked a hollow cranial crest but had a sophisticated dental battery of hundreds of teeth for processing tough vegetation. It reached approximately 8 metres in length.
+It was a plant-eater that chewed with the dense rows of teeth typical of hadrosaurs. The tall arch on its nose seen in older pictures was partly reconstructed, and is now treated more cautiously.
 
 ## Fossil record
 
-Kritosaurus navajovius was named in 1910 by Barnum Brown from material collected in New Mexico. The genus name is often given as 'noble lizard' in popular literature, but the original Greek more accurately translates as 'separated lizard', in reference to the separated (arched) nasal bones. The species name references the Navajo people of the American Southwest.
-
-Incomplete diagnostic skull with limited referred postcranial material.
-
-- The famous high nasal arch was partly reconstructed in the original specimen and is now interpreted more cautiously.
-- No complete type skeleton exists.
-- Herbivory and sophisticated dental-battery chewing are secure at hadrosaurid level.
+The type is an incomplete skull without the snout or lower jaw, with limited referred body material.
 
 ## Where it lived
 
-Kritosaurus inhabited the Late Campanian to Maastrichtian floodplains, river systems, and coastal areas of the southern Laramidian landmass. It coexisted with ceratopsids, ankylosaurs, and tyrannosaurids in a diverse dinosaurian community.
-
-The primary source of Kritosaurus navajovius material, from Late Campanian fluvial and coastal plain deposits of the San Juan Basin.
-
-Restricted to the De-na-zin Member of the Kirtland Formation, late Campanian.
+It comes from the Kirtland Formation. Many other finds from North and South America once assigned to it have been moved to related animals.
 
 ## Classification
 
-The relationship between Kritosaurus and the very similar Gryposaurus is a long-running debate. Some researchers have considered them synonymous (with Kritosaurus having priority), while others maintain them as distinct genera. Material referred to Kritosaurus from Argentina has been separated by some workers into a related taxon, and this South American material complicates biogeographic reconstructions.
-
-## Open questions
-
-- The type skull is incomplete and postcranial referrals are limited.
-- Species limits among North American kritosaurins continue to be revised.
+It is a saurolophine hadrosaurid and gives its name to Kritosaurini. A 2014 study revised its diagnosis.

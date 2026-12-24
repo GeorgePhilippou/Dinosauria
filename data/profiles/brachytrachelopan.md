@@ -37,43 +37,26 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/brachytrachelopan.html"
   - cite: "PBDB: Brachytrachelopan occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Brachytrachelopan&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Brachytrachelopan was a dicraeosaurid sauropod from the Late Jurassic of Argentina, found in the Cañadón Calcáreo Formation of Chubut Province. Estimated at about 10 metres in length, it is remarkable for having the shortest neck, proportionally, of any known sauropod dinosaur. Its name, meaning 'short-necked Pan' (after the Greek shepherd deity), directly references this unusual feature.
-
-Named in 2005 by Rauhut, Remes, Fechner, Cladera, and Puerta, Brachytrachelopan is known from partial neck and dorsal vertebrae, ribs, a partial pelvis, and limb bones. As a dicraeosaurid, it belongs to a clade of diplodocoid sauropods characterised by forked neural spines and relatively short necks compared to diplodocids—but Brachytrachelopan takes this to an extreme, suggesting ecological specialisation for low browsing.
+Brachytrachelopan was a sauropod with an unusually short neck, from the Jurassic of Patagonia. Rauhut and colleagues described it in 2005.
 
 ## Anatomy & life
 
-Brachytrachelopan's most striking feature is its proportionally short neck, which is the shortest known among sauropod dinosaurs. While dicraeosaurids as a group tended towards shorter necks than diplodocids, Brachytrachelopan takes this to an extreme degree. The short neck is interpreted as an ecological adaptation for low or ground-level browsing, contrasting sharply with the high-browsing strategy typically associated with long-necked sauropods.
+Short neck vertebrae show that its neck was proportionally short, unlike the long necks of most sauropods. It may have browsed selectively on low plants, though its food is not preserved.
 
 ## Fossil record
 
-The only known specimen of Brachytrachelopan mesai was discovered in the Cañadón Calcáreo Formation of Chubut Province, Patagonia, Argentina, and described in 2005 by Oliver Rauhut and colleagues. The species name honours Daniel Mesa, the shepherd who found the fossil on his land. The specimen includes partial neck vertebrae, dorsal vertebrae, ribs, a partial pelvis, and hindlimb bones.
-
-One incomplete, partly articulated postcranial skeleton without a skull.
-
-- The unusually short cervical vertebrae directly support a proportionally short neck.
-- Selective low browsing is plausible, but exact feeding height and vegetation are not preserved.
+One incomplete, partly joined skeleton preserves much of the neck and trunk. No skull is known.
 
 ## Where it lived
 
-The Late Jurassic of Patagonia was a diverse ecosystem preserving multiple sauropod lineages alongside theropods and small ornithischians. The unusual body plan of Brachytrachelopan suggests niche partitioning among sauropods, with different taxa exploiting vegetation at different heights. Its discovery has contributed to understanding how ecological diversity was achieved among giant herbivores.
-
-Late Jurassic formation in Patagonia that yielded the single known partial skeleton of Brachytrachelopan.
-
-The Canadon Calcareo Formation is Late Jurassic, but its precise Oxfordian-Tithonian placement remains debated.
+It comes from the Cañadón Calcáreo Formation of Chubut.
 
 ## Classification
 
-Brachytrachelopan is placed within Dicraeosauridae, a family of diplodocoid sauropods also including Dicraeosaurus from Tanzania and Amargasaurus from Argentina. Dicraeosaurids are distinguished by their bifurcated (forked) dorsal neural spines, which in Amargasaurus were dramatically elongated. The dicraeosaurids appear to represent an ecological and morphological departure from the long-necked template of most sauropods.
-
-## Open questions
-
-- Only one incomplete individual is known.
-- The formation age is broad.
-- Its exact relationships among dicraeosaurids vary.
+Brachytrachelopan is a dicraeosaurid, a family of relatively short-necked diplodocoids.

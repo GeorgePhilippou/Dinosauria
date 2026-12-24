@@ -39,40 +39,30 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/albertaceratops.html"
   - cite: "PBDB: Albertaceratops occurrence data"
     url: "https://paleobiodb.org/navigator/?taxon_id=94775"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Albertaceratops nesmoi was a centrosaurine ceratopsid dinosaur from the Late Cretaceous of Alberta, Canada, and Montana, USA, living approximately 80–75 million years ago. It is known from a well-preserved skull collected from the Oldman Formation of Alberta together with additional skeletal material from Montana. Its most notable anatomical feature is the possession of unusually long brow horns, which is atypical for a centrosaurine.
-
-Named by Ryan in 2007, Albertaceratops occupies the tribe Albertaceratopsini and is considered an important taxon for understanding the evolutionary relationships among centrosaurine ceratopsids. The combination of centrosaurine frill morphology with chasmosaurine-like long brow horns makes it a key datum point in debates about ceratopsid phylogeny and the evolution of cranial ornamentation.
+Albertaceratops was a horned dinosaur from the Late Cretaceous of Alberta, named by Michael Ryan in 2007.
 
 ## Anatomy & life
 
-Albertaceratops possessed the short nasal horn and elaborate frill typical of centrosaurines, but uniquely combined these with very long, upward-curving brow horns more reminiscent of chasmosaurine ceratopsids. This mosaic of features initially complicated its classification. The frill bore small epoccipitals along its margin, and the overall skull size was substantial relative to body size.
-
-Albertaceratops is considered a basal member of Centrosaurinae and helps anchor phylogenetic analyses of the group. Its long brow horns suggest that horn length in centrosaurines was more evolutionarily labile than previously thought. It is one of the older centrosaurines known, predating many of the better-known genera such as Centrosaurus and Styracosaurus.
-
-Albertaceratops inhabited the coastal floodplains of the Western Interior Seaway during the Campanian. It was a ground-dwelling herbivore, likely feeding on low-growing vegetation. As with other large ceratopsids, the cranial ornamentation probably played a role in species recognition and intraspecific competition.
+Its skull carried long brow horns and a low ornament on the nose. It was a plant-eater; its body is inferred from related horned dinosaurs.
 
 ## Fossil record
 
-Albertaceratops nesmoi was described by Michael Ryan in 2007 from a skull found in the Oldman Formation of Alberta. The generic name combines Alberta (the province of discovery) with the Greek ceratops (horned face). The species name honours Cecil Nesmo, on whose land the type skull was found. Additional material from Montana was subsequently referred to the genus.
-
-One nearly complete diagnostic skull plus limited comparable cranial material.
-
-- The long brow horns and low nasal ornament are documented by the holotype skull.
-- The genus should not be described as known from a complete skeleton or extensive monospecific bonebed.
+It rests mainly on one nearly complete skull. Much of the body material first associated with it belongs to another animal, later named Medusaceratops.
 
 ## Where it lived
 
-A single well-preserved skull representing the type specimen of Albertaceratops was collected here, providing detailed information about its cranial ornamentation.
+The skull comes from the Oldman Formation.
 
-The type locality lies in the middle Campanian Oldman Formation.
+## Classification
+
+Albertaceratops is an early member of Centrosaurinae, the horned-dinosaur branch that includes Centrosaurus.
 
 ## Open questions
 
-- Postcranial referrals are limited.
-- Some cranial referrals and centrosaurine relationships remain under study.
+- Some skull referrals and its place among centrosaurines are still under study.

@@ -10,7 +10,7 @@ age_note: approximately 96-83 million years ago
 length_m: 3.5
 mass_kg: null
 diet: "diet uncertain; omnivory or herbivory plausible"
-found_in: [China, Uzbekistan]
+found_in: [China]
 fossil_record: 2
 fossil_record_note: Mixed, disarticulated remains and poor cranial evidence limit body-size and feeding claims.
 classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Ornithomimosauria, Ornithomimidae]
@@ -41,40 +41,30 @@ sources:
     url: "https://en.wikipedia.org/wiki/Archaeornithomimus"
   - cite: "PBDB: Archaeornithomimus occurrence data"
     url: "https://paleobiodb.org/navigator/?taxon_id=38540"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Archaeornithomimus asiaticus was an ornithomimosaurian theropod dinosaur from the Late Cretaceous of Inner Mongolia, China, and Kazakhstan. Estimated at about 3.5 metres in length, it is known from material recovered from the Iren Dabasu Formation and the Dabrazhin Formation. As its name suggests — 'ancient bird mimic' — it is considered an early member of the ornithomimid lineage.
-
-Named by Russell in 1972, Archaeornithomimus is classified within the family Ornithomimidae and is of significant interest as one of the more primitive and geologically older ornithomimids known. Its relatively early age and Asian distribution have made it important for reconstructing the evolutionary origins of the ornithomimid lineage, which subsequently diversified across both Asia and North America in the Late Cretaceous.
+Archaeornithomimus was an ornithomimid, or "ostrich mimic" theropod, from the Late Cretaceous of Inner Mongolia, China.
 
 ## Anatomy & life
 
-Archaeornithomimus shares the general ornithomimid body plan — toothless beaked skull, slender neck, compact torso, and long cursorial hind limbs — but retains some features considered more primitive than those of later members of the group. The forelimbs bear three clawed digits. The overall proportions are consistent with a fast-running lifestyle, and like other ornithomimids it was probably feathered.
-
-Like other ornithomimids, Archaeornithomimus was probably an omnivore, using its toothless beak to process a variety of food sources including plant material and small animals. PBDB ecospace data characterises it as a ground-dwelling herbivore to omnivore. The gregarious habits attributed to ornithomimids by some researchers may also apply to this genus.
-
-Archaeornithomimus is one of the geologically oldest members of Ornithomimidae, providing evidence that the family was established in Asia before the Campanian. Its presence in the Iren Dabasu Formation — an early Cenomanian to Turonian deposit — alongside early tyrannosaurs and hadrosauroids suggests that diverse coelurosaur lineages were already well differentiated in Asia by the mid-Late Cretaceous.
+It was a toothless runner, as far as the group's anatomy indicates. What it ate is not directly known.
 
 ## Fossil record
 
-Archaeornithomimus asiaticus was named by Dale Russell in 1972, based on material from the Iren Dabasu Formation of Inner Mongolia that had been collected during earlier Sino-Soviet expeditions. The generic name means 'ancient bird mimic', positioning it as a primitive precursor to later ornithomimids. The species name refers to its Asian origin.
-
-Disarticulated postcranial bones from several individuals.
-
-- The type assemblage contains mainly postcranial bones rather than a complete individual.
-- A toothless, cursorial ornithomimid body is supported, but diet is not directly known.
+The material is separate bones from several individuals, mostly from the body, with poor evidence for the skull.
 
 ## Where it lived
 
-The primary source of Archaeornithomimus material, this formation has also yielded other important Late Cretaceous dinosaurs including Bactrosaurus and early tyrannosauroids.
+It comes from the Iren Dabasu Formation, whose age is not precisely known.
 
-The Iren Dabasu type horizon has a broad debated Late Cretaceous age; the younger Uzbek species should not extend the range.
+## Classification
+
+Archaeornithomimus is an ornithomimid. Fossils from Uzbekistan once assigned to it were given their own genus, Dzharacursor, in 2025.
 
 ## Open questions
 
-- The Iren Dabasu age is imprecise.
-- The type assemblage requires modern comprehensive revision.
+- The type collection needs a modern revision.

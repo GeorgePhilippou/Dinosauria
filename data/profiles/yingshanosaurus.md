@@ -37,43 +37,30 @@ sources:
     doi: 10.1017/S1477201908002459
   - cite: "Natural History Museum Dino Directory: yingshanosaurus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/yingshanosaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Yingshanosaurus ('Mt. Ying lizard') was a stegosaurid dinosaur from the Late Jurassic of Sichuan Province, China. It is notable for possessing unusually large, broad shoulder spines that may have served as display or defensive structures, a feature that distinguishes it from many other stegosaurids. The type species, Yingshanosaurus jichuanensis, was described from the Upper Shaximiao Formation.
-
-Yingshanosaurus is considered a nomen nudum by some researchers because the original description was published in a Japanese popular dinosaur book in 1992 without the formal scientific rigour required for valid nomenclature under the International Code of Zoological Nomenclature. This ambiguous status means that its scientific validity and placement within Stegosauria are not fully accepted by all workers, though it continues to appear in the literature and databases.
+Yingshanosaurus was a stegosaur from the Late Jurassic of Sichuan, China.
 
 ## Anatomy & life
 
-The most notable feature attributed to Yingshanosaurus is a pair of broad, plate-like shoulder (pectoral) spines or girdle plates, quite different from the back plates and tail spikes typical of most stegosaurids. If these features are correctly attributed to a single individual, they would represent an unusual morphology within Stegosauria, suggesting possible specialisation for display or defence. However, uncertainty about the completeness and association of the specimen limits confidence in this interpretation.
-
-The Upper Shaximiao Formation of Sichuan is notable for its rich stegosaur fauna, including Chialingosaurus, Tuojiangosaurus, and Chungkingosaurus, making it one of the most diverse stegosaur assemblages in the world. If Yingshanosaurus is valid, it would add to this diversity and suggest that Late Jurassic China was a centre of stegosaurid evolution with multiple co-occurring species.
-
-The nomen nudum status of Yingshanosaurus means that until a formal redescription meeting ICZN requirements is published, its systematic position within Stegosauria cannot be rigorously evaluated. A thorough re-examination of the original specimen and formal publication would be required to establish whether the shoulder structures are genuine and to determine its relationships to other stegosaurids.
+It was a four-legged plant-eater with armour. Restorations of large shoulder spines need checking against the specimen.
 
 ## Fossil record
 
-Yingshanosaurus jichuanensis was described in 1992 by Watanabe in a Japanese-language dinosaur book, without formal publication in a peer-reviewed scientific journal. This means the name is generally considered a nomen nudum — a name published without adequate description or in an inappropriate format to satisfy the requirements of the ICZN — and its scientific validity is disputed. Despite this, the specimen has been discussed in subsequent palaeontological literature.
-
-Partial associated skeleton with incomplete skull, postcrania and dermal armour (CV 00722).
-
-- The holotype CV 00722 is a partial skeleton including incomplete cranial and postcranial material and dermal armour.
-- The name circulated informally before 1994, which explains the outdated nomen nudum label in some catalogues.
-- Zhu's 1994 paper supplied the formal genus and species description.
-- The striking shoulder-spine reconstruction and precise body dimensions require rechecking against the original specimen rather than copying exhibition mounts.
+A partial skeleton with incomplete skull and armour is known.
 
 ## Where it lived
 
-Late Jurassic floodplain deposits of the Sichuan Basin from which Yingshanosaurus was reportedly described.
+It comes from the upper Shaximiao Formation.
 
-The holotype is from the Upper Shaximiao Formation. Numerical ages for that terrestrial unit remain under revision, so the displayed Oxfordian range is approximate.
+## Classification
+
+It is a stegosaur.
 
 ## Open questions
 
-- The original description is difficult to access outside China and the specimen lacks a modern full redescription.
-- Its diagnostic status and precise position within Stegosauria require renewed study.
-- The age of the Upper Shaximiao Formation is still being refined.
+- The name circulated informally before Zhu Songlin's formal description of 1994, so some catalogues still call it unpublished. It needs a modern redescription.

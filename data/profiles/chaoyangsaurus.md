@@ -37,43 +37,26 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/chaoyangsaurus.html"
   - cite: "PBDB: Chaoyangsaurus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Chaoyangsaurus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Chaoyangsaurus was a small, early ceratopsian dinosaur from the Late Jurassic of northeastern China, approximately 152–145 million years ago (Kimmeridgian), found in the Tuchengzi Formation of Liaoning Province. Only about 1.1 metres long, it was a bipedal or facultatively quadrupedal herbivore and is considered one of the earliest known ceratopsians (horned and frilled dinosaurs). Its name means 'Chaoyang lizard', after the city of Chaoyang in Liaoning.
-
-Described by Zhao, Cheng, and Xu in 1999, Chaoyangsaurus youngi is placed within Chaoyangsauridae, a family of very early ceratopsians that lack the prominent horns and frills of later taxa. Its discovery helped push the origin of ceratopsians deeper into the Jurassic and demonstrated that the group had diversified substantially by the Late Jurassic of Asia, prior to the widespread radiation seen in the Cretaceous of both Asia and North America.
+Chaoyangsaurus was a small early member of the horned dinosaur line from Liaoning, China, described in 1999. It is one of the oldest ceratopsians known.
 
 ## Anatomy & life
 
-Chaoyangsaurus lacked the large horns and expansive frills of later ceratopsians, but possessed early ceratopsian features including a rostral bone at the tip of the snout—a unique ceratopsian structure—and the beginnings of a small frill at the back of the skull. Its teeth were leaf-shaped and suited to cropping plant material. At about 1.1 metres long, it was far smaller than the iconic Cretaceous horned dinosaurs.
-
-The Late Jurassic of Liaoning is less celebrated than the famous Early Cretaceous Jehol Biota from the same region, but it preserves a significant dinosaur fauna. Alongside Chaoyangsaurus, the Tuchengzi Formation has yielded other small ornithischians and theropods, reflecting a diverse ecosystem of small to medium-sized dinosaurs that preceded the extraordinary Jehol fauna.
+It was a plant-eater without the large horns and frill of later relatives.
 
 ## Fossil record
 
-Chaoyangsaurus youngi was described in 1999 by Zhao Xijin, Cheng Zhengwu, and Xu Xing from fragmentary skull material found near Chaoyang, Liaoning Province, China. The species name honours the vertebrate palaeontologist Yang Zhongjian (also known as C.C. Young), who made foundational contributions to Chinese palaeontology. The exact stratigraphic position within the Tuchengzi Formation has an uncertain age qualifier in some datasets.
-
-One partial skull and fragmentary associated postcrania.
-
-- Cranial anatomy supports a position near the base of Ceratopsia.
-- It lacked the elaborate horns and frill of later ceratopsids; the rest of its external appearance is reconstructed.
+A single partial skull with a few body bones is known.
 
 ## Where it lived
 
-Late Jurassic continental deposits in northeastern China preserving early ceratopsian material including Chaoyangsaurus.
-
-The upper Tuchengzi Formation is usually considered latest Jurassic, probably Tithonian, but dating remains debated.
+It comes from the Tuchengzi Formation, whose age is debated.
 
 ## Classification
 
-As one of the earliest known ceratopsians from the Late Jurassic, Chaoyangsaurus helps establish the temporal origin of the ceratopsian lineage. Its placement within Chaoyangsauridae alongside other early Asian ceratopsians indicates a rapid initial diversification of the group in Asia before the Cretaceous. This supports an Asian origin for Ceratopsia before the group dispersed to North America.
-
-## Open questions
-
-- The formation age is debated.
-- Only one fragmentary individual is known.
-- Relationships among earliest ceratopsians vary.
+Its skull places it near the base of Ceratopsia.

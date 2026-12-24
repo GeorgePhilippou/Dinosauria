@@ -43,43 +43,26 @@ sources:
     url: "https://en.wikipedia.org/wiki/Fukuiraptor"
   - cite: "PBDB: Fukuiraptor occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Fukuiraptor&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Fukuiraptor (meaning 'Fukui plunderer') was a medium-sized carnivorous theropod from the Early Cretaceous of Japan. Estimated at around 4.2 metres in length, it is known from the Kitadani Formation of Fukui Prefecture and possibly the Sebayashi Formation. Fukuiraptor kitadaniensis holds the distinction of being the first carnivorous dinosaur described from Japan, and its discovery significantly advanced understanding of Cretaceous Asian theropod diversity.
-
-Described by Azuma and Currie in 2000, Fukuiraptor was initially interpreted as a dromaeosaurid, but subsequent analyses place it within Megaraptora (Neovenatoridae) or as closely related to Australovenator of Australia. This placement suggests Fukuiraptor belonged to a group of medium-to-large theropods that achieved a wide distribution across Asia and Gondwana during the Cretaceous, making it important for understanding megaraptoran biogeography.
+Fukuiraptor was a medium-sized predatory theropod from the Early Cretaceous of Japan, named by Azuma and Currie in 2000.
 
 ## Anatomy & life
 
-Before Fukuiraptor, Japan's dinosaur record consisted primarily of herbivores and fragmentary material. Its formal description established Japan as a source of carnivorous theropod fossils comparable to those from China and Mongolia, and stimulated further excavation in Fukui Prefecture that would later yield additional theropods and the iguanodontid Fukuisaurus.
-
-Megaraptorans are now known from Asia (Fukuiraptor), Australia (Australovenator), and South America (Megaraptor, Aerosteon), reflecting a Gondwanan and pan-Cretaceous distribution. The group is characterised by enlarged hand claws used for prey capture, rather than the foot claws typical of dromaeosaurids. Their wide distribution suggests long-distance dispersal or an origin predating Gondwana's breakup.
+It had relatively large hands with strongly curved claws. The big claw was at first taken to belong to the foot.
 
 ## Fossil record
 
-Fukuiraptor kitadaniensis was described by Yoichi Azuma and Philip Currie in 2000 based on material from the Kitadani quarry in Fukui Prefecture, a region that has yielded Japan's richest dinosaur fauna. The genus name honours Fukui Prefecture, and the species name references the Kitadani Formation. Initial material included theropod teeth, claws, and partial skeletal elements.
-
-Partial holotype plus fragmentary referred specimens spanning growth stages.
-
-- The holotype is a partial skeleton, not a complete mounted animal.
-- The large hand claw was initially mistaken for a foot claw.
-- Megaraptoran relationships remain debated between allosauroid and coelurosaur/tyrannosauroid hypotheses.
+The main specimen is a partial skeleton of a young animal, with parts of the skull, backbone and limbs. Fragmentary remains of further individuals, including juveniles, are known.
 
 ## Where it lived
 
-Primary type locality and the richest dinosaur-bearing deposit in Japan; Aptian-age continental deposits have yielded multiple theropod and iguanodont fossils.
-
-Restricted to the Aptian Kitadani Formation; referrals outside it are not used to extend the range.
+It comes from the Kitadani Formation of Fukui Prefecture.
 
 ## Classification
 
-Early descriptions placed Fukuiraptor as a large dromaeosaurid because its large hand claws superficially resembled those of raptor dinosaurs. However, more thorough analysis of postcranial anatomy — particularly limb proportions and vertebral features — indicates Fukuiraptor belongs within Megaraptora, a clade of medium-to-large theropods. It may be one of the earliest-diverging megaraptorans or a close relative of Australovenator.
-
-## Open questions
-
-- Megaraptoran higher relationships remain disputed.
-- Several referred bones are isolated and adult size is uncertain.
+It is a megaraptoran. Its describers called it an early allosauroid; whether megaraptorans belong there or among coelurosaurs close to tyrannosaurs is disputed.

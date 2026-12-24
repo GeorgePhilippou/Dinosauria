@@ -42,41 +42,30 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/prenocephale.html"
   - cite: "PBDB: Prenocephale occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Prenocephale&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Prenocephale (meaning 'sloping head') was a small herbivorous pachycephalosaur from the Late Cretaceous of Mongolia. Named by Maryańska and Osmólska in 1974, it reached about 2.4 metres in length and is known from the Nemegt and Baruungoyot Formations of the Omnogov province. It is distinguished by its strongly domed skull with a smooth, rounded cranial surface and clusters of small nodes around the dome's margin.
-
-Prenocephale is a member of Pachycephalosauridae within Pachycephalosauria and belongs to the subgroup Eupachycephalosauria. Its thick cranial dome has been central to debates about head-butting behaviour in pachycephalosaurs—whether they engaged in intraspecific combat or used their skulls for flank-butting displays. PBDB records also tentatively indicate possible North American occurrences (New Mexico), though these may represent distinct taxa.
+Prenocephale was a dome-headed pachycephalosaur from the Late Cretaceous of Mongolia. Its name means "sloping head".
 
 ## Anatomy & life
 
-The dome of Prenocephale is smooth and strongly vaulted, and the animal has been frequently cited in discussions of pachycephalosaur headbutting behaviour. Some researchers argue the dome was used in direct cranial impacts between rivals, while others favour flank-butting or display functions; biomechanical studies remain inconclusive.
-
-The skull is notable for its high, rounded dome of compact bone above the braincase, bordered by small bony nodes and knobs. Unlike some other pachycephalosaurs, Prenocephale lacks a flat-headed morphology, placing it firmly within the domed pachycephalosaur lineage. Its teeth are small and leaf-shaped, consistent with plant-eating.
-
-Prenocephale shared the Late Cretaceous Mongolian environment with large sauropods such as Nemegtosaurus, theropods including Tarbosaurus, and the ankylosaur Saichania. It was likely a browser of low vegetation and fruit, occupying an herbivore niche distinct from the larger hadrosaurs of the same region.
+It had a rounded dome ringed by small bony nodes and walked on two legs. Whether it used the dome to strike rivals, and exactly what it ate, are unknown.
 
 ## Fossil record
 
-Prenocephale prenes was described in 1974 by Polish palaeontologists Teresa Maryańska and Halszka Osmólska from material collected during the Polish-Mongolian Palaeontological Expeditions to the Gobi Desert. The genus name refers to the animal's characteristically sloped, domed skull roof.
-
-Holotype skull and partial skeleton plus referred skull material.
-
-- The rounded frontoparietal dome and surrounding nodes are directly preserved.
-- Homalocephale has been proposed as a juvenile growth stage, but this synonymy is not universally accepted.
-- Bipedality is secure; herbivory or omnivory and head-striking behaviour remain inferential.
+A skull with a partial skeleton is known, together with other skull material.
 
 ## Where it lived
 
-Rich Late Cretaceous formation from which the Prenocephale type material was recovered alongside diverse dinosaur faunas.
+It comes from Late Cretaceous rocks of the Mongolian Gobi.
 
-The type is late Campanian Baruungoyot Formation.
+## Classification
+
+It is a pachycephalosaurid.
 
 ## Open questions
 
-- Ontogenetic synonymy with Homalocephale remains debated.
-- Diet and dome function are unresolved.
+- The flat-headed Homalocephale may be a young Prenocephale, but this is not universally accepted.

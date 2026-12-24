@@ -39,43 +39,26 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38764"
   - cite: "NHM: Lophorhothon profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/lophorhothon.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Lophorhothon was a hadrosauroid dinosaur that lived during the Late Cretaceous (Santonian to Campanian), approximately 83–78 million years ago, in what is now Alabama, USA. It is one of the few dinosaurs known from the southern United States east of the Mississippi, a region with a relatively sparse dinosaur fossil record for this time period. It was a medium-sized herbivore. The type species is Lophorhothon atopus.
-
-Described in 1960 by Langston, Lophorhothon is significant as one of the earliest hadrosauroids known from the eastern coastal plain of North America, an area that was covered by a shallow sea (the Western Interior Seaway) in the Late Cretaceous, with dinosaur-inhabited landmasses restricted to coastal margins. A disarticulated skull and skeleton were found together, making it the most complete dinosaur specimen known from Alabama.
+Lophorhothon was a plant-eating early duck-billed dinosaur from the Late Cretaceous of Alabama. Its name means "crested nose".
 
 ## Anatomy & life
 
-During the Santonian–Campanian, the region that is now Alabama was situated along the eastern coast of the Appalachian landmass, a narrow strip of land bordering the Western Interior Seaway. Dinosaur fossils from this coastal plain environment are rare because marine and brackish sediments dominate the geological record of the region. Lophorhothon's recovery from chalk deposits suggests the carcass was transported into or near a marine setting.
-
-As one of the rare dinosaur specimens from the southeastern USA, Lophorhothon contributes important information about the dinosaur fauna of Appalachia — the eastern landmass of the Late Cretaceous North American continent, which was isolated from the western Laramidia landmass by the inland sea. The Appalachian dinosaur fauna appears to have been distinct from the better-known western assemblages.
+It had a solid crest on the nose. The shape of the adult head is not fully known. It lived on land, even though its bones ended up in marine sediment.
 
 ## Fossil record
 
-Lophorhothon atopus was named in 1960 by Wann Langston Jr. based on a disarticulated skull and postcranial skeleton found in Alabama. The genus name means 'crested snout', referring to a nasal ridge on the skull, while atopus means 'strange' or 'out of place', reflecting its unusual occurrence in the southeastern United States. It was the first dinosaur to be scientifically described from Alabama.
-
-Incomplete juvenile skull and skeleton plus fragmentary referred material.
-
-- The type individual is immature.
-- Its crest and adult skull proportions are not fully known.
-- It was a terrestrial herbivore at the hadrosauroid grade.
+The type is an incomplete skull and skeleton of a young animal. A 2021 study added a new fragmentary specimen of adult size.
 
 ## Where it lived
 
-The holotype disarticulated skull and partial skeleton of Lophorhothon atopus were recovered from these Santonian-age marine and marginal-marine sediments.
-
-The Mooreville Chalk occurrence is early Campanian rather than spanning the whole Late Cretaceous.
+It comes from the Mooreville Chalk.
 
 ## Classification
 
-Lophorhothon has been classified as a hadrosauroid — a broad group that includes the true hadrosaurs (duck-billed dinosaurs) and their close relatives. Its exact position within Hadrosauroidea has been uncertain, with some analyses placing it as a basal member outside Hadrosauridae proper. The fragmentary and disarticulated nature of the holotype complicates detailed phylogenetic placement.
-
-## Open questions
-
-- The type is juvenile and incomplete.
-- Its position inside or immediately outside Hadrosauridae remains analysis-dependent.
+It is a hadrosauroid, placed either just inside or just outside Hadrosauridae.

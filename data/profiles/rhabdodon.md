@@ -10,7 +10,7 @@ age_note: Campanian-Maastrichtian, about 84-69 million years ago
 length_m: 4
 mass_kg: null
 diet: Herbivore
-found_in: [Austria, France, Romania, Spain]
+found_in: [France, Spain]
 fossil_record: 2
 fossil_record_note: Do not combine all European rhabdodontid material under Rhabdodon.
 classification: [Dinosauria, Ornithischia, Ornithopoda, Rhabdodontomorpha, Rhabdodontidae]
@@ -47,43 +47,30 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/rhabdodon.html"
   - cite: "PBDB: Rhabdodon occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Rhabdodon&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Rhabdodon (meaning 'rod tooth') was a medium-sized herbivorous ornithopod from the Late Cretaceous of Europe, living approximately 83–66 million years ago (Campanian–Maastrichtian). Named by Matheron in 1869, it reached about 4 metres in length and is known from Austria, France, Romania, and Spain, making it one of the most geographically widespread European ornithopods. It belongs to the family Rhabdodontidae within Iguanodontia, a family endemic to Late Cretaceous Europe.
-
-Rhabdodon is scientifically significant as a representative of the insular European dinosaur fauna of the Late Cretaceous, when much of western Europe was an archipelago of islands separated from the main continental landmasses. Island-dwelling dinosaurs of this period, including Rhabdodon, are thought to have evolved at smaller body sizes or retained primitive features due to island conditions, a phenomenon related to insular dwarfism in some lineages.
+Rhabdodon was a sturdy plant-eating ornithopod from the Late Cretaceous of southern France. Its name means "rod tooth".
 
 ## Anatomy & life
 
-Rhabdodon had distinctive cylindrical, rod-like teeth (reflected in its name) suited to cropping vegetation. Its skeleton shows an ornithopod body plan with bipedal capabilities, though it likely adopted quadrupedal postures during feeding. It was substantially smaller than related mainland forms, which may in part reflect island constraints on body size.
-
-With confirmed fossil material from Austria, France, Romania, and Spain, Rhabdodon has one of the widest geographic distributions of any Late Cretaceous European dinosaur. This distribution reflects either long-range dispersal across the European archipelago or a broad original range before subsequent sea-level changes isolated populations.
+It was a plant-eater; broader details of the body come from many separate bones whose species is often uncertain.
 
 ## Fossil record
 
-Rhabdodon priscus was named by Philippe Matheron in 1869 from material collected in southern France. It was one of the first dinosaurs described from the Late Cretaceous of Europe and has since been recovered from multiple countries across the paleo-European archipelago, making it a cornerstone taxon for understanding Cretaceous European ornithopods.
-
-Lectotype dentary plus abundant disarticulated cranial and postcranial referrals from southern France.
-
-- A 2025 reassessment diagnosed R. priscus using the type material rather than the old continent-wide wastebasket.
-- Romanian and Austrian material once called Rhabdodon belongs to Zalmoxes and Mochlodon.
-- R. septimanicus may be distinct, so French material should not all be merged automatically.
+The name-bearing specimen is a lower jaw, supported by abundant separate skull and body bones from France.
 
 ## Where it lived
 
-Late Cretaceous French continental deposits that have produced substantial Rhabdodon material.
-
-The genus is known from Campanian to lower Maastrichtian units in France.
+It lived on the islands of Late Cretaceous Europe.
 
 ## Classification
 
-Rhabdodon gives its name to the family Rhabdodontidae, a group of ornithopods apparently endemic to the Late Cretaceous European island system. Other members include Zalmoxes from Romania. These dinosaurs are thought to have evolved in geographic isolation as Tethys Sea transgression created a fragmented European archipelago during the Campanian and Maastrichtian.
+It gives its name to Rhabdodontidae. Romanian and Austrian fossils once called Rhabdodon now belong to Zalmoxes and Mochlodon.
 
 ## Open questions
 
-- Species boundaries within French material remain under revision.
-- Many postcranial referrals are not associated with diagnostic jaws.
+- A second French species, R. septimanicus, may be distinct, and species limits are still being revised.

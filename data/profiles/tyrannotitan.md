@@ -38,41 +38,26 @@ sources:
     doi: 10.1080/08912963.2013.861830
   - cite: "Natural History Museum Dino Directory: tyrannotitan"
     url: "https://www.nhm.ac.uk/discover/dino-directory/tyrannotitan.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Tyrannotitan ('tyrant titan') was a massive carcharodontosaurid theropod from the Early Cretaceous of Argentina, living approximately 101 million years ago during the Aptian–Albian stages. It was among the largest terrestrial predators known from the Southern Hemisphere at that time. Fossils come from the Cerro Barcino Formation of Chubut Province, Patagonia.
-
-Named in 2005 by Novas and colleagues, Tyrannotitan chubutensis is closely related to the giant carcharodontosaurids Giganotosaurus and Mapusaurus, which also came from Patagonia. Its discovery expanded knowledge of the diversity and longevity of carcharodontosaurids in South America. The association of Tyrannotitan teeth with remains of the giant titanosaur Patagotitan suggests it was either an active predator or scavenger of the largest sauropods of the Cretaceous.
+Tyrannotitan was a giant predatory theropod from the Early Cretaceous of Patagonia, named by Novas and colleagues in 2005.
 
 ## Anatomy & life
 
-Fifty-seven teeth belonging to Tyrannotitan have been reported in association with remains of the giant titanosaur Patagotitan mayorum, indicating either active predation on this enormous sauropod or scavenging of carcasses. The very short forelimbs of Tyrannotitan, relative to body size, are typical of advanced carcharodontosaurids and suggest that the jaws were the primary weapon in prey acquisition.
-
-The known material of Tyrannotitan is incomplete, comprising portions of the axial skeleton, limb bones, and teeth, which limits confident reconstruction of its exact dimensions and full anatomy. Most size estimates rely on comparison with better-known carcharodontosaurids such as Giganotosaurus. Further discoveries from the Cerro Barcino Formation could substantially clarify its biology.
+It was a two-legged carnivore.
 
 ## Fossil record
 
-Tyrannotitan chubutensis was described in 2005 by Fernando Novas, Silvina de Valais, Patricia Vickers-Rich, and Tom Rich from fragmentary but diagnostic skeletal material from the Cerro Barcino Formation of Chubut Province, Patagonia. The name 'tyrant titan' was chosen to evoke both its enormous size and its dominant position in the ecosystem, while the species name references Chubut Province.
-
-Two incomplete individuals with skull, vertebral, girdle and limb elements.
-
-- The holotype and paratype together document much of the axial and appendicular skeleton but no complete individual.
-- Body mass is not given here because published estimates depend on scaling incomplete specimens.
+Two incomplete individuals together document much of the backbone, girdles and limbs, with some skull material. They were redescribed in 2015.
 
 ## Where it lived
 
-The formation from which Tyrannotitan chubutensis was recovered in Patagonian Argentina.
-
-Published descriptions have called the Cerro Castaño Member Aptian or Albian; it has no single precise date.
+It comes from the Cerro Barcino Formation.
 
 ## Classification
 
-Tyrannotitan belongs to Carcharodontosauridae, a family of large to enormous carnivorous dinosaurs that radiated across Gondwana during the Cretaceous. Its closest relatives in South America include Giganotosaurus carolinii and Mapusaurus roseae, both from the slightly later Cenomanian of Patagonia. Together these taxa demonstrate that South America independently evolved giant theropod lineages comparable in size to those of Africa and North America.
-
-## Open questions
-
-- Formation age, maximum size and some specimen associations remain uncertain.
+It is a carcharodontosaurid, the oldest known from that group's South American radiation.

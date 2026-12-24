@@ -36,42 +36,31 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/equijubus.html"
   - cite: "PBDB: Equijubus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Equijubus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Equijubus (whose name in Chinese means 'horse mane ridge') was a herbivorous hadrosauroid dinosaur from the Early Cretaceous of Gansu Province, China. Known from a skull and associated postcrania, it is thought by some researchers to be among the earliest members of the hadrosaur lineage, potentially predating many other known hadrosauroids. Its discovery contributed to evidence that hadrosaurs may have originated in Asia before spreading to North America and other regions.
-
-Equijubus normani was described by You and colleagues in 2003 from material in the Zhonggou / Xinminbao Formation of Gansu. The species is named in honour of palaeontologist David Norman. Its anatomy preserves primitive hadrosauroid characteristics alongside features pointing toward more derived hadrosaurs, making it a key taxon in understanding the evolutionary transition from basal iguanodont ancestors to full duck-billed dinosaurs.
+Equijubus was a plant-eating relative of the duck-billed dinosaurs from the Early Cretaceous of Gansu, China.
 
 ## Anatomy & life
 
-The description of Equijubus as a possible early hadrosauroid added weight to the hypothesis that hadrosaurs originated in Asia rather than North America. If Equijubus and similar Asian Early Cretaceous taxa are genuinely among the oldest hadrosauroids, then the lineage would have dispersed westward into Europe and across the Bering land bridge to North America in later Cretaceous times.
-
-The skull of Equijubus exhibits a combination of primitive and derived features characteristic of a transitional hadrosauroid. It lacks the elaborate cranial crests of lambeosaurid hadrosaurs but shows widening of the snout typical of duck-billed dinosaurs. The dental battery — multiple rows of replacement teeth — is also present, supporting a diet of tough plant material.
-
-The Xinminbao Group preserves an Early Cretaceous ecosystem that includes theropods, sauropods, and early flowering plants, reflecting a transitional period in global vegetation when angiosperms began to diversify. Herbivores such as Equijubus would have fed on a mixture of ferns, conifers, and possibly early flowering plants.
+It moved on two legs and sometimes four.
 
 ## Fossil record
 
-Equijubus normani was described in 2003 by You, Luo, Shubin, Witmer, Tang, and Tang, based on a skull and associated postcranial material from Gansu Province. The species honours David Norman of the University of Cambridge, a leading authority on ornithopod dinosaur evolution. The name references a ridge-like structure on the skull that resembles a horse's mane.
-
-One associated partial skull and skeleton.
-
-- The holotype includes a substantial skull and incomplete postcranium.
-- Its teeth and jaws support herbivory and its limbs support bipedal-to-facultatively quadrupedal locomotion.
-- Putative grass microfossils associated with the specimen are controversial and do not securely prove habitual grazing.
+One partial skull and skeleton is known, with a substantial skull.
 
 ## Where it lived
 
-The only known locality; Albian-age continental deposits in this formation preserve a diverse vertebrate fauna including small theropods and sauropods.
+It comes from the Xinminpu Group, whose age is broad.
 
-Aptian-Albian is retained because the middle grey unit of the Xinminpu Group is not narrowly radiometrically constrained.
+## Classification
+
+It is a hadrosauromorph outside Hadrosauridae.
 
 ## Open questions
 
-- The formation age is broad.
-- The biological association and identity of the reported plant microfossils remain debated.
-- Only one individual is known.
+### Did it eat grass?
+A 2018 study reported early grass microfossils from a structure along its teeth. Their identity and link to the animal are debated, and they do not show that it grazed habitually.

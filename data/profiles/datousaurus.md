@@ -44,43 +44,26 @@ sources:
     url: "https://en.wikipedia.org/wiki/Datousaurus"
   - cite: "PBDB: Datousaurus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Datousaurus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Datousaurus was a large sauropod dinosaur from the Middle Jurassic of Sichuan Province, China, approximately 170 million years ago (Bajocian to Callovian), found in the Shaximiao Formation. It was a quadrupedal herbivore with a moderately long neck and a relatively large, massive skull compared with other contemporaneous Chinese sauropods. Its name means 'Datou lizard', with 'datou' (大头) meaning 'big head' in Chinese.
-
-Named by Dong Zhiming and Tang Zilu in 1984, Datousaurus bashanensis is placed as a basal eusauropod without a confirmed family assignment. It shared the Shaximiao Formation ecosystem with Shunosaurus, Omeisaurus, and Huayangosaurus, forming part of the diverse Middle Jurassic dinosaur community of the Sichuan Basin that has been extensively studied since the late 20th century.
+Datousaurus was a sauropod from the Middle Jurassic of Sichuan, China.
 
 ## Anatomy & life
 
-One of the distinguishing features of Datousaurus is its relatively large and massive skull, which contrasts with the smaller, more gracile skulls of contemporaneous sauropods from the same formation. The teeth were spoon-shaped and suited for stripping vegetation. This skull shape, combined with an inferred more robust neck, may indicate a dietary ecology somewhat different from the other sauropods it co-existed with in Sichuan.
-
-Datousaurus shared the Shaximiao Formation environment with several other well-known dinosaurs: the smaller sauropod Shunosaurus (which bore a tail club), the long-necked Omeisaurus, the early stegosaur Huayangosaurus, the small ornithopod Xiaosaurus, and the theropod Gasosaurus. This diversity represents a complex community with multiple sauropod species occupying different ecological roles, possibly achieved through niche partitioning based on food plant type or browsing height.
+It was a four-legged plant-eater. Published body dimensions are extrapolations, because no complete joined skeleton is known.
 
 ## Fossil record
 
-Datousaurus bashanensis was described in 1984 by Dong Zhiming and Tang Zilu from material excavated at the Dashanpu Quarry in Zigong, Sichuan Province. The genus name references 'big head' in Chinese, alluding to the relatively large skull proportions compared to the smaller-skulled Shunosaurus and Omeisaurus. The species name refers to the Bashan region, an old name for the area.
-
-Incomplete associated skeletons, including skull and postcranial bones.
-
-- The original material includes postcranial remains and a skull associated with one of the partial skeletons.
-- Its broad placement among early eusauropods is better supported than any narrow family assignment.
-- Published whole-body dimensions are extrapolations because no complete articulated skeleton is known.
+Incomplete associated skeletons include body bones and, with one of them, a skull. The material has not had a full modern redescription.
 
 ## Where it lived
 
-Middle Jurassic fluvial formation at Dashanpu, Zigong, Sichuan, where the primary Datousaurus specimens were recovered.
-
-Restricted to the Middle Jurassic Lower Shaximiao Formation; older broad wiki ranges were not specimen-based.
+It comes from the lower Shaximiao Formation at Dashanpu.
 
 ## Classification
 
-Datousaurus is typically placed as a basal eusauropod without a confirmed family assignment. Some analyses have suggested affinities with Cetiosauridae or with Mamenchisauridae, but a stable placement has not been achieved, partly due to the limited cranial and postcranial comparative material available. Revision of the Dashanpu material with modern phylogenetic methods has progressively refined, though not conclusively resolved, its position.
-
-## Open questions
-
-- The hypodigm needs modern specimen-level revision.
-- Precise phylogenetic placement and body size remain poorly constrained.
+It is an early eusauropod; its family is uncertain.

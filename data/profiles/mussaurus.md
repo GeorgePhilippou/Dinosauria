@@ -41,43 +41,27 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38643"
   - cite: "Wikipedia: Mussaurus"
     url: "https://en.wikipedia.org/wiki/Mussaurus"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Mussaurus (meaning 'mouse lizard') was a herbivorous sauropodomorph dinosaur that lived during the Early Jurassic in what is now Santa Cruz Province, Patagonia, Argentina. Fossils come from the Laguna Colorada / El Tranquilo Formation. Adult individuals could reach roughly 3 metres in length, while the juveniles and hatchlings that were originally discovered were tiny enough to fit in a human hand — giving rise to the misleading name.
-
-Named by Bonaparte and Vince in 1979 on the basis of juvenile material, Mussaurus became scientifically important when adult specimens were later found, showing the genus is a sauropodiform rather than a prosauropod in the narrow sense. PBDB places it within Sauropodiformes. The discovery of nests and eggs alongside skeletal material has shed light on early sauropodomorph reproductive biology and social behaviour.
+Mussaurus was an early sauropodomorph from the Early Jurassic of Patagonia. Its name, "mouse lizard", comes from the tiny juveniles found first; adults were much larger.
 
 ## Anatomy & life
 
-The dramatic size difference between hatchlings and adults in Mussaurus — from hand-sized juveniles to 3-metre adults — makes it a key taxon for studying dinosaur growth rates and ontogenetic changes. Bone histology studies suggest sauropodomorphs like Mussaurus grew rapidly compared to other reptiles, a trait shared with later sauropods.
-
-Multiple juveniles and eggs were found together at the type locality, suggesting gregarious nesting behaviour or parental association. This early evidence of possible herding or communal nesting in sauropodomorphs has been cited in broader discussions of social behaviour evolution in dinosaurs.
+It was a plant-eater. Hatchlings moved on four legs, while adults walked mainly on two.
+Remains of 80 individuals and more than 100 eggs, grouped by age, give strong evidence of shared nesting and herd living.
 
 ## Fossil record
 
-Mussaurus was named by José Bonaparte and Martín Vince in 1979. The type specimens were tiny hatchling-sized skeletons from Patagonia, which led to the name 'mouse lizard'. The species epithet patagonicus refers to Patagonia. Subsequent fieldwork recovered adult material that fundamentally changed understanding of the genus.
-
-Eggs and multiple articulated skeletons spanning hatchling to adult growth stages.
-
-- A growth series documents major changes from quadrupedal hatchlings to predominantly bipedal adults.
-- Egg clutches and age-segregated groups provide strong evidence of colonial nesting and social aggregation.
-- Herbivory is inferred from sauropodomorph anatomy; exact plant selection is unknown.
+Skeletons span embryos to full adults. Adult material once identified as Plateosaurus was reassigned to it in 2013.
 
 ## Where it lived
 
-Late Triassic to Early Jurassic continental deposits yielding nests, eggs, juveniles and adult Mussaurus material.
-
-Radiometric and stratigraphic work places the nesting locality in the Early Jurassic, not the Late Triassic.
+It comes from the Laguna Colorada Formation.
 
 ## Classification
 
-Originally placed among 'prosauropods', Mussaurus is now recognised as a sauropodiform — a grade more closely related to true sauropods than to plateosaurids. This reclassification, supported by cladistic analyses of limb and vertebral characters, highlights the paraphyletic nature of 'Prosauropoda' as traditionally defined.
-
-## Open questions
-
-- The precise locomotor transition through growth remains model-dependent.
-- Social evidence represents particular assemblages, not every population.
+It is a non-sauropod sauropodomorph.

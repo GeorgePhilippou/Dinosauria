@@ -46,44 +46,30 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/deltadromeus.html"
   - cite: "PBDB: Deltadromeus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Deltadromeus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Deltadromeus (meaning 'delta runner') was a large carnivorous theropod dinosaur that lived in North Africa during the Late Cretaceous period, approximately 99–94 million years ago. Known from a single partial skeleton discovered in the Kem Kem beds of Morocco, it reached an estimated length of about 8 metres and is thought to have been a lightly built, fast-moving predator. Its remains have also been tentatively associated with deposits in Egypt and Algeria, suggesting a broad North African range.
-
-Deltadromeus was described in 1996 by Paul Sereno and colleagues, who originally placed it as a ceratosaur, though its exact phylogenetic position has been debated. PBDB data places it within Noasauridae, a family of slender ceratosaurian theropods. The combination of its gracile limb proportions and large size makes Deltadromeus an unusual taxon, and its classification remains uncertain pending more complete material.
+Deltadromeus was a large, slender-limbed predatory dinosaur from the Late Cretaceous of Morocco, named by Sereno and colleagues in 1996. Its name means "delta runner".
 
 ## Anatomy & life
 
-Deltadromeus was a large theropod estimated at roughly 8 metres long, but with proportionally slender, long limbs suggesting it was an active runner — unusually gracile for a dinosaur of its size. Its limb proportions have been compared with those of smaller, faster ceratosaurs rather than the robust large predators it co-existed with.
+It walked on two long legs. A meat diet is assumed for a theropod, but its head and teeth are unknown.
 
 ## Fossil record
 
-Deltadromeus was described in 1996 by Paul Sereno and a large team of collaborators based on material from Morocco's Kem Kem Beds. The genus name honours the Nile Delta region of Africa, and the species epithet agilis ('agile') references the animal's inferred athletic build. The holotype consists of a partial postcranial skeleton lacking a skull.
-
-One partial, headless postcranial skeleton with disputed referrals.
-
-- No skull or diagnostic teeth are known for the holotype.
-- Commercial Kem Kem teeth cannot be identified as Deltadromeus from the current type material.
-- Carnivory is plausible for a theropod but exact feeding ecology and even its closest relationships remain unresolved.
+It is based on a partial skeleton without a skull. Loose teeth sold from the Kem Kem rocks cannot be identified as Deltadromeus.
 
 ## Where it lived
 
-Deltadromeus inhabited the Cenomanian coastline of Gondwana, a landscape characterised by river deltas, shallow seas, and rich fish fauna. It shared its environment with some of the largest predatory dinosaurs known, including Spinosaurus and Carcharodontosaurus, raising questions about ecological partitioning among these co-occurring giants.
-
-Primary locality; yielded the holotype partial skeleton alongside other large theropods such as Spinosaurus and Carcharodontosaurus.
-
-Restricted to the Cenomanian Kem Kem Group type occurrence.
+It comes from the Kem Kem Group, river and delta deposits in eastern Morocco.
 
 ## Classification
 
-The phylogenetic placement of Deltadromeus has proven contentious since its original description. Early analyses suggested ceratosaurian affinities, while some researchers placed it among basal tetanurans or even coelurosaurs. More recent work and PBDB taxon records place it within Noasauridae, though this assignment is considered provisional given the absence of skull material.
+Its describers called it an early coelurosaur close to Bahariasaurus from Egypt. It has since also been placed among ceratosaurs and noasaurids.
 
 ## Open questions
 
-- The skull and teeth are unknown.
-- Higher-level classification remains strongly disputed.
-- The referred Bahariasaurus material is not securely conspecific.
+- Both its relationships and the link with Bahariasaurus remain disputed.

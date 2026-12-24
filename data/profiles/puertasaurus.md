@@ -38,39 +38,30 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/puertasaurus.html"
   - cite: "PBDB: Puertasaurus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Puertasaurus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Puertasaurus was a gigantic titanosaurian sauropod from the Late Cretaceous of Patagonia, Argentina. Named by Novas, Salgado, Calvo, and Agnolin in 2005, it is known from only four bones—one cervical vertebra, one dorsal vertebra, and two caudal vertebrae—recovered from the Cerro Fortaleza Formation of Santa Cruz Province in 2001. Despite this scant material, the enormous size of the bones suggests it was among the largest dinosaurs ever to have lived.
-
-Puertasaurus belongs to Titanosauria within the Colossosauria, a clade encompassing the largest known land animals. Its single cervical vertebra is exceptionally wide (about 1.18 m across), suggesting an extremely broad neck. The species name honours fossil hunters Pablo Puerta and Santiago Reuil who discovered and excavated the material. With only one known individual, precise size and ecological reconstructions remain highly speculative.
+Puertasaurus was a giant titanosaur from the Late Cretaceous of southern Patagonia.
 
 ## Anatomy & life
 
-Puertasaurus is frequently listed among the largest dinosaurs ever, but with only four bones, size estimates carry enormous uncertainty. The dorsal vertebra is about 1.06 m tall and 1.68 m wide, and the cervical vertebra spans approximately 1.18 m—dimensions comparable to or exceeding those of Argentinosaurus. No estimate of its total length can be considered definitive.
-
-Patagonia has produced an extraordinary diversity of giant titanosaur sauropods, including Argentinosaurus, Patagotitan, Dreadnoughtus, and Futalognkosaurus. Puertasaurus adds to this roster and underscores southern South America as a major centre of giant sauropod diversity in the Late Cretaceous.
+Its huge back vertebra shows that the trunk was very broad. Exact length and mass would require scaling from very little.
 
 ## Fossil record
 
-The Puertasaurus remains were discovered in 2001 by Pablo Puerta and Santiago Reuil in the Cerro Fortaleza Formation of southern Patagonia. The genus was formally described in 2005 by Fernando Novas and colleagues. The type species, Puertasaurus reuili, honours both discoverers.
-
-- The enormous dorsal vertebra demonstrates a very broad trunk region.
-- No skull or limb bones are known from the holotype.
-- Exact length and mass estimates are highly speculative because scaling four vertebrae requires uncertain proportions.
+Only four vertebrae are known: one from the neck, one from the back and two from the tail.
 
 ## Where it lived
 
-Fossil tree trunks found in the same locality suggest Puertasaurus may have inhabited a forested environment in Late Cretaceous Patagonia—in contrast to the more open habitats often envisaged for giant titanosaurs. Its enormous size would have allowed it to reach high foliage unavailable to smaller herbivores.
+It comes from the Cerro Fortaleza Formation.
 
-Late Cretaceous Patagonian formation from which the only four known Puertasaurus bones were recovered in 2001.
+## Classification
 
-The Cerro Fortaleza/Pari Aike unit has a broad Campanian-Maastrichtian age; the type cannot support a precise point date.
+It is a titanosaur.
 
 ## Open questions
 
-- Formation nomenclature and age remain debated.
-- Nearly the entire skeleton and all precise size metrics are unknown.
+- The naming and age of the rock unit are debated.

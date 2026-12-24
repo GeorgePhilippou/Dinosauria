@@ -31,41 +31,30 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=96663"
   - cite: "NHM: Lophostropheus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/lophostropheus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Lophostropheus was a small to medium-sized theropod dinosaur that lived near the Triassic–Jurassic boundary, approximately 201–199 million years ago, in what is now Normandy, France. It is known from very limited material comprising a tooth, vertebrae, and part of a pelvis, making its anatomy largely uncertain. The type species is Lophostropheus airelensis, named after the commune of Airel in Normandy where the fossils were found.
-
-Originally described as a species of Liliensternus in 1966, the material was reassigned to the new genus Lophostropheus in 2007 by Martin and Buffetaut. Its scientific importance lies partly in its stratigraphic position at the Triassic–Jurassic boundary, a critical interval marked by a major mass extinction. Lophostropheus potentially represents one of the few theropods known from this transitional period in Europe, though its fragmentary nature means many aspects of its biology and relationships remain uncertain.
+Lophostropheus was an early theropod from Normandy, France, living close to the boundary between the Triassic and Jurassic.
 
 ## Anatomy & life
 
-Lophostropheus is known from only a tooth, some vertebrae, and pelvic fragments, which limits what can be reliably inferred about its anatomy, size, and lifestyle. Reconstructions are necessarily speculative and based on comparisons with better-known neotheropods of similar age. The incompleteness of the material also makes precise phylogenetic placement difficult.
-
-The stratigraphic position of Lophostropheus near the end-Triassic extinction event (approximately 201 million years ago) gives it special palaeontological interest. This mass extinction eliminated many archosaur lineages and allowed dinosaurs to diversify rapidly in the Early Jurassic. Theropods from this boundary interval are rare in Europe, making Lophostropheus a potentially important data point despite its fragmentary preservation.
-
-During the latest Triassic and earliest Jurassic, Europe was a series of low-lying islands and coastal regions, with a fauna of early dinosaurs and other archosaurs. Normandy's continental redbeds preserve a rare window into this transitional fauna. Lophostropheus fits into a broader picture of early theropod diversity in western Europe during this critical time.
+It is assumed to have been a meat-eater, as early theropods generally were.
 
 ## Fossil record
 
-Material now referred to Lophostropheus was originally described in 1966 by Jean Lapparent and Zbyszewski as a species of Liliensternus. In 2007, Martin and Buffetaut recognised this material as belonging to a distinct genus and created the new name Lophostropheus airelensis. The genus name refers to crested vertebrae ('lophos' = crest, 'stropheus' = vertebra), while the species name honours Airel, the Norman commune where the fossils were discovered.
-
-Fragmentary partial postcranial skeleton without skull.
-
-- No skull or diagnostic teeth are known.
-- Its age close to the Triassic-Jurassic boundary makes it important but does not improve skeletal completeness.
-- Carnivory is inferred broadly from theropod identity.
+It is known from a fragmentary vertebral, pelvic and other body material, with no skull. The bones were formerly assigned to Halticosaurus and Liliensternus.
 
 ## Where it lived
 
-The fragmentary holotype material was recovered from latest Triassic to earliest Jurassic continental redbed sediments in this Norman locality.
+It comes from the Moon-Airel Formation.
 
-The Moon-Airel assemblage lies close to the Rhaetian-Hettangian boundary near 201 Ma.
+## Classification
+
+It is an early neotheropod, possibly a coelophysoid.
 
 ## Open questions
 
-- The material is fragmentary and headless.
-- Its coelophysoid placement and individual association remain uncertain.
+- Whether all the material belongs to one animal is uncertain.

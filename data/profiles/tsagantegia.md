@@ -37,41 +37,26 @@ sources:
     doi: 10.1080/14772019.2015.1059985
   - cite: "NHM: Tsagantegia profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/tsagantegia.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Tsagantegia ('of Tsagan Teg') was an ankylosaur dinosaur from the Late Cretaceous of Mongolia, living approximately 99–84 million years ago during the Cenomanian–Santonian stages. The type and only species, Tsagantegia longicranialis, is known solely from a skull, making a complete reconstruction of its body necessarily speculative, though estimates based on comparable ankylosaurids suggest it was a sizeable armoured herbivore. It was named from material collected at Tsagan Teg in the Gobi Desert.
-
-Tsagantegia belongs within Ankylosauridae, the group characterised by their bony tail clubs and extensive dermal armour. Its long, low skull (reflected in the species name longicranialis) distinguishes it from some other ankylosaurid genera and provides data on the morphological diversity within Asian ankylosaurids during the Cretaceous. Being known only from a skull limits what can be inferred about its overall body plan and size.
+Tsagantegia was an armoured dinosaur from the Late Cretaceous of Mongolia, named after the locality of Tsagan Teg.
 
 ## Anatomy & life
 
-The skull of Tsagantegia is low, broad, and elongated — the elongation being the basis for the species epithet. Like other ankylosaurids, it bears extensive cranial ornamentation in the form of fused osteoderms over the skull roof. The snout is relatively narrow compared to some other ankylosaurid genera such as Pinacosaurus, and there is limited preserved material to assess the nasal passages in detail.
+It was a plant-eater with a long skull. Its armour and tail are unknown.
 
 ## Fossil record
 
-Tsagantegia was named by Tatyana Tumanova in 1993 from a skull recovered at Tsagan Teg in Mongolia's Gobi Desert. The species name longicranialis refers to the notably elongate cranium. The specimen comes from the Bayan Shireh Formation, a productive Cretaceous unit that has also yielded other important dinosaurs including the iguanodontian Bactrosaurus and the ankylosaur Talarurus.
-
-Single complete skull without associated postcranium.
-
-- The skull is distinctive but no associated body skeleton is known.
-- Armour, tail club, size and locomotor details are inferred from relatives.
+A single complete skull is the only specimen.
 
 ## Where it lived
 
-Tsagantegia would have inhabited the semi-arid to seasonally wet palaeoenvironments of the Bayan Shireh Formation, alongside other herbivores and the large predatory theropods of the Gobi Desert in the Cenomanian–Santonian interval. Without postcranial material, its exact size is uncertain, but ankylosaurid body plans typically involved heavy armoured torsos and a functional tail club for defence.
-
-The type locality where the skull of Tsagantegia longicranialis was discovered in the Gobi Desert.
-
-Bayan Shireh dating gives a broad Cenomanian-Santonian range.
+It comes from the Bayan Shireh Formation.
 
 ## Classification
 
-Tsagantegia is placed within Ankylosauridae and has been recovered in various positions within the family across different phylogenetic analyses. Its precise relationships to contemporaneous Asian ankylosaurids like Talarurus and later forms such as Saichania and Tarchia remain uncertain given that only skull material is available.
-
-## Open questions
-
-- Only one skull anchors the genus.
+It is an ankylosaurid.

@@ -37,43 +37,26 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/protohadros.html"
   - cite: "PBDB: Protohadros occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Protohadros&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Protohadros (meaning 'first hadrosaur') was a large herbivorous ornithopod from the Late Cretaceous of Texas, USA, living approximately 100–94 million years ago (Cenomanian stage). Named by Jason Head in 1998, it is known from partial skull and postcranial remains collected from the Lewisville/Woodbine Formation. It represents one of the earliest and most primitive known members of Hadrosauridae.
-
-Protohadros is scientifically significant as one of the oldest hadrosaurs known from North America, suggesting that the group may have originated in North America or undergone significant diversification there during the Cenomanian. Its skull shares primitive features with iguanodontids alongside derived hadrosaur features, making it important for understanding hadrosaur origins. Its Cenomanian age also makes it one of the oldest known hadrosaurids globally.
+Protohadros was a plant-eating relative of the duck-billed dinosaurs from the Late Cretaceous of Texas, described by Jason Head in 1998.
 
 ## Anatomy & life
 
-The Cenomanian age of Protohadros, combined with its North American provenance, has been used to support hypotheses that hadrosaurs may have diversified in North America before migrating to Asia—the reverse of earlier models that favoured an Asian origin. This biogeographic interpretation remains debated.
+It had a down-turned jaw and tightly packed teeth for processing plants.
 
 ## Fossil record
 
-Protohadros byrdi was described by Jason Head in 1998 from fragmentary cranial and postcranial material from Denton County, Texas. It was named in recognition of its basal position within or close to the base of Hadrosauridae, and the species name honours the landowner who facilitated excavation.
-
-Partial skull and jaw with sparse referred postcranial remains.
-
-- Its name does not mean it was the direct ancestor of Hadrosauridae.
-- The downturned jaw and dental battery support herbivory, but a specialised grazing ecology is not demonstrated.
-- Most of the body and exact adult size are reconstructed from related hadrosauroids.
+A disarticulated partial skull and a few body bones are known.
 
 ## Where it lived
 
-The Woodbine Formation was deposited in a coastal to near-shore marine environment during the Cenomanian transgression of the Western Interior Seaway. Protohadros likely inhabited adjacent coastal floodplains and river systems, browsing on vegetation along the margins of the advancing seaway.
-
-Cenomanian-age deposits of northern Texas yielding the only known Protohadros material.
-
-The Woodbine Formation type horizon is Cenomanian, approximately 96-94 Ma.
+It comes from the Woodbine Formation.
 
 ## Classification
 
-Head's original analysis placed Protohadros as one of the most basal hadrosaurs, predating the hadrosaurid radiation. Subsequent phylogenetic studies have broadly confirmed a very basal hadrosauroid or hadrosaurid position, though the precise placement relative to other primitive hadrosaurs such as Eotrachodon and Telmatosaurus continues to be refined.
-
-## Open questions
-
-- Postcranial anatomy is very limited.
-- Its exact position among non-hadrosaurid hadrosauroids varies.
+Its name means "first hadrosaur", and it was originally placed at the base of Hadrosauridae. Later work usually puts it just outside, and it is not a proven direct ancestor.

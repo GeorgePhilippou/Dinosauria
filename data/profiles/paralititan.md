@@ -37,41 +37,26 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/paralititan.html"
   - cite: "PBDB: Paralititan occurrences"
     url: "https://paleobiodb.org/navigator/?taxon_id=64373"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Paralititan (meaning 'tidal giant') was an enormous titanosaur sauropod from the Late Cretaceous (Cenomanian, approximately 100–94 million years ago) of Egypt. Fossils come from the Baharije Formation of the Al Jizah region, which preserves a Cenomanian mangrove-swamp to tidal-flat environment. Estimated at up to approximately 28 metres in length, Paralititan is among the largest dinosaurs known from Africa and rivals some of the largest South American titanosaurs in mass.
-
-Described by Smith, Lamanna, Lacovara, Dodson, Smith, Poole, Giegengack and Attia in 2001, Paralititan stromeri is named in honour of Ernst Stromer, the German palaeontologist who pioneered dinosaur research in Egypt before World War II. PBDB places it within Lithostrotia. Its remains were found in deposits also known for the giant spinosaurid Spinosaurus, providing a remarkable picture of a giant dinosaur community in Cretaceous North Africa.
+Paralititan was a giant titanosaur from the Late Cretaceous of Egypt, named by Smith and colleagues in 2001. Its name means "tidal giant".
 
 ## Anatomy & life
 
-Ernst Stromer's original Bahariye specimens — including Spinosaurus, Carcharodontosaurus, Bahariasaurus and Aegyptosaurus — were destroyed when the Munich museum was bombed in 1944. The re-discovery and description of new giant dinosaurs from the same formation in the late twentieth and early twenty-first centuries, including Paralititan, represents a renewal of the Bahariye palaeontological legacy.
+It was a very large four-legged plant-eater. Its upper arm bone is 1.69 m long, but estimates of total length and mass range widely.
 
 ## Fossil record
 
-Paralititan stromeri was described in 2001 by a team of American and Egyptian researchers. The genus name means 'tidal giant', reflecting the coastal mangrove environment in which its remains were found. The species name honours Ernst Stromer von Reichenbach, who conducted pioneering expeditions to the Bahariye Oasis in the early twentieth century and described Spinosaurus and other Cretaceous giants from Egypt.
-
-Known material includes a partial postcranial skeleton comprising vertebrae, a humerus, scapula, and limb elements. No skull material has been found. The humerus alone is one of the largest known from any dinosaur, pointing to a very heavy animal, although its mass is uncertain. The remains were found preserved in ancient mangrove sediments.
-
-Incomplete partial skeleton including large paired humeri, vertebrae and girdle elements.
-
-- The holotype includes very large humeri plus vertebral and girdle elements, not a complete skeleton.
-- Gigantic size is secure qualitatively, but precise length and mass estimates span a wide range.
-- The fossils came from coastal mangrove-influenced sediments; this does not make the animal aquatic.
+One partial skeleton includes both upper arm bones, vertebrae and shoulder or hip elements. It had been scavenged. No skull is known.
 
 ## Where it lived
 
-The Bahariye Formation represents a coastal to tidal environment of Cenomanian North Africa, inhabited by an extraordinary diversity of large vertebrates including Spinosaurus, the sauropod Aegyptosaurus, the carcharodontosaurid Carcharodontosaurus, and the titanosaur Paralititan. This was one of the most predator-rich ecosystems known from the fossil record, likely supported by the productivity of the coastal mangrove system.
+It was buried in coastal mangrove sediments of the Bahariya Formation. This does not make it an aquatic animal.
 
-Cenomanian tidal-flat and mangrove deposits of the Western Desert of Egypt, yielding Paralititan remains including a massive forelimb element.
+## Classification
 
-The Bahariya type horizon is Cenomanian, approximately 100-94 Ma.
-
-## Open questions
-
-- Much of the axial skeleton and skull is unknown.
-- Maximum mass is highly sensitive to scaling assumptions.
+It is a titanosaur.

@@ -37,44 +37,26 @@ sources:
     doi: 10.1002/ar.24097
   - cite: "Natural History Museum Dino Directory: tanius"
     url: "https://www.nhm.ac.uk/discover/dino-directory/tanius.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Tanius was a large hadrosaurid dinosaur from the Late Cretaceous of Shandong Province, China. Both skull and postcranial material have been recovered, though the total length is uncertain. It is placed within Hadrosauridae, making it a member of the 'duck-billed' dinosaur family. Named by Wiman in 1929, Tanius sinensis was among the earliest hadrosaurs to be described from China and is named in honour of H. C. Tan, a Chinese geologist who contributed to its discovery.
-
-Tanius remains one of the less well-known hadrosaurs from Asia due to the fragmentary nature of the material and the passage of time since its original description. Its classification as a hadrosaurid is secure, but finer-level placement — whether among flat-headed saurolophines or crested lambeosaurines — has been difficult to resolve. The genus is significant as an early record of hadrosaurs in eastern China, a region that would later yield even more spectacular hadrosaurid discoveries such as Shantungosaurus.
+Tanius was a plant-eating relative of the duck-billed dinosaurs from the Late Cretaceous of Shandong, China, and one of the first dinosaurs named from China.
 
 ## Anatomy & life
 
-As a hadrosaur, Tanius would have possessed the characteristic dental battery of hundreds of tightly packed teeth forming a grinding surface for processing tough plant material. It was a quadrupedal to facultatively bipedal herbivore, likely browsing on the diverse lowland vegetation of Late Cretaceous Shandong — a coastal plain environment with rivers, lakes, and estuarine habitats.
-
-Shandong Province has proven to be an extraordinarily productive source of hadrosaur fossils. Tanius represents the earlier scholarly description, but later finds including Shantungosaurus giganteus — the largest hadrosauroid known — highlight the diversity and abundance of hadrosaurs in this region during the Late Cretaceous. Tanius thus sits at the beginning of a long history of Chinese hadrosaur palaeontology.
+It could walk on two legs or four.
 
 ## Fossil record
 
-Tanius sinensis was described by Carl Wiman in 1929 from material collected in Shandong Province, China. The genus name honours H. C. Tan (Tan Xichou), a Chinese geologist who assisted in locating and excavating the fossils. The species name sinensis means 'Chinese'. Wiman's work was part of early 20th-century efforts by European scientists to describe the dinosaur fauna of China.
-
-Associated partial skull and substantial axial and appendicular skeleton of the type species.
-
-- The type individual includes a partial skull and much of the postcranial skeleton, but is not complete.
-- Tanius sinensis falls outside the most derived hadrosaurids in recent analyses.
-- T. chingkankouensis was regarded as a nomen dubium and T. laiyangensis was separated as Laiyangosaurus.
-- Herbivory and facultative quadrupedality follow hadrosauroid anatomy; exact behaviour and herd size are not directly preserved.
+A partial skull and much of the body skeleton of one individual were collected in 1923 by a Sino-Swedish expedition and described in 1929. The body bones were restudied in 2021.
 
 ## Where it lived
 
-The type material of Tanius sinensis was collected from Late Cretaceous continental deposits in Shandong, the same general region later famous for Shantungosaurus.
-
-The type species is from the Jiangjunding Formation of the Wangshi Group. The age given applies to the securely referred material, not to the doubtful species or formations once included in the genus.
+It comes from the Wangshi Group.
 
 ## Classification
 
-Tanius has been placed in Hadrosauridae based on general cranial and postcranial features, but its precise position within the family — as a saurolophine, lambeosaurine, or basal hadrosaurid — has been difficult to determine from the available material. Some analyses have placed it as a basal hadrosaurid outside the two main subfamilies, while others tentatively assign it to Hadrosaurinae. The uncertainty reflects both the completeness of material and the complexity of hadrosaur phylogeny.
-
-## Open questions
-
-- A complete modern cranial redescription and full phylogenetic revision remain desirable.
-- The exact age calibration of Wangshi Group units varies among studies.
+It is a hadrosauroid outside Hadrosauridae, among the latest of that grade. Other species once placed in Tanius are dubious or now separate, one as Laiyangosaurus.

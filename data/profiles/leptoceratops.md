@@ -46,43 +46,26 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/leptoceratops.html"
   - cite: "Wikipedia: Leptoceratops"
     url: "https://en.wikipedia.org/wiki/Leptoceratops"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Leptoceratops was a small ceratopsian dinosaur that lived during the Late Cretaceous (Maastrichtian), approximately 68–66 million years ago, in what is now Alberta, Canada, and parts of Montana and Wyoming, USA. Reaching about 3 metres in length, it was a basal ceratopsian that retained the capacity for bipedal locomotion alongside quadrupedal movement, in contrast to the large fully quadrupedal ceratopsids like Triceratops with which it coexisted. It had a small neck frill but lacked the elaborate horns of its larger relatives.
-
-Leptoceratops is the eponymous genus of the family Leptoceratopsidae and is one of the best-known leptoceratopsids, represented by more than ten individuals including complete and nearly complete skeletons. This wealth of material makes it scientifically important for understanding the anatomy of basal ceratopsians and for studying how the more derived horned ceratopsids evolved from smaller, more gracile ancestors.
+Leptoceratops was a small, sturdy relative of the horned dinosaurs that survived to the end of the Cretaceous in western North America.
 
 ## Anatomy & life
 
-Unlike the large quadrupedal horned dinosaurs such as Triceratops, Leptoceratops retained hindlimbs proportionally longer than its forelimbs, suggesting it could move bipedally as well as on all fours. It had a small parrot-like beak for cropping vegetation and a modest neck frill without the elaborate ornamentation of derived ceratopsids. Its teeth were well-suited for processing tough plant material.
+It had a beak, powerful jaws and a short frill, without large horns. A 2016 study of the scratches on its teeth showed a complex, mammal-like style of chewing. It probably walked mostly on four legs.
 
 ## Fossil record
 
-Leptoceratops was first found in Alberta in 1910, and the type species Leptoceratops gracilis was named in 1914 by Barnum Brown for partial skull and skeletal material from the Scollard Formation. Charles M. Sternberg uncovered additional specimens in 1947, including one complete and two mostly complete skeletons found together. The genus name means 'slender horned face', reflecting its gracile build relative to other ceratopsians.
-
-Several specimens from Montana originally referred to Leptoceratops have since been transferred to separate genera: Montanoceratops and Cerasinops. This taxonomic revision clarified the true geographic and morphological range of Leptoceratops gracilis. The species is now understood to be restricted to Maastrichtian deposits of Alberta, Montana, and Wyoming.
-
-Several skulls and partial-to-substantial skeletons from multiple individuals.
-
-- Multiple individuals provide good cranial and postcranial coverage, though no one specimen is perfectly complete.
-- Dental wear shows complex plant processing.
-- It was probably mostly quadrupedal, with locomotor flexibility still discussed.
+Several skulls and skeletons cover the anatomy well, though none is perfectly complete.
 
 ## Where it lived
 
-The holotype and multiple additional specimens, including bonebeds, were found in these Maastrichtian-age terrestrial deposits.
-
-Secure occurrences are late Maastrichtian in the Scollard, Lance and equivalent latest Cretaceous units.
+It lived in what are now Alberta, Montana and Wyoming.
 
 ## Classification
 
-As the eponymous member of Leptoceratopsidae, Leptoceratops occupies an important node in ceratopsian phylogeny, representing the basal grade of neoceratopsians that persisted alongside the much larger, more specialised ceratopsids into the final stages of the Cretaceous. Its survival to the very end of the Cretaceous makes it a contemporary of some of the largest horned dinosaurs.
-
-## Open questions
-
-- Exact locomotor proportions and species-level referral of isolated material remain debated.
-- Detailed plant preferences are unknown.
+It is a neoceratopsian and gives its name to Leptoceratopsidae.

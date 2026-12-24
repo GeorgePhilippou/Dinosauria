@@ -31,41 +31,26 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=72320"
   - cite: "NHM: Juravenator profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/juravenator.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Juravenator (meaning 'Jura hunter') was a small carnivorous theropod from the Late Jurassic of Bavaria, Germany, living approximately 152–149 million years ago. Known from a nearly complete skeleton of a juvenile individual recovered from the Painten Formation (Weißjura group) of Bavaria near Kelheim, it reached an estimated 75–80 centimetres in length for the known specimen (adult size uncertain). It was named by Göhlich and Chiappe in 2006 and is placed within Compsognathidae.
-
-Juravenator is notable for preserving impressions of scaly skin along its tail, which was remarkable because closely related compsognathids from the same Solnhofen limestone environment were known to bear feathers. This initially suggested Juravenator lacked feathers, but subsequent study indicated that feathers may have been present elsewhere on the body and that the tail preserved only scaly integument. The fossil represents the second non-avian theropod found in the Solnhofen region after Compsognathus.
+Juravenator was a very small predatory theropod from the Late Jurassic of Bavaria, known from a juvenile. Göhlich and Chiappe described it in 2006.
 
 ## Anatomy & life
 
-The holotype preserves impressions of scales along parts of the tail — an unexpected finding for a compsognathid, given that feathers are known in related theropods. Later analysis suggested that feathers may have been present on parts of the body not preserved, and that scaly tail integument coexisted with feathered regions. This mosaic condition raises questions about the distribution of integument types across the body in small coelurosaurs.
-
-Juravenator contributed substantially to debates about the distribution and evolution of feathers in non-avian theropods. Its skin impressions show that not all small coelurosaurs were wholly feathered, or at least that feather distribution varied across the body. As a Solnhofen compsognathid, it also adds to the broader picture of small theropod diversity in Late Jurassic Europe.
+Its small sharp teeth suit a diet of small animals. The specimen preserves scales in some places and simple filaments in others. This does not show what covered the whole body, or an adult. A 2020 study described crocodile-like sensory scales.
 
 ## Fossil record
 
-Juravenator starki was described in 2006 by Ursula Göhlich and Luis Chiappe from a nearly complete, articulated skeleton of a juvenile animal found near Schamhaupten in Bavaria. The genus name refers to the Jura mountain range and the species is named after the Stark family, who owned the quarry. It is only the second non-avian theropod known from the Solnhofen region.
-
-One nearly complete juvenile skeleton with soft-tissue impressions.
-
-- Only one juvenile individual is known.
-- The specimen preserves both scale impressions and simple filamentous structures; this is not evidence that the entire adult was uniformly scaly or feathered.
-- Small sharp teeth support carnivory or insectivory broadly, not a specific prey list.
+One nearly complete joined skeleton with soft tissue is known.
 
 ## Where it lived
 
-The Solnhofen limestone environment of Late Jurassic Bavaria was a shallow tropical archipelago with lagoons, subject to seasonal drying. This anaerobic environment enabled exceptional preservation of soft tissues. Juravenator inhabited the surrounding landmasses and was likely a predator of small vertebrates and invertebrates in this island-rich setting.
+It comes from the Painten Formation.
 
-Part of the Solnhofen limestone complex that has produced Archaeopteryx and Compsognathus; the Juravenator specimen was recovered from Schamhaupten quarries.
+## Classification
 
-The specimen comes from late Kimmeridgian rocks at Painten.
-
-## Open questions
-
-- Adult anatomy is unknown.
-- Its exact coelurosaur position and distribution of integument over the body remain debated.
+It is a coelurosaur of uncertain position.
