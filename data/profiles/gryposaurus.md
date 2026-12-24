@@ -35,41 +35,30 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=53014"
   - cite: "NHM: Gryposaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/gryposaurus.html"
-reviewed: 2026-07-16
-tier: basic
+reviewed: 2026-12-24
+tier: drafted
 ---
 
 ## Overview
 
-Gryposaurus notabilis ("hook-nosed lizard") was a large flat-headed hadrosaur from the Campanian of Alberta (~76 Ma), distinguished by a prominent arch or bump on the nasal bones — the "hook" referred to in its name. At about eight metres it was one of the most common hadrosaurs in the Belly River Group fauna alongside Corythosaurus and Parasaurolophus.
-
-Multiple species of Gryposaurus are known from the Campanian of North America, spanning several million years of the late Campanian epoch. Its geographic range and temporal persistence suggest it was an ecologically flexible herbivore capable of adapting to changing Late Cretaceous environments.
+Gryposaurus was a duck-billed dinosaur from the Late Cretaceous of western North America, named by Lambe in 1914. Its name means "hook-nosed lizard".
 
 ## Anatomy & life
 
-Gryposaurus had the standard hadrosaur dental battery of hundreds of teeth for grinding tough vegetation. The nasal arch is the only significant external distinction from other saurolophine hadrosaurs. The tail was deep and muscular — used for swimming, as in modern crocodilians — and the hands bore a hoof-like weight-bearing pad for quadrupedal locomotion.
-
-The Dinosaur Park Formation hosted multiple hadrosaur species simultaneously, including both flat-headed saurolophines (Gryposaurus) and elaborately crested lambeosaurines (Corythosaurus, Lambeosaurus, Parasaurolophus). Niche partitioning among these diverse herbivores likely involved habitat preferences, dietary differences and behavioural segregation rather than direct competition for identical resources.
+A bony arch on the snout gave it its profile. It chewed plants with dense batteries of teeth, and its skull changed shape as it grew.
 
 ## Fossil record
 
-Named by Lambe in 1914 from Dinosaur Park Formation material; multiple species have been described across the Campanian of North America (G. notabilis, G. incurvimanus, G. monumentensis). The arched nasal region is its diagnostic feature — smaller in juveniles, more pronounced in adults — and may have served in intraspecific head-butting or species recognition.
-
-Numerous skulls and skeletons across several growth stages.
-
-The distinctive arched nasal region and saurolophine dentition are diagnostic; bonebeds document gregarious behaviour.
-
-- The nasal arch is bony and likely supported soft tissue, whose exact form is unknown.
-- Multiple growth stages show that skull proportions changed during ontogeny.
-- Dental batteries document herbivory and complex chewing.
+Numerous skulls and skeletons of different ages are known.
 
 ## Where it lived
 
-Late Cretaceous coastal plain environments of western North America.
+G. notabilis comes from the Dinosaur Park Formation.
 
-G. notabilis is mainly 76.5-75.5 Ma; other Gryposaurus species extend the genus but should not be merged into that species record.
+## Classification
+
+It is a saurolophine hadrosaurid. Its other species differ in age and place.
 
 ## Open questions
 
-- Species boundaries and synonymy, including G. incurvimanus, remain debated.
-- Soft-tissue form over the nasal arch is unknown.
+- Species boundaries, including that of G. incurvimanus, are debated.

@@ -46,34 +46,29 @@ sources:
   - cite: "PBDB: Aegyptosaurus"
     url: "https://paleobiodb.org/navigator/?taxon_id=38681"
 reviewed: 2026-12-24
-tier: basic
+tier: drafted
 ---
 
 ## Overview
 
-Aegyptosaurus was a titanosaurian sauropod from Cretaceous North Africa. It is best documented from the Bahariya Formation of Egypt. Material from Niger has also been referred to it, but less securely.
-
-Its scientific history is shaped by loss as much as discovery: early North African dinosaur material described by Ernst Stromer was heavily affected by wartime destruction. As a result, Aegyptosaurus remains a useful but incomplete signal of sauropod diversity in northern Africa.
+Aegyptosaurus was a titanosaur from the Late Cretaceous of Egypt, named by Ernst Stromer.
 
 ## Anatomy & life
 
-Aegyptosaurus helps document African titanosaur distribution before the latest Cretaceous, even though its material is incomplete.
-
-Because historical material was lost and the taxon is not represented by abundant complete skeletons, size and anatomy should be treated as approximate.
+It was a four-legged plant-eater. Its size and shape are only approximately known.
 
 ## Fossil record
 
-A fragmentary, now-destroyed type series of vertebral and appendicular bones.
-
-- The type series included vertebrae and limb bones, not a complete skeleton.
-- Material from elsewhere in North Africa has been referred historically, but not all referrals can be demonstrated to belong to the type species.
+The original vertebrae and limb bones were destroyed during the Second World War, so the animal is now known largely from Stromer's descriptions and drawings.
 
 ## Where it lived
 
-The type material came from the Cenomanian Bahariya Formation.
+It comes from the Bahariya Formation. Material from Niger has been referred to it, but less securely.
+
+## Classification
+
+It is a titanosaur.
 
 ## Open questions
 
-- The type material is destroyed.
-- The taxon needs modern specimen-based reassessment.
-- Many historical referrals are insecure.
+- Many later referrals are doubtful, and the genus needs reassessment.

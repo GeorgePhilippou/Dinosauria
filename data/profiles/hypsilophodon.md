@@ -35,41 +35,26 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38736"
   - cite: "NHM: Hypsilophodon profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/hypsilophodon.html"
-reviewed: 2026-07-16
-tier: basic
+reviewed: 2026-12-24
+tier: drafted
 ---
 
 ## Overview
 
-Hypsilophodon foxii was a small, fleet-footed ornithopod from the Early Cretaceous of southern England, about two metres long. For over a century it was depicted as a tree-climber — based on a misinterpretation of its foot anatomy — before modern analysis confirmed it was a fast ground-runner. Dozens of individuals from a single site on the Isle of Wight suggest it lived or gathered in groups.
-
-Hypsilophodon's self-sharpening, high-ridged cheek teeth gave it its name and allowed it to process a wide range of tough plant material. It coexisted with Baryonyx and Iguanodon in the Early Cretaceous Wessex ecosystem and represents the basal ornithopod body plan — bipedal, fast, medium-sized — that persisted from the Jurassic into the Cretaceous.
+Hypsilophodon was a small plant-eating ornithopod from the Early Cretaceous of the Isle of Wight, described in 1869.
 
 ## Anatomy & life
 
-Thomas Henry Huxley and John Hulke described Hypsilophodon in 1869. A 1974 paper by Galton proposed it could climb trees based on the reversed hallux (first toe) and grasping foot — citing parallels with modern tree-climbing birds. This interpretation was widely accepted until Biomechanical analysis in the 1970s–80s showed the foot anatomy was inconsistent with arboreal grasping. Modern analyses confirm Hypsilophodon was a fully terrestrial runner.
-
-Long hindlimbs relative to the body, a stiff tail and long lower leg segments indicate a fast runner. The self-sharpening ridged cheek teeth — which give the animal its name — processed vegetation by precise occlusion rather than the grinding batteries of hadrosaurs. The small size and agility would have been its primary defence against predators.
-
-A single layer in the Wessex Formation on the Isle of Wight has yielded over 20 Hypsilophodon individuals of all ages. The cause of this accumulation — mass drowning, drought at a waterhole, or predator aggregation — is unknown, but the concentration confirms that Hypsilophodon occurred in social groups.
+It was a light, two-legged runner with a stiffened tail and high-ridged cheek teeth. The old idea that it climbed trees is not supported.
 
 ## Fossil record
 
-Numerous skulls and partial-to-substantial skeletons from multiple individuals.
-
-Light limbs, small skulls and herbivorous dentition support a small agile ornithischian lifestyle.
-
-- The old idea that Hypsilophodon climbed trees is not supported by modern anatomy.
-- There is no bony body armour; supposed plates were misidentified material.
-- Its hands and feet are consistent with terrestrial bipedal locomotion.
+Numerous skulls and skeletons are known, many from one limited bed. Supposed armour plates belonged to something else.
 
 ## Where it lived
 
-Early Cretaceous floodplain environments of the Wealden record.
+It comes from the Wessex Formation.
 
-The main Hypsilophodon bed is Barremian, close to 126-125 Ma.
+## Classification
 
-## Open questions
-
-- Some historic referred material and exact neornithischian position remain under review.
-- Specific vegetation and social organisation are unknown.
+It is a small ornithischian whose exact position is still under review.

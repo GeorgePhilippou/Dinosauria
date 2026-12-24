@@ -38,41 +38,26 @@ sources:
     doi: 10.1098/rspb.2009.1029
   - cite: "NHM: Nothronychus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/nothronychus.html"
-reviewed: 2026-07-16
-tier: basic
+reviewed: 2026-12-24
+tier: drafted
 ---
 
 ## Overview
 
-Nothronychus mckinleyi was the first therizinosaur described from North America, discovered in the Moreno Hill Formation of New Mexico (~91 Ma) and described in 2001. Its discovery filled a major gap: before Nothronychus, therizinosaurs were known only from Asia, and this North American representative confirmed that the group had dispersed across the Bering land connection during the Cretaceous.
-
-Like all therizinosaurs, Nothronychus was a herbivorous theropod with a broad pelvis, leaf-shaped teeth, long arms with large claws and an overall body plan suited to browsing high vegetation. A second species, N. graffami, was described in 2009 from slightly different Utah strata.
+Nothronychus was a therizinosaur from the Late Cretaceous of New Mexico and Utah, the first of its group described from North America. The name means "sloth claw".
 
 ## Anatomy & life
 
-Nothronychus and the later-described Falcarius (from the Cedar Mountain Formation of Utah, ~125 Ma) document that therizinosaurs entered North America during the Cretaceous, probably from Asia via Beringia. Falcarius, earlier in time, shows more carnivorous-grade features than Nothronychus, suggesting the group was still transitioning toward herbivory when it arrived.
-
-Nothronychus shows the full therizinosaur suite of herbivory adaptations: broad pelvis, opisthopubic configuration (pubis pointing backward, convergent with ornithischians), leaf-shaped dentition and expanded gut capacity. The arms were long with large curved claws, consistent with pulling down branches. Its forelimb proportions suggest browsing at different heights from contemporaneous sauropods in the same region.
+It had large hand claws, a broad hip and leaf-shaped teeth, pointing to plant or mixed food. Feathers are likely by phylogenetic bracketing but are not preserved.
 
 ## Fossil record
 
-James Kirkland and Douglas Wolfe described Nothronychus mckinleyi from material recovered during road construction in New Mexico. The species name honours William McKinley; the genus name means "sloth claw." A second species from Utah was found in marine Cretaceous deposits — an unusual context suggesting the animal was washed offshore after death.
-
-Two partial skeletons representing two species, with extensive axial and appendicular material but limited skull remains.
-
-The large manual claws and herbivorous theropod proportions confirm its therizinosaur identity as the first North American member of the group.
-
-- Large manual claws, a broad pelvis and leaf-shaped teeth support a specialised herbivorous or omnivorous theropod body plan.
-- No complete skull is known.
-- Feathers are likely by phylogenetic bracketing but are not directly preserved with the named skeletons.
+Two species are known from partial body skeletons. Kirkland and Wolfe named N. mckinleyi in 2001; N. graffami, found in marine rocks in Utah, followed in 2009. No complete skull is known.
 
 ## Where it lived
 
-Late Cretaceous of the southwestern United States, in a coastal plain setting near the Western Interior Seaway.
+It lived on coastal land near the Western Interior Seaway.
 
-Both named species are Turonian, around 93-90 Ma.
+## Classification
 
-## Open questions
-
-- Species-level differences and exact diet remain open.
-- Cranial anatomy and integument are incomplete.
+It is a therizinosaur.

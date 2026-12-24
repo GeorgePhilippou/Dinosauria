@@ -31,40 +31,27 @@ sources:
     doi: 10.1038/31635
   - cite: "Natural History Museum, Dino Directory: caudipteryx"
     url: "https://www.nhm.ac.uk/discover/dino-directory/caudipteryx.html"
-reviewed: 2026-07-16
-tier: basic
+reviewed: 2026-12-24
+tier: drafted
 ---
 
 ## Overview
 
-Caudipteryx zoui was an early oviraptorosaur from the Yixian Formation of Liaoning, China (~125 Ma), famous for preserving obvious pennaceous (true) feathers on the arms and a symmetrical fan of tail feathers — combined with a body clearly incapable of flight. This made it crucial evidence that feathers evolved in non-avian dinosaurs for purposes other than flight (display, insulation) before being co-opted for aerial locomotion.
-
-The symmetric tail fan and arm feathers of Caudipteryx are structurally identical to modern flight feathers, yet the animal was too heavy and had arms too short to fly. This "flight-ready feathers on a non-flier" pattern supports the hypothesis that flight feathers had a pre-flight function — most likely display — and that powered flight was a later innovation built on existing feather complexity.
+Caudipteryx was a small feathered oviraptorosaur from the Early Cretaceous of China, described by Ji Qiang, Philip Currie, Mark Norell and Ji Shu-An in 1998. Its name means "tail feather".
 
 ## Anatomy & life
 
-The arm (wing) feathers are symmetrical about the rachis, as are the tail-fan feathers — in strong contrast to modern flight feathers, which are asymmetric. Asymmetry in flight feathers is associated with directional airflow in powered flight; symmetric feathers suggest a non-aerodynamic (display) primary function. Caudipteryx thus shows flight-quality feather structure without flight function.
-
-The beak of Caudipteryx is short and toothless at the front (with small teeth at the back), and gastroliths — polished stomach stones — are preserved in the abdominal region. This combination suggests an omnivorous or herbivorous diet: gastroliths help grind plant material in birds that lack teeth for processing. Caudipteryx was probably a ground-dwelling forager in forested lake-margin environments.
+It had a fan of feathers at the end of the tail and feathers on its short arms. These had a central shaft and symmetrical vanes, and the animal could not fly. It had a few teeth at the front of the upper jaw only.
+Stomach stones are preserved. With the reduced teeth they suggest plant or mixed food.
 
 ## Fossil record
 
-Ji Qiang, Philip Currie and Mark Norell described Caudipteryx zoui in 1998 alongside Protarchaeopteryx from the same Yixian beds. The discovery generated enormous media attention because it showed unambiguously feathered dinosaurs that could not fly — closing off the argument that feathers must be exclusive to powered fliers.
-
-Multiple nearly complete articulated skeletons, many with feathers and gastroliths.
-
-Pennaceous feathers on arms and tail and gastroliths confirm its oviraptorosaur identity and omnivorous diet; feathers predate flight adaptation.
-
-- Its short, symmetrical arm feathers were not a powered-flight wing.
-- Gastroliths and tooth reduction are consistent with plant consumption or omnivory but do not prove a strictly herbivorous diet.
+Multiple nearly complete skeletons, many with feathers, are known.
 
 ## Where it lived
 
-Early Cretaceous Jehol lake-and-forest ecosystem of northeastern China.
+It comes from the Yixian Formation.
 
-The relevant Yixian beds are early Aptian, close to 125 million years old.
+## Classification
 
-## Open questions
-
-- C. zoui and C. dongi distinctions have been debated.
-- Gastrolith function and exact diet are not uniquely determined.
+It is an early oviraptorosaur, and was important evidence that feathers were present in animals that did not fly.

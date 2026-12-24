@@ -38,40 +38,30 @@ sources:
   - cite: "NHM: Sinosauropteryx profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/sinosauropteryx.html"
 reviewed: 2026-12-24
-tier: basic
+tier: drafted
 ---
 
 ## Overview
 
-Sinosauropteryx prima was the first non-avian dinosaur found with direct evidence of feathers — described from the Yixian Formation of Liaoning, China in 1996. Its simple, unbranched filamentous integument (proto-feathers) covers the head, back and tail and represents the simplest feather-like structure known: hollow, hair-like filaments without barbules or barbs.
-
-The original description of Sinosauropteryx triggered immediate scientific controversy: critics argued the filaments were decayed collagen fibres, not feathers. Subsequent analyses of feather microstructure, including melanosome analysis revealing an orange-and-white ringed tail, have comprehensively confirmed the feather interpretation and established Sinosauropteryx as a cornerstone of feathered dinosaur research.
+Sinosauropteryx was a small theropod from the Early Cretaceous of China. Described in 1996, it was the first non-avian dinosaur found with a feather-like covering.
 
 ## Anatomy & life
 
-Sinosauropteryx is the first dinosaur to have its colour pattern reconstructed with chemical evidence. Analysis of melanosomes (melanin granelles) in the tail filaments reveals two different melanosome types alternating along the tail: phaeomelanosomes (rusty orange) and eumelanosomes (dark). This creates a vivid orange-and-white striped tail, probably used for display, analogous to ringed tails in modern mammals.
-
-Several specimens preserve stomach contents. One contains a small mammal (a shrew-like tribosphenidan), another a small lizard. This shows Sinosauropteryx was an active, opportunistic predator of small vertebrates. A third specimen appears to contain eggs, possibly indicating female reproductive anatomy rather than stomach content.
+Its body carried simple filaments. Studies of pigment structures indicate a reddish-brown animal with a banded tail, at least in the specimens examined.
+Stomach contents in some specimens include a lizard and small mammals.
 
 ## Fossil record
 
-The first specimen reached Ji Qiang of the National Geological Museum of China in 1996; he and colleagues described it that year. Philip Currie and Chen Pei-ji independently confirmed the filamentous integument. The controversy over whether the structures were feathers or collagen fibres persisted for a decade until chemical and structural analyses — showing melanosomes, hollow structures and consistent diameter distributions — confirmed their feather nature.
-
-Multiple articulated skeletons with filamentous integument, pigmentation and some gut contents.
-
-Filamentous feather impressions and melanosome analysis allowed colour reconstruction; stomach contents preserve lizard and mammal prey.
-
-- It provided the first widely accepted non-avian dinosaur integument outside birds.
-- Melanosome studies support a banded tail and reddish-brown pattern in at least one specimen, not a universal genus-wide palette.
-- Recent analyses disagree over the monophyly and family-level name of compsognathid-like theropods.
+Multiple joined skeletons with filaments are known.
 
 ## Where it lived
 
-Early Cretaceous lake and forest ecosystem of northeastern China.
+It comes from the Yixian Formation.
 
-High-precision dating brackets the Yixian Formation at 125.755-124.122 Ma, within the Barremian on the current time scale.
+## Classification
+
+It is a coelurosaur long grouped with Compsognathus.
 
 ## Open questions
 
-- Colour and diet observations are specimen-specific.
-- Family-level placement is unsettled.
+- Whether such animals form a single family is disputed.

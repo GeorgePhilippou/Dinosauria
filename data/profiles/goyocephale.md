@@ -34,34 +34,29 @@ sources:
   - cite: "Wikipedia: Goyocephale"
     url: "https://en.wikipedia.org/wiki/Goyocephale"
 reviewed: 2026-12-24
-tier: basic
+tier: drafted
 ---
 
 ## Overview
 
-Goyocephale was a small pachycephalosaurian ornithischian from Late Cretaceous Mongolia. Unlike many dome-headed dinosaurs known mainly from skull roofs, it is represented by a disarticulated skeleton including much of the skull, limbs, pelvis and vertebrae, giving a broader view of pachycephalosaur anatomy.
-
-Its name means "decorated head", combining Mongolian and Greek roots, and the species name honours Owen Lattimore. It comes from Ömnögovi in Mongolia.
+Goyocephale was a small flat-headed pachycephalosaur from the Late Cretaceous of Mongolia. Its name means "decorated head", and the species name honours Owen Lattimore.
 
 ## Anatomy & life
 
-Goyocephale gives useful postcranial information for pachycephalosaurs, a group often represented by skull domes rather than fuller skeletons.
-
-Its limb and hip bones show that it walked on two legs.
+It walked on two legs. It had large canine-like teeth, which do not by themselves show that it ate meat.
 
 ## Fossil record
 
-One associated partial skull and incomplete postcranial skeleton.
-
-- The flat skull roof is a genuine feature, though maturity influences pachycephalosaur skull shape.
-- Large canine-like teeth do not by themselves prove carnivory.
-- Bipedal locomotion is well supported; detailed diet and head-use behaviour are not.
+One partial skeleton includes much of the skull and jaws, backbone and limbs, giving a fuller view than most pachycephalosaurs allow.
 
 ## Where it lived
 
-The Baruungoyot Formation is Campanian; its local numerical calibration is approximate.
+It comes from the Baruungoyot Formation.
+
+## Classification
+
+It is a pachycephalosaur.
 
 ## Open questions
 
-- Only one incomplete principal individual is known.
-- Maturity, diet and head-strike behaviour remain uncertain.
+- Its age at death, which affects skull shape, its diet and any head-butting are uncertain.

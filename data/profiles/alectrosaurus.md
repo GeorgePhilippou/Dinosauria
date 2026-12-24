@@ -41,34 +41,25 @@ sources:
   - cite: "PBDB: Alectrosaurus"
     url: "https://paleobiodb.org/navigator/?taxon_id=38610"
 reviewed: 2026-12-24
-tier: basic
+tier: drafted
 ---
 
 ## Overview
 
-Alectrosaurus was a mid-sized tyrannosauroid from Late Cretaceous Asia. It was named from the Iren Dabasu Formation of Inner Mongolia. Material from elsewhere in Central Asia has also been referred to it.
-
-Its importance lies in the pre-Tyrannosaurus phase of tyrannosauroid history: Alectrosaurus documents a more gracile, geographically widespread Asian predator before the deepest-skulled tyrannosaurids dominated latest Cretaceous ecosystems.
+Alectrosaurus was a medium-sized relative of Tyrannosaurus from the Late Cretaceous of Inner Mongolia.
 
 ## Anatomy & life
 
-Alectrosaurus helps bridge the gap between early tyrannosauroids and the later giant tyrannosaurids of Asia and North America.
-
-The referred material is widely spread and may not all belong to one animal.
+It was a two-legged predator. A complete body cannot be reconstructed from what is known.
 
 ## Fossil record
 
-An associated partial hind limb and limited referred remains.
-
-- The secure type material is chiefly a partial hind limb and foot.
-- Recent work supports tyrannosauroid affinities but cannot recover a complete body from the limited diagnostic material.
+The name rests on an associated partial hindlimb and foot. Much skull and forelimb material once assigned to it belongs to other theropods.
 
 ## Where it lived
 
-The Iren Dabasu Formation has a debated, broad Late Cretaceous age, probably within the Cenomanian-Campanian interval.
+It comes from the Iren Dabasu Formation, whose age is debated.
 
-## Open questions
+## Classification
 
-- Formation age is poorly constrained.
-- Historical cranial and forelimb referrals are excluded.
-- Its exact tyrannosauroid position is unresolved.
+It is a tyrannosauroid; its exact position is unresolved.

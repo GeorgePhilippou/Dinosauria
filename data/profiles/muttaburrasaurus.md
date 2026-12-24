@@ -33,41 +33,30 @@ sources:
     doi: 10.1080/08912963.2020.1793979
   - cite: "NHM: Muttaburrasaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/muttaburrasaurus.html"
-reviewed: 2026-07-16
-tier: basic
+reviewed: 2026-12-24
+tier: drafted
 ---
 
 ## Overview
 
-Muttaburrasaurus langdoni was a large ornithopod from the Early to Late Cretaceous of Queensland, Australia (~100 Ma), reaching about seven metres. It is the most completely known dinosaur from Australia, and its inflated nasal region — forming a distinctive hollow crest or bulge on the snout — may have amplified calls or enhanced the sense of smell.
-
-Australia was an isolated continent during the Cretaceous, separated from Antarctica and South America, and its dinosaur fauna is consequently distinctive. Muttaburrasaurus is an iguanodontian without close relatives in the Northern Hemisphere, illustrating the independent evolution of large ornithopods on the southern Gondwanan landmasses.
+Muttaburrasaurus was a large plant-eating ornithopod from Queensland, named by Bartholomai and Molnar in 1981 after the town of Muttaburra.
 
 ## Anatomy & life
 
-The inflated nasal region may have been covered by soft tissue forming a resonating chamber for vocalisation — analogous (though not homologous) to the hollow crests of hadrosaurs like Parasaurolophus. Alternatively it may have housed enlarged nasal passages for enhanced olfaction. No soft tissue is preserved, so the function remains hypothetical.
-
-Cretaceous Australia was separated from other continents and straddled the Antarctic Circle, experiencing months of polar darkness each year. Muttaburrasaurus and other Australian Cretaceous dinosaurs lived in cool, possibly dark winters, suggesting dinosaurs were physiologically capable of tolerating harsh seasonal conditions far better than a cold-blooded reptile could.
+It had a raised, hollow bulge on the snout. Its use in making sounds or in smell is speculation.
 
 ## Fossil record
 
-Doug Langdon found the first Muttaburrasaurus skeleton near the Flinders River in Queensland in 1963. Ralph Molnar and Alan Bartholomai described it formally in 1981. A second specimen from White Mountains, Queensland has provided additional skull material, and isolated teeth and bones are known from South Australia and possibly New South Wales.
-
-Two partial skeletons with skulls plus isolated referred remains.
-
-The inflated nasal region and unusual shearing teeth distinguish it from other ornithopods and suggest a specialised diet.
-
-- The holotype and second skull differ in ways that may reflect variation, deformation or taxonomy.
-- The enlarged nasal region is preserved, but a resonating or display function is speculative.
-- Herbivory is secure; a special omnivorous diet proposed from tooth form is not established.
+Two partial skeletons with skulls are known, with some isolated remains. Doug Langdon found the first in 1963.
 
 ## Where it lived
 
-Early Cretaceous of eastern Australia, when a shallow inland sea covered much of the continent.
+It lived in eastern Australia when a shallow sea covered much of the interior.
 
-Material comes from upper Albian to Cenomanian units.
+## Classification
+
+It is an early iguanodontian, often placed near the rhabdodontids.
 
 ## Open questions
 
-- The two principal skulls need renewed comparative study.
-- Fine phylogenetic position and nasal function remain unsettled.
+- The two skulls differ and need renewed comparison.

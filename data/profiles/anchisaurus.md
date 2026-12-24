@@ -35,33 +35,25 @@ sources:
   - cite: "PBDB: Anchisaurus"
     url: "https://paleobiodb.org/navigator/?taxon_id=38637"
 reviewed: 2026-12-24
-tier: basic
+tier: drafted
 ---
 
 ## Overview
 
-Anchisaurus was a small early sauropodomorph from the Early Jurassic of northeastern North America. It lived before the gigantic sauropods, at a stage when sauropodomorphs were still relatively light-bodied animals that could move actively on land.
-
-The genus has a tangled naming history, replacing earlier names that were already occupied. It comes from the Portland Formation of Connecticut and Massachusetts, making it part of the early Jurassic rift-basin dinosaur record of eastern North America.
+Anchisaurus was a small early sauropodomorph from the Early Jurassic of Connecticut and Massachusetts.
 
 ## Anatomy & life
 
-Anchisaurus captures sauropodomorphs before the full sauropod body plan: still small, active and close to the evolutionary transition toward giant quadrupedal herbivores.
+It was a lightly built plant-eater, far smaller than the sauropods that came later in the group's history.
 
 ## Fossil record
 
-Its history includes replacement names and taxonomic housekeeping, a reminder that early North American dinosaur nomenclature was often unstable.
-
-Several incomplete skeletons, one substantially complete and designated as neotype.
-
-- The accepted species spelling is polyzelus, not polyzelous.
-- The Manchester quarry material formerly named Ammosaurus major belongs to Anchisaurus in the modern revision.
+Several incomplete skeletons are known, including a substantially complete one now designated as the name-bearing specimen. Bones once named Ammosaurus belong to it.
 
 ## Where it lived
 
-The Portland Formation material is Early Jurassic, broadly Hettangian-Sinemurian.
+It comes from the Portland Formation.
 
-## Open questions
+## Classification
 
-- Its exact phylogenetic position near Sauropoda varies.
-- Some historical referrals require renewed comparison.
+It is a sauropodomorph; its closeness to the origin of sauropods varies between studies.

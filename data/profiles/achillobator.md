@@ -34,33 +34,29 @@ sources:
   - cite: "PBDB: Achillobator"
     url: "https://paleobiodb.org/navigator/?taxon_id=68417"
 reviewed: 2026-12-24
-tier: basic
+tier: drafted
 ---
 
 ## Overview
 
-Achillobator was a large dromaeosaurid from the Late Cretaceous of Mongolia, known from the Baynshire Formation. It was far larger than the small bird-like dromaeosaurs often used to represent the group.
-
-The genus is important because it shows that dromaeosaurids were not just small agile predators: some lineages produced robust, large-bodied hunters. It is known from a single find in Dornogov, so its abundance and precise ecological role remain uncertain.
+Achillobator was a large dromaeosaurid from the Late Cretaceous of Mongolia, far bigger than the small bird-like members of the family.
 
 ## Anatomy & life
 
-Achillobator broadens the ecological range of dromaeosaurs, showing that the sickle-clawed lineage included sizeable predators as well as small bird-like forms.
-
-The known material is limited, so reconstructions depend heavily on comparison with better-known dromaeosaurids.
+Like its relatives it was a predator with an enlarged claw on the second toe. Its hunting habits are not preserved.
 
 ## Fossil record
 
-One disarticulated partial cranial and postcranial assemblage.
-
-- Preserved material includes jaws, vertebrae, pelvis and limb bones, but no complete articulated skeleton.
-- A large sickle-claw-bearing second toe is supported by its dromaeosaurid anatomy; hunting behaviour is not preserved.
+One scattered partial skeleton includes jaws, vertebrae, pelvis and limb bones.
 
 ## Where it lived
 
-The Bayan Shireh Formation spans a broad mid- to Late Cretaceous interval and is not dated narrowly at the type locality.
+It comes from the Bayan Shireh Formation.
+
+## Classification
+
+It is a dromaeosaurid.
 
 ## Open questions
 
-- The association of every listed element has been questioned.
-- The formation age and exact dromaeosaurid position remain broad.
+- Whether every bone belongs to one animal has been questioned.

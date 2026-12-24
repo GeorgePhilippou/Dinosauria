@@ -37,37 +37,30 @@ sources:
   - cite: "PBDB: Nedoceratops"
     url: "https://paleobiodb.org/navigator/?taxon_id=139255"
 reviewed: 2026-12-24
-tier: basic
+tier: drafted
 ---
 
 ## Overview
 
-Nedoceratops is one of the most controversial ceratopsid names. It is based on a single skull from the Lance Formation of Wyoming and has been interpreted either as a distinct chasmosaurine genus or as an unusual individual of Triceratops.
-
-That uncertainty is the point of the profile: Nedoceratops is less a well-sampled animal than a case study in how palaeontologists decide whether differences in horns, frills and skull openings represent species, growth stage, injury or individual variation.
+Nedoceratops is one of the most disputed names among horned dinosaurs. It is based on a single skull from the Late Cretaceous of Wyoming.
 
 ## Anatomy & life
 
-The genus sits at the centre of debates over Triceratops variation and whether some named ceratopsids are distinct taxa or unusual specimens.
+The skull lacks a nose horn and has small openings in the frill.
 
 ## Fossil record
 
-Single nearly complete skull; no secure postcranium.
-
-- No postcranial skeleton is securely associated with the type.
-- Farke found diagnostic differences supporting validity.
-- Scannella and Horner interpreted the skull as transitional morphology within Triceratops ontogeny; neither view should be hidden.
+One nearly complete skull is known, with no secure body bones.
 
 ## Where it lived
 
-The Lance Formation specimen is latest Maastrichtian, immediately before the end-Cretaceous extinction.
+It comes from the Lance Formation.
 
 ## Classification
 
-Nedoceratops is treated here as provisionally distinct. It is better seen as an open question of classification than as a well-sampled dinosaur.
+It is a chasmosaurine ceratopsid.
 
 ## Open questions
 
-- Its generic validity remains actively disputed.
-- The only skull may include individual, pathological or ontogenetic variation.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+### Is it Triceratops?
+Andrew Farke found differences that support a separate genus. Scannella and Horner read the skull as a growth stage of Triceratops. Injury or individual variation may also play a part.

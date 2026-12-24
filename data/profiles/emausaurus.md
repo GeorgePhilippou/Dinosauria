@@ -37,35 +37,29 @@ sources:
   - cite: "Wikipedia: Emausaurus"
     url: "https://en.wikipedia.org/wiki/Emausaurus"
 reviewed: 2026-12-24
-tier: basic
+tier: drafted
 ---
 
 ## Overview
 
-Emausaurus was a small early armoured dinosaur from northern Germany, known from Toarcian rocks of the Early Jurassic. It sits close to the base of Thyreophora, the lineage that later produced stegosaurs and ankylosaurs, so even fragmentary material is useful for understanding how dinosaur body armour first evolved.
-
-The fossil record is limited, but the animal is important because it is the only formally named dinosaur from its local Toarcian zone and one of the few early Jurassic thyreophorans from Europe. It comes from Mecklenburg-Vorpommern.
+Emausaurus was a small early armoured dinosaur from the Early Jurassic of northern Germany.
 
 ## Anatomy & life
 
-Emausaurus helps fill the early history of armoured dinosaurs before the spectacular plates of stegosaurs and heavy ankylosaur armour evolved.
-
-The genus is based on sparse material, so body size, detailed armour arrangement and ecology should be treated cautiously.
+It was a plant-eater with bony plates in its skin. Its size and armour arrangement are not known.
 
 ## Fossil record
 
-One incomplete juvenile or subadult partial skeleton with skull fragments and osteoderms.
-
-- It is Early Jurassic in age, not Middle Jurassic as sometimes reported.
-- The specimen is immature and incomplete.
-- It was a herbivorous thyreophoran, but its complete armour arrangement is unknown.
+One incomplete, probably young skeleton preserves part of the skull and scattered armour, with most of the limbs and tail missing.
 
 ## Where it lived
 
-The age is early Toarcian, near 182 million years, based on ammonite-constrained marine strata.
+It comes from marine clays of early Toarcian age.
+
+## Classification
+
+It is an early thyreophoran, near the base of the group that later produced stegosaurs and ankylosaurs.
 
 ## Open questions
 
-- Only one immature and incomplete individual is known.
-- A modern redescription is needed for armour, anatomy and exact thyreophoran position.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+- The specimen needs a modern redescription.

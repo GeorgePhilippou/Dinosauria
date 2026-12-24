@@ -32,34 +32,26 @@ sources:
     url: "https://en.wikipedia.org/wiki/Achelousaurus"
   - cite: "PBDB: Achelousaurus"
     url: "https://paleobiodb.org/navigator/?taxon_id=53956"
-reviewed: 2026-07-16
-tier: basic
+reviewed: 2026-12-24
+tier: drafted
 ---
 
 ## Overview
 
-Achelousaurus was a centrosaurine ceratopsid from Late Cretaceous Montana, named for the shape-changing Greek river deity Achelous. It had a thickened nasal boss rather than a long nasal horn, placing it among the unusual short-frilled ceratopsids close to Pachyrhinosaurus.
-
-The genus is known from a small number of skull-dominated specimens from the Two Medicine Formation. Its anatomy is important because it may document part of an evolutionary sequence among centrosaurines in Montana, linking horned forms such as Einiosaurus with the boss-nosed condition seen in Pachyrhinosaurus.
+Achelousaurus was a horned dinosaur from the Late Cretaceous of Montana, named after the shape-changing Greek river god Achelous.
 
 ## Anatomy & life
 
-Achelousaurus is useful for studying horn and nasal-boss evolution in centrosaurines, one of the most visually specialised ceratopsid lineages.
-
-Few dated occurrences are recorded, so claims about range, abundance or variation within the genus are not well supported.
+Adults had rough, thickened bosses on the nose and above the eyes in place of long horns, and a frill with spikes.
 
 ## Fossil record
 
-Several skulls and partial postcranial remains from multiple growth stages.
-
-- The sample includes three relatively complete adult skulls plus younger individuals.
-- The proposed evolutionary sequence involving Einiosaurus and Pachyrhinosaurus remains a phylogenetic interpretation, not a directly observed lineage.
+Several skulls and less complete body remains from different growth stages are known.
 
 ## Where it lived
 
-Type-locality evidence places the genus in the late Campanian upper Two Medicine Formation.
+It comes from the upper Two Medicine Formation.
 
-## Open questions
+## Classification
 
-- Some referred juvenile material is less diagnostic.
-- Relationships among derived centrosaurines differ among analyses.
+It is a centrosaurine ceratopsid. A sequence linking it with Einiosaurus and Pachyrhinosaurus has been proposed, but is an interpretation of family relationships, not an observed line of descent.

@@ -32,38 +32,25 @@ sources:
   - cite: "Natural History Museum Dino Directory: sauropelta"
     url: "https://www.nhm.ac.uk/discover/dino-directory/sauropelta.html"
 reviewed: 2026-12-24
-tier: basic
+tier: drafted
 ---
 
 ## Overview
 
-Sauropelta edwardsorum was a large nodosaurid ankylosaur from the Early Cretaceous Cloverly Formation of Montana and Wyoming, reaching about five metres and protected by rows of keeled bony scutes and large spines projecting from the sides of the neck and shoulders. Unlike ankylosaurids, nodosaurids like Sauropelta lacked a tail club and relied entirely on passive armour for protection.
-
-Sauropelta is among the most completely known nodosaurids, allowing detailed reconstruction of its armour arrangement. The prominent lateral neck spines — projecting outward from the sides of the neck — would have been hazardous for any predator attempting to bite the neck from the side, the most vulnerable region for a heavily armoured quadruped.
+Sauropelta was an armoured dinosaur from the Early Cretaceous of Wyoming and Montana, named by John Ostrom in 1970. Its name means "lizard shield".
 
 ## Anatomy & life
 
-Sauropelta's armour includes large keeled scutes over the back and sides, smaller flat ossicles filling the gaps, and prominent neck spines. The entire system was embedded in skin rather than attached to bone, forming a flexible mosaic that could accommodate body movement. The neck spines are particularly prominent — oriented laterally to protect the neck from attack.
-
-Without a tail club, Sauropelta's defence was entirely passive: heavy armour covering the dorsal surface and flanks, combined with a low centre of gravity that would make flipping difficult for even large theropods. Nodosaurids were predominantly low browsers, feeding on ground-level vegetation with their relatively narrow beaks.
+Rows of bony plates covered it, with long spines at the neck and shoulders. It had no tail club.
 
 ## Fossil record
 
-Named by John Ostrom in 1970 from Cloverly Formation material — the same formation that yielded the Deinonychus specimens that sparked the Dinosaur Renaissance. Sauropelta and Deinonychus were thus both described by Ostrom from the same unit, providing an ecological snapshot of Early Cretaceous Montana. The species name honours the Edwards family on whose ranch the material was found.
-
-Several partial skeletons, including substantial postcranium and osteoderms.
-
-Armour plates and long shoulder spines define this nodosaurid ankylosaur.
-
-- Large shoulder spines and rows of osteoderms are directly represented, but full armour placement is composite.
-- It lacked an ankylosaurid-style tail club.
+Several partial skeletons include much armour. Its full arrangement combines different specimens.
 
 ## Where it lived
 
-Early Cretaceous North American terrestrial deposits.
+It comes from the Cloverly Formation, which also yielded Deinonychus.
 
-The Cloverly sample is Aptian-Albian.
+## Classification
 
-## Open questions
-
-- Skull material and association of armour among individuals are incomplete.
+It is a nodosaurid ankylosaur.

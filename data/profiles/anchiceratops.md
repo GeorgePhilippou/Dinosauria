@@ -38,33 +38,29 @@ sources:
   - cite: "PBDB: Anchiceratops"
     url: "https://paleobiodb.org/navigator/?taxon_id=38852"
 reviewed: 2026-12-24
-tier: basic
+tier: drafted
 ---
 
 ## Overview
 
-Anchiceratops was a chasmosaurine ceratopsid from Alberta, Canada, living near the end of the Cretaceous. It had the familiar chasmosaurine plan of long brow horns and a large frill, with a rectangular frill margin ornamented by coarse triangular projections.
-
-About a dozen skulls have been attributed to the genus, making it better represented than many other ceratopsids. They come from the Horseshoe Canyon and St. Mary River formations.
+Anchiceratops was a horned dinosaur from the Late Cretaceous of Alberta.
 
 ## Anatomy & life
 
-Anchiceratops documents chasmosaurine diversity after the classic Dinosaur Park Formation faunas and before the final Triceratops-dominated latest Cretaceous.
-
-Skull material is comparatively good, but postcranial anatomy and population biology remain less clear than in better-sampled ceratopsids.
+It had brow horns and a fairly short frill edged with large triangular projections. It was a plant-eater.
 
 ## Fossil record
 
-Multiple skulls and partial postcranial skeletons.
-
-- The genus is represented by numerous skulls with variable frill shape.
-- Variation may reflect age, individual differences or stratigraphy rather than separate sexes.
+Multiple skulls and some partial skeletons are known.
 
 ## Where it lived
 
-Most diagnostic material is upper Campanian to lower Maastrichtian within the Horseshoe Canyon Formation.
+It comes mainly from the Horseshoe Canyon Formation.
+
+## Classification
+
+It is a chasmosaurine ceratopsid.
 
 ## Open questions
 
-- The interpretation of skull variation remains debated.
-- Some referred material lacks precise stratigraphic control.
+- Differences between skulls may reflect age, individual variation or time. Proposed extra species and sex differences are not securely supported.

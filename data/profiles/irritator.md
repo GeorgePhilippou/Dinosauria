@@ -35,41 +35,30 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=64272"
   - cite: "NHM: Irritator profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/irritator.html"
-reviewed: 2026-07-16
-tier: basic
+reviewed: 2026-12-24
+tier: drafted
 ---
 
 ## Overview
 
-Irritator challengeri is a spinosaurid from the Early Cretaceous Santana Formation of Brazil (~110 Ma), known from a nearly complete skull — one of the best-preserved spinosaurid skulls from South America. Its name reflects the frustration of its describers: the specimen had been heavily restored with plaster by commercial collectors before reaching scientific hands, requiring painstaking preparation to separate real bone from filler.
-
-As a spinosaurid closely related to Suchomimus and Baryonyx (subfamily Baryonychinae), Irritator provides important information about the distribution and diversity of this group in South America. The Santana Formation preserves an extraordinary freshwater and estuarine fauna including giant fish and the pterosaur Anhanguera.
+Irritator was a spinosaurid from the Early Cretaceous of Brazil, described by Martill and colleagues in 1996.
 
 ## Anatomy & life
 
-The skull is narrow and elongate with a rounded sagittal crest running along the top. The teeth are conical and slightly oval in cross-section — typical of baryonychine spinosaurids. Isotope analysis of Irritator teeth shows values intermediate between terrestrial and aquatic prey, consistent with a mixed fish-and-terrestrial diet.
-
-The Romualdo Member preserves an extraordinary coastal to estuarine ecosystem. Large fish (Calamopleurus, Vinctifer) co-existed with Irritator, as did pterosaurs and early chelonians. The spinosaurid feeding on fish in this environment mirrors the ecology reconstructed for Baryonyx in England and Suchomimus in Niger, confirming the piscivorous specialisation of baryonychines across their Gondwanan and Laurasian range.
+It had a long, narrow snout with cone-shaped teeth, suited to catching relatively small prey including fish. Its body shape is inferred from other spinosaurs.
 
 ## Fossil record
 
-The skull was found by commercial fossil collectors and sold; by the time it reached scientific study (described by Martill, Cruickshank and colleagues in 1996) the specimen had been plastered and altered to appear more complete. Removing the fake material and identifying the real anatomy required considerable effort — hence the name Irritator. A second species proposed in 2004 (Angaturama limai) is now considered a synonym of Irritator.
-
-One nearly complete but altered and restored skull without associated postcranium.
-
-The elongated skull with conical teeth is diagnostic for spinosaurids; the Brazilian occurrence extends the family's known range to South America.
-
-- Commercial fossil dealers modified parts of the skull before scientific study, and later preparation corrected the reconstruction.
-- Long conical teeth and a narrow snout support catching relatively small prey, including fish, but not an exclusively fish diet.
-- The proposed synonymy with Angaturama limai remains debated.
+One nearly complete skull is the main specimen. Collectors had altered it with filler before it was studied, and the name reflects the describers' irritation. No body skeleton is associated with it.
 
 ## Where it lived
 
-Early Cretaceous South American environment with rivers, lakes and coastal settings.
+It comes from the Romualdo Formation.
 
-The Romualdo Formation is late Aptian in current correlations, broadly 113-110 Ma.
+## Classification
+
+It is a spinosaurid.
 
 ## Open questions
 
-- Postcranial anatomy is unknown for the holotype.
-- Angaturama synonymy, precise provenance and feeding breadth remain unresolved.
+- Whether Angaturama, known from a snout tip, is the same animal is debated.

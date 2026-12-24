@@ -38,41 +38,30 @@ sources:
     doi: 10.1080/02724634.2015.1034593
   - cite: "NHM: Ornithomimus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/ornithomimus.html"
-reviewed: 2026-07-16
-tier: basic
+reviewed: 2026-12-24
+tier: drafted
 ---
 
 ## Overview
 
-Ornithomimus edmontonicus was an ostrich-sized ornithomimosaur from the Late Cretaceous Horseshoe Canyon Formation of Alberta, about 68 million years ago. Exceptional specimens from the Dinosaur Park Formation preserve integument showing that adults were feathered on the arms (wing-like feathers) while their bodies bore scales, a pattern strikingly similar to modern ratite birds.
-
-Ornithomimus is one of the best-documented North American ornithomimosaurs, known from multiple complete specimens spanning different growth stages. The arm-feather pattern in adults may have been used for brooding or display, paralleling the functional role of wing feathers in modern ostriches and emus.
+Ornithomimus was an "ostrich mimic" theropod from the Late Cretaceous of western North America, named by Marsh in 1890.
 
 ## Anatomy & life
 
-Like all ornithomimosaurs, Ornithomimus had a small head, large eyes, a toothless beak, long arms with three subequal fingers, and long gracile hindlimbs. The metatarsal proportions are among the most bird-like of any non-avian dinosaur. There is evidence of a keratinous beak sheath.
-
-The toothless beak and arm musculature suggest omnivory or herbivory rather than active predation. Ornithomimus coexisted with Albertosaurus and Troodon in a coastal lowland environment of rivers, swamps and open ground. Its rapid locomotion would have been its primary defence against predators.
+It had a small head, large eyes, a toothless beak and long running legs. Specimens from Alberta preserve feather traces, with larger arm feathers in adults than in juveniles.
 
 ## Fossil record
 
-Named by Marsh in 1890, Ornithomimus became better known through Lambe's Early 20th-century work on Alberta material. The feathered specimens described by van der Reest and colleagues in 2016 were the first direct evidence of integument in ornithomimosaurs and revealed a striking age-related pattern: juveniles lacked arm feathers; adults bore them. This mirrors the ontogenetic changes in modern ratites.
-
-Multiple articulated skeletons for O. edmontonicus, including feathered specimens; fragmentary O. velox type.
-
-Long limbs, toothless jaws and feather traces support bird-like body covering in ornithomimosaurs.
-
-- Juvenile and adult specimens show down-like body feathers, with larger arm feathers in adults.
-- The edentulous beak is preserved, but herbivory, omnivory and filter-feeding proposals remain debated.
-- Genus-level ranges must distinguish O. edmontonicus from fragmentary O. velox and historical referrals.
+Multiple joined skeletons of O. edmontonicus are known. The original species, O. velox, is fragmentary.
 
 ## Where it lived
 
-Late Cretaceous western Canadian floodplains.
+It lived on floodplains in what are now Canada and the United States.
 
-Secure species records span late Campanian to early Maastrichtian formations; a range to 66 Ma relies on disputed referrals.
+## Classification
+
+It gives its name to the ornithomimids.
 
 ## Open questions
 
-- Diet is unresolved.
-- Species content and latest occurrences require specimen-level review.
+- What it ate is unresolved.

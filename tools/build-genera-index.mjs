@@ -24,7 +24,7 @@ vm.runInNewContext(readFileSync('assets/vendor/js-yaml.min.js', 'utf8'), sandbox
 const yaml = sandbox.jsyaml || sandbox.window.jsyaml;
 
 // Catalogue field -> profile front-matter key.
-const FROM_PROFILE = { diet: 'diet', length: 'length_m', massKg: 'mass_kg', found: 'found_in' };
+const FROM_PROFILE = { latin: 'species', diet: 'diet', length: 'length_m', massKg: 'mass_kg', found: 'found_in' };
 
 // The site reads every number out of this string, so an age_note is used only
 // if its numbers, when it has any, are the ones in age_ma.

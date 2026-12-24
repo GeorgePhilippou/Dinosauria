@@ -35,41 +35,26 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=174878"
   - cite: "NHM: Eodromaeus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/eodromaeus.html"
-reviewed: 2026-07-16
-tier: basic
+reviewed: 2026-12-24
+tier: drafted
 ---
 
 ## Overview
 
-Eodromaeus murphi ("dawn runner") is one of the earliest known true theropods, described in 2011 from the Ischigualasto Formation of Argentina (~231 Ma). At 1.2 metres long and under 5 kg, it was a small, agile predator whose anatomy is remarkably close to what cladistic analysis predicts for the ancestral theropod — making it a crucial reference point for reconstructing the origin of the theropod lineage.
-
-Found in the same beds as the larger Herrerasaurus and the herbivore Eoraptor, Eodromaeus lived at the very dawn of the dinosaur radiation. Its discovery helped clarify that Eoraptor was actually a basal sauropodomorph rather than a basal theropod, and that true theropods appear in the fossil record as small, fast predators right from the outset.
+Eodromaeus was a small early dinosaur from the Late Triassic of Argentina, described by Martínez and colleagues in 2011. Its name means "dawn runner".
 
 ## Anatomy & life
 
-The skull is elongate and lightly built with large eye sockets. The hindlimbs are long and slender relative to body size, indicating a fast runner. Three large-clawed fingers were suited to grasping small prey. The cervical vertebrae are pneumatised — a character shared with later theropods and birds.
-
-At 231 Ma, Eodromaeus lived in a world still recovering from the Carnian Pluvial Event. In the Ischigualasto fauna, small theropods like Eodromaeus coexisted with the larger Herrerasaurus and a variety of non-dinosaurian archosaurs. Eodromaeus was probably an insectivore and small vertebrate predator, occupying a niche that small theropods would maintain throughout the Mesozoic.
+It was a lightly built two-legged runner with curved, serrated teeth, suited to taking small prey.
 
 ## Fossil record
 
-Martinez and colleagues described Eodromaeus murphi in 2011, naming it for the "dawn" of the theropod lineage. Its skull preserves features consistent with basal theropod ancestry — including antorbital fenestrae, recurved serrated teeth and pneumatised skull bones. Its overall anatomy allowed researchers to reconsider whether Eoraptor (which lacks some theropod features) belonged in Theropoda at all.
-
-Several partial skeletons including substantial cranial and appendicular remains.
-
-A combination of theropod and more basal features places Eodromaeus near the base of the theropod lineage.
-
-- Serrated, recurved teeth support small-prey carnivory.
-- The best specimens are substantial but not complete.
-- Its importance near the dinosaur root means classification remains sensitive to competing phylogenies.
+Several partial skeletons include good skull and limb material.
 
 ## Where it lived
 
-Late Triassic ecosystem of the Ischigualasto basin, one of the earliest well-known dinosaur faunas.
+It comes from the Ischigualasto Formation, alongside Herrerasaurus and Eoraptor.
 
-The Cancha de Bochas Member of the Ischigualasto Formation is radiometrically constrained near 231-229 Ma.
+## Classification
 
-## Open questions
-
-- Its placement as a basal theropod versus non-theropod saurischian remains debated.
-- Some skeletal associations and adult size are imperfectly known.
+It sits close to the origin of theropods; some studies place it just outside them.

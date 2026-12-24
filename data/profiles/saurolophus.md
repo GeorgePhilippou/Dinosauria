@@ -39,38 +39,25 @@ sources:
   - cite: "NHM: Saurolophus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/saurolophus.html"
 reviewed: 2026-12-24
-tier: basic
+tier: drafted
 ---
 
 ## Overview
 
-Saurolophus osborni was a large saurolophine hadrosaur from the latest Campanian to early Maastrichtian of Alberta (~69 Ma), bearing a solid backward-pointing crest formed by the nasal bones. Two species are known: S. osborni from Alberta (about 9 m) and S. angustirostris from Mongolia (~12 m) — one of the few dinosaur genera known from both North America and Asia, documenting successful trans-Beringian dispersal.
-
-Unlike the hollow crests of lambeosaurines, the solid crest of Saurolophus could not function as a resonating chamber. It may have supported a soft-tissue inflatable sac over the nasal region — analogous to elephant seals — used for visual display and possibly producing sound through skin vibration rather than through internal resonance.
+Saurolophus was a duck-billed dinosaur of the latest Cretaceous, known from both North America and Asia. Barnum Brown named it in 1912.
 
 ## Anatomy & life
 
-The solid nasal spike of Saurolophus likely supported a soft-tissue inflatable nasal sac extending from the nostrils over the crest. In this model, air forced into the sac would produce low-frequency vibrations and visual display — analogous to the inflatable nasal sac of male hooded seals. This hypothesis is difficult to test without soft-tissue preservation but is consistent with the external anatomy.
-
-By the Maastrichtian, hadrosaurs had diversified globally and were the dominant large herbivores on most landmasses outside of South America (where titanosaurs dominated). Saurolophus, Edmontosaurus and Triceratops formed the main megaherbivore guild in the final two million years before the K-Pg extinction. All three were common prey for Tyrannosaurus and were wiped out at the boundary event.
+It had a solid crest pointing backwards from the head. A soft inflatable sac over it has been proposed but is not confirmed.
 
 ## Fossil record
 
-S. osborni was described by Brown in 1912; S. angustirostris from Mongolia followed. The genus is one of a small number of dinosaur taxa recorded from both North America and Asia, confirming that the Beringian land connection allowed faunal exchange in the latest Cretaceous. The Mongolian species is significantly larger — the largest saurolophine known.
-
-Multiple skulls and skeletons across two species, including skin impressions.
-
-The solid bony crest and hadrosaur skeletal anatomy are documented; the cross-continental range is biogeographically significant.
-
-- Mongolian S. angustirostris is represented by many individuals, including skin impressions.
-- The crest was bony; proposed inflatable soft-tissue sacs remain unconfirmed.
+Skulls and skeletons are known for both species. The Mongolian S. angustirostris is the more abundant and larger, and preserves skin impressions.
 
 ## Where it lived
 
-Latest Cretaceous coastal plain and floodplain environments of both western North America and Mongolia.
+S. osborni comes from the Horseshoe Canyon Formation of Alberta and S. angustirostris from the Nemegt Formation of Mongolia.
 
-Species occur in the Horseshoe Canyon and Nemegt formations during the early Maastrichtian; species ranges should remain separate.
+## Classification
 
-## Open questions
-
-- Crest-associated soft tissue and exact vocal function are unknown.
+It gives its name to the saurolophine hadrosaurids.

@@ -33,42 +33,26 @@ sources:
     doi: 10.1093/nsr/nwab063
   - cite: "Natural History Museum Dino Directory: yutyrannus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/yutyrannus.html"
-reviewed: 2026-07-16
-tier: basic
+reviewed: 2026-12-24
+tier: drafted
 ---
 
 ## Overview
 
-Yutyrannus huali is the largest dinosaur with direct fossil evidence of feathers — a nine-metre tyrannosaur relative from the Early Cretaceous Yixian Formation of Liaoning, China (~125 Ma). Filamentous feather-like structures are preserved on three specimens including the adult holotype, demonstrating that a 1.4-tonne tyrannosaur could retain insulating body coverings.
-
-The discovery transformed questions about feather distribution in large-bodied tyrannosauroids: if Yutyrannus bore extensive filaments in a cool Early Cretaceous climate, whether the much larger but later Tyrannosaurus retained feathers at any life stage becomes a genuinely open question rather than a settled matter.
+Yutyrannus was a large feathered relative of Tyrannosaurus from the Early Cretaceous of China, described by Xu Xing and colleagues in 2012. Its name means "feathered tyrant".
 
 ## Anatomy & life
 
-The Yixian Formation palaeoclimate was significantly cooler than many Late Cretaceous environments (mean annual temperatures estimated at ~10°C). Insulating filaments would have provided real thermoregulatory benefit at this body size in this climate. For larger, later tyrannosaurs living in warmer environments, feathers may have been lost or restricted to juveniles.
+Long filaments are preserved on several parts of the body, showing that a large tyrannosauroid could be feathered. It does not follow that Tyrannosaurus was.
 
 ## Fossil record
 
-Xu Xing and colleagues described Yutyrannus in 2012 from three individuals from the same Liaoning locality. The filamentous integument — preserved on the neck, arm and tail — consists of hair-like proto-feathers rather than pennaceous flight feathers. Finding them on a 1.4-tonne adult, not just juveniles, was the critical result.
-
-Three articulated skeletons, including an adult and younger individuals, with feather impressions.
-
-Large tyrannosauroid body fossils with feather impressions show large-bodied tyrannosauroids could be feathered.
-
-- Long filamentous feathers are directly preserved on multiple body regions.
-- The three associated individuals do not by themselves prove pack hunting or stable social groups.
-- Its position within Tyrannosauroidea varies among analyses, so a narrower family assignment is not presented as settled.
+Three skeletons of different sizes from one quarry are known. Their association does not by itself show that they hunted together.
 
 ## Where it lived
 
-Early Cretaceous northeastern Chinese lake-and-volcanic ecosystems.
-
-High-precision dating brackets the Yixian Formation at 125.755-124.122 Ma, within the Barremian on the current time scale.
+It comes from the Yixian Formation.
 
 ## Classification
 
-Despite its size, Yutyrannus is a proceratosaurid — a relatively basal tyrannosauroid related to Guanlong and Sinotyrannus — not a close relative of T. rex. It shows the nasal rugosities and paired crests typical of proceratosaurids. Its body plan anticipates the later giant tyrannosaurs: large skull, reduced forelimbs and powerful hindlimbs.
-
-## Open questions
-
-- Death-assemblage behaviour, exact feather coverage and finer tyrannosauroid placement remain uncertain.
+It is a tyrannosauroid; a place among the proceratosaurids is proposed but not settled.

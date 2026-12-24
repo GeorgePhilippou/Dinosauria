@@ -36,41 +36,30 @@ sources:
     url: "https://palass.org/publications/palaeontology-journal/archive/30/3/article_pp557-580"
   - cite: "Natural History Museum Dino Directory: polacanthus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/polacanthus.html"
-reviewed: 2026-07-16
-tier: basic
+reviewed: 2026-12-24
+tier: drafted
 ---
 
 ## Overview
 
-Polacanthus foxii was a nodosaurid ankylosaur from the Early Cretaceous Wessex Formation of the Isle of Wight, England (~130 Ma), bearing large spines projecting from its shoulders and flanks, a fused sacral shield of fused bony nodules over the hip region, and rows of smaller plates along the tail. It was a contemporary of Iguanodon, Baryonyx and Hypsilophodon in the Early Cretaceous Wessex ecosystem.
-
-The sacral shield of Polacanthus — a fused mosaic of small bony nodules forming a continuous sheet over the hips — is unique among ankylosaurs and has been interpreted as additional protection for the hip region, possibly related to the animal's most vulnerable area during predator attacks. No skull is known from British material, so its head is reconstructed from related nodosaurids.
+Polacanthus was an armoured dinosaur from the Early Cretaceous of the Isle of Wight, named in 1865. The name means "many spines".
 
 ## Anatomy & life
 
-The fused plate of bony nodules over the sacral region is the most unusual feature of Polacanthus. In other ankylosaurs the armour elements remain separate or in flexible bands; the fused sacral shield is unique to Polacanthus among British material. Whether this represents a true autapomorphy or a polacanthid family character is unclear.
-
-Polacanthus shared the Barremian floodplains of southern England with Iguanodon, Hypsilophodon and the spinosaurid Baryonyx. Its heavy armour would have provided substantial protection against theropods. As a nodosaurid-grade ankylosaur, it lacked the tail club of true ankylosaurids and relied on passive armour defence rather than active weapon use.
+It was a four-legged plant-eater with tall spines and a fused shield of bone over the hips.
 
 ## Fossil record
 
-The Polacanthus holotype was found at Barnes High on the Isle of Wight around 1865 and named by Owen (as "Polacanthus foxii") in 1865. The specimen preserves part of the dorsal armour, sacral shield and some limb elements but no skull. Additional material has been collected over subsequent decades, but a complete specimen remains elusive.
-
-Incomplete postcranial skeleton with pelvis, hindlimb, vertebrae and abundant armour; skull absent.
-
-The distinctive lateral blade-like spines and dorsal armour pattern identify it as a basal ankylosaur distinct from the fused-club-bearing ankylosaurids.
-
-- The holotype preserves pelvis, hindlimb, vertebral and osteoderm material including a pelvic shield.
-- Skull shape and much of the front-body armour are inferred from relatives.
-- Whether polacanthines form a distinct family or a basal nodosaurid grade remains debated.
+The type is an incomplete, disarticulated postcranial skeleton with much armour and no skull.
 
 ## Where it lived
 
-Early Cretaceous deltaic and floodplain environments of southern England.
+It comes from the Wessex Formation.
 
-The Wessex Formation type is Barremian, approximately 130-125 Ma.
+## Classification
+
+It is an ankylosaur, often treated as an early nodosaurid.
 
 ## Open questions
 
-- The holotype lacks a skull and forequarters.
-- Polacanthine relationships remain unstable.
+- Whether it belongs to a separate family of polacanthids is debated.

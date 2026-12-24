@@ -35,43 +35,26 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=65253"
   - cite: "NHM: Gasparinisaura profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/gasparinisaura.html"
-reviewed: 2026-07-16
-tier: basic
+reviewed: 2026-12-24
+tier: drafted
 ---
 
 ## Overview
 
-Gasparinisaura cincosaltensis was a small ornithopod from the Late Cretaceous of Neuquén Province, Argentina, about 1.7 metres long. Named after palaeontologist Zulma Gasparini, it is one of the best-documented small ornithopods from South America and helps fill a gap in our understanding of Late Cretaceous South American herbivore diversity.
-
-A bonebed with multiple Gasparinisaura individuals has been found, providing bone histology data showing these animals were fast-growing and reached adult size within a few years — a growth strategy more similar to modern birds than to modern reptiles, consistent with the high metabolic rates now inferred for ornithischians generally.
+Gasparinisaura was a small plant-eating ornithopod from the Late Cretaceous of Patagonia, described by Coria and Salgado in 1996 and named after the palaeontologist Zulma Gasparini.
 
 ## Anatomy & life
 
-Bone histology from multiple Gasparinisaura specimens shows rapid growth rates, with the animals reaching adult size within a few years. This pattern — more bird-like than reptile-like — is now recognised as widespread in ornithischians and supports the inference of elevated metabolic rates in non-avian dinosaurs generally.
+It ran on two legs and had leaf-shaped teeth. Its bone tissue indicates quick growth.
 
 ## Fossil record
 
-Rodolfo Coria and Leonardo Salgado described Gasparinisaura cincosaltensis in 1996 from Neuquén Province. The name honours Zulma Gasparini, a leading Argentine palaeontologist. The type specimen preserves skull and postcranial material; additional specimens from a bonebed extend the sample.
-
-Several partial skulls and skeletons representing multiple growth stages.
-
-Slender limb bones and ornithopod dentition identify it as a small cursorial herbivore in the southern dinosaur fauna.
-
-- More than one growth stage is known.
-- Leaf-shaped teeth support herbivory, but exact plants are unknown.
-- Older assignment to Hypsilophodontidae reflects a now-abandoned catch-all grouping.
+Several partial skulls and skeletons, including juveniles, are known.
 
 ## Where it lived
 
-Late Cretaceous Patagonian terrestrial ecosystem.
-
-The Anacleto Formation is Campanian; local horizons are not dated closely enough for a narrow species range.
+It comes from the Anacleto Formation.
 
 ## Classification
 
-Gasparinisaura's position within Ornithopoda is debated: some analyses place it near the base of the group, others closer to Thescelosaurus or to Iguanodontia. Its relatively primitive features — small size, simple teeth — are consistent with a basal position, but without a clearly diagnostic skull it is difficult to resolve.
-
-## Open questions
-
-- Exact position within Elasmaria and adult maximum size remain uncertain.
-- Some specimens are incomplete and taphonomically compressed.
+It is usually placed in Elasmaria, a group of southern ornithopods.

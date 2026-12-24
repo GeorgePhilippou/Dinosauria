@@ -35,41 +35,26 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=67847"
   - cite: "NHM: Giraffatitan profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/giraffatitan.html"
-reviewed: 2026-07-16
-tier: basic
+reviewed: 2026-12-24
+tier: drafted
 ---
 
 ## Overview
 
-Giraffatitan brancai was a large brachiosaurid sauropod from the Late Jurassic Tendaguru Formation of Tanzania (~150 Ma), closely related to North American Brachiosaurus and the source of most museum mounts labelled "Brachiosaurus" in Europe. The Berlin Natural History Museum specimen is the largest mounted dinosaur skeleton in the world. Its front legs were longer than its hind legs — uniquely among large sauropods — producing a pronounced upward-sloping profile.
-
-For decades Giraffatitan was considered a species of Brachiosaurus (B. brancai), and many popular accounts still use that name. Paul Upchurch's 2009 analysis established that the African and North American forms are distinct enough to warrant separate genera. The split changed how both animals are reconstructed, since most detailed anatomical knowledge of "Brachiosaurus" actually derives from the more complete Giraffatitan material.
+Giraffatitan was a high-shouldered sauropod from the Late Jurassic of Tanzania, long known as a species of Brachiosaurus.
 
 ## Anatomy & life
 
-Between 1909 and 1913, the Berlin Museum für Naturkunde funded expeditions to Tendaguru Hill in what was then German East Africa (now Tanzania). Under Werner Janensch's direction, over 225 tonnes of fossil material were shipped to Berlin — one of the largest palaeontological excavations in history. Local workers did the majority of the excavation and transport by foot to the coast, a remarkable logistical feat. The resulting Berlin mount, completed in 1937, remains the largest mounted dinosaur skeleton anywhere.
-
-The elongated forelimbs and long neck of Giraffatitan allowed browsing at heights up to 9 metres or more — accessing canopy vegetation unavailable to any other ground animal. The upward slope of the back from hips to shoulders is uniquely brachiosaurid. Tooth shape (chisel-like rather than pencil-like) allowed processing of conifer foliage unavailable to diplodocids.
+Long forelimbs and a long neck let it feed high up, though how it usually held its neck is debated.
 
 ## Fossil record
 
-Multiple partial skeletons and skulls, with famous composite museum mount.
-
-The Tendaguru material is the basis for most reconstructions; the elongated forelimbs and high-shouldered anatomy distinguish it from diplodocids.
-
-- The genus was originally named Brachiosaurus brancai and is now widely separated from North American Brachiosaurus.
-- Long forelimbs and elongate neck vertebrae support a high browsing envelope, though exact habitual neck angle is debated.
-- No single complete skeleton is known.
+Several individuals provide skull and body material, excavated by a German expedition between 1909 and 1913 under Werner Janensch. The famous mounted skeleton in Berlin combines more than one animal with restored parts.
 
 ## Where it lived
 
-The Tendaguru fauna is remarkably similar to the Morrison Formation fauna of North America — a striking example of Jurassic cosmopolitanism. Giraffatitan coexisted with the stegosaur Kentrosaurus, smaller ornithopods, and theropods including Elaphrosaurus. The similarity between African and North American Jurassic faunas reflects the partial land connections between these continents before the Atlantic fully opened.
+It comes from the Tendaguru Formation, alongside Kentrosaurus and Elaphrosaurus.
 
-Late Jurassic coastal plain and floodplain of East Africa.
+## Classification
 
-Material spans the Middle and Upper Dinosaur members of Tendaguru, broadly Kimmeridgian-Tithonian.
-
-## Open questions
-
-- The mounted skeleton combines individuals.
-- Species-level referrals, neck posture and exact body mass remain debated.
+It is a brachiosaurid, now usually kept separate from the North American Brachiosaurus.

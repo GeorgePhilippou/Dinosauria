@@ -31,41 +31,26 @@ sources:
     url: "https://hdl.handle.net/2027.42/48667"
   - cite: "Natural History Museum Dino Directory: rajasaurus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/rajasaurus.html"
-reviewed: 2026-07-16
-tier: basic
+reviewed: 2026-12-24
+tier: drafted
 ---
 
 ## Overview
 
-Rajasaurus narmadensis ("Narmada river king lizard") was an abelisaurid theropod from the Late Cretaceous Lameta Formation of Gujarat, India (~70 Ma). Known from a near-complete skull and much of the postcranium, it is one of the best-documented large predatory dinosaurs from India and provides important data on the Late Cretaceous predator fauna of the Indian subcontinent as it drifted northward toward Asia.
-
-The Indian subcontinent was isolated throughout most of the Cretaceous, separated from Gondwana while sharing abelisaurid theropods with Africa and Madagascar. Rajasaurus shows that abelisaurids were established in India before the continent's collision with Asia, and its close relationships to African and Malagasy forms reflect a shared Gondwanan heritage.
+Rajasaurus was an abelisaurid predator from the latest Cretaceous of India, described by Wilson, Sereno and colleagues in 2003. The species name refers to the Narmada River.
 
 ## Anatomy & life
 
-The skull bears a low horn above the orbits — a single rounded projection distinguishing Rajasaurus from horned Carnotaurus or domed Majungasaurus. The braincase anatomy shows affinities to both African and South American abelisaurids. Hindlimb proportions suggest a robust, not especially fast, predator.
-
-The Lameta Formation dates to the very end of the Cretaceous. India was a large island continent moving rapidly northward across the Tethys. Its fauna included titanosaur sauropods (Isisaurus, Jainosaurus) and abelisaurid predators like Rajasaurus, with no evidence of tyrannosaurs, hadrosaurs or ceratopsians — groups that characterised other Late Cretaceous continents.
+A low horn rose from the top of the skull. It was a two-legged meat-eater.
 
 ## Fossil record
 
-Fragments of a large theropod from the Narmada River valley were known for decades; Wilson, Sereno and colleagues formally described Rajasaurus narmadensis in 2003 from an associated skull, braincase, forelimb and hindlimb. The braincase is exceptionally complete and allows detailed comparisons with other abelisaurids.
-
-Associated partial cranial and postcranial material including braincase, vertebrae, pelvis and hindlimb.
-
-Abelisaurid skull features including the short deep skull and distinctive nasal horn confirm its identity; the Indian occurrence is biogeographically significant.
-
-- The skull roof bears a low midline horn.
-- The material is incomplete but includes braincase, vertebral, pelvic and hindlimb elements.
-- Its close relationship to Majungasaurus supports Gondwanan biogeographic comparisons, while exact size remains approximate.
+Partial skull, including the braincase, with vertebrae, pelvis and hindlimb bones, was collected together and assigned to one animal.
 
 ## Where it lived
 
-Late Cretaceous of the Indian subcontinent, then a rapidly drifting island continent approaching Asia.
+It comes from the Lameta Formation of Gujarat.
 
-The Lameta Formation type material is Maastrichtian and close to the end of the Cretaceous.
+## Classification
 
-## Open questions
-
-- Association of all locality bones and exact individual count require care.
-- Adult size is not directly constrained by a complete skeleton.
+It is an abelisaurid, close to Majungasaurus of Madagascar.

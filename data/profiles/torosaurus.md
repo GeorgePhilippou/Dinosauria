@@ -41,41 +41,30 @@ sources:
   - cite: "NHM: Torosaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/torosaurus.html"
 reviewed: 2026-12-24
-tier: basic
+tier: drafted
 ---
 
 ## Overview
 
-Torosaurus latus had the largest skull relative to body length of any known land animal — up to 2.77 metres long — from the latest Cretaceous Hell Creek and Lance Formations of western North America (~68–66 Ma). Its enormous frill is fully perforated by two large openings (parietal fenestrae), unlike the solid frill of Triceratops with which it coexisted.
-
-The relationship between Torosaurus and Triceratops has been contentious since Scannella and Horner proposed in 2010 that Torosaurus represented the adult growth stage of Triceratops (with the frill openings developing late in life). Most subsequent analyses reject this synonymy, finding morphological differences inconsistent with a simple ontogenetic relationship, and Torosaurus is currently treated as a distinct taxon.
+Torosaurus was a very large horned dinosaur from the latest Cretaceous of western North America, named by Marsh in 1891.
 
 ## Anatomy & life
 
-The skull of Torosaurus latus — including frill — reaches 2.77 metres, the largest known of any land animal relative to body size. The two enormous parietal fenestrae in the frill reduce its weight while maintaining structural size for display. Named by Marsh in 1891, Torosaurus is rarer than Triceratops in the Hell Creek fauna and more poorly known — relatively few complete skulls exist.
-
-Scannella and Horner (2010) proposed that Torosaurus represented old adults of Triceratops in which the frill developed fenestrae through late ontogeny. Critics noted that Torosaurus and Triceratops differ in more than frill fenestration (different squamosal shape, frill structure), and that ontogenetic sequences do not show progressive frill perforation in Triceratops specimens. Most current analyses treat them as distinct genera.
-
-Torosaurus shared the Hell Creek ecosystem with Triceratops, Edmontosaurus and Tyrannosaurus at the very end of the Cretaceous. Its rarity relative to Triceratops may reflect genuine rarity in life, taphonomic bias, or the possibility that Torosaurus represents only a subset of the Triceratops population. It was one of the last surviving non-avian dinosaurs before the K-Pg mass extinction.
+Its very long frill had two large openings, unlike the solid frill of Triceratops.
 
 ## Fossil record
 
-Several skulls and isolated frill elements; relatively sparse securely associated postcrania.
-
-The enormous frill with fenestrae is diagnostic; skull dimensions place it among the longest-skulled land animals ever.
-
-- Skulls and frill material are much better represented than the postcranial skeleton.
-- Scannella and Horner proposed in 2010 that frill remodelling transformed mature Triceratops into the Torosaurus morphology.
-- Longrich and Field found apparently immature Torosaurus and mature Triceratops characters inconsistent with a simple growth sequence.
-- Canadian specimens described in 2022 expand the geographic record and were considered consistent with a distinct genus.
+Several skulls and frill pieces are known; the rest of the body is poorly represented.
 
 ## Where it lived
 
-Latest Cretaceous western North American ecosystem alongside T. rex, Triceratops and Edmontosaurus.
+It lived alongside Triceratops, Edmontosaurus and Tyrannosaurus.
 
-Secure occurrences are latest Maastrichtian. Formation-wide database ranges and contested referrals should not broaden the headline age without specimen review.
+## Classification
+
+It is a chasmosaurine ceratopsid.
 
 ## Open questions
 
-- Whether all Torosaurus specimens can be separated from mature Triceratops remains disputed.
-- The postcranial anatomy is less securely known than the skull.
+### Is it an old Triceratops?
+Scannella and Horner proposed in 2010 that the openings formed late in the life of Triceratops. Longrich and Field pointed to immature Torosaurus and mature Triceratops that do not fit that sequence, and Canadian finds described in 2022 were considered consistent with a separate genus.
