@@ -66,7 +66,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Saltasaurus.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38693"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and armour"
@@ -80,10 +80,6 @@ parked:
 ## Overview
 
 Saltasaurus loricatus was a small-bodied saltasaurine titanosaur from the Lecho Formation of Argentina, known from disarticulated remains of several individuals and associated osteoderms.
-
-Saltasaurus loricatus was a relatively small (12-metre) titanosaur from the Late Cretaceous of northwestern Argentina (~70 Ma), remarkable for preserving direct evidence of titanosaur dermal armour: small bony nodules (osteoderms) embedded in the skin, including larger oval scutes up to 10 cm across. This was the first unambiguous evidence that sauropods could bear bony armour — previously considered impossible given their size and posture.
-
-Saltasaurus is known from a nesting site (Auca Mahuevo) with hundreds of eggs preserved, some containing embryos and even embryonic skin impressions. This extraordinary site provides direct evidence of colonial nesting in titanosaurs, with many females laying eggs in the same area across multiple seasons.
 
 ## Anatomy & life
 

@@ -15,7 +15,7 @@ found_in: [Canada, USA]
 fossil_record: 3
 fossil_record_note: "High for anatomy, age and herbivory; moderate for crest function and genus relationships."
 classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauroidea, Hadrosauridae, Lambeosaurinae]
-summary: "Hypacrosaurus altispinus was a tall-spined lambeosaurine hadrosaurid from the Horseshoe Canyon Formation of Alberta. Several skulls and skeletons document a hollow-crested herbivore; famous nests, eggs and embryos belong to the distinct species H. stebingeri and must not be attributed automatically to H. altispinus."
+summary: "Hypacrosaurus altispinus was a tall-spined lambeosaurine hadrosaurid from the Horseshoe Canyon Formation of Alberta. Several skulls and skeletons document a hollow-crested herbivore; famous nests, eggs and embryos belong to the distinct species H. stebingeri not to H. altispinus."
 image:
   file: Hypacrosaurus altispinus.jpg
   credit: "ABelov2014 · CC BY 3.0"

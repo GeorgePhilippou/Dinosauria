@@ -71,10 +71,6 @@ parked:
 
 Afrovenator was a large megalosaurid theropod from the Tiourarén Formation of Niger. It is represented by one relatively complete partial skeleton, including substantial cranial and postcranial material. The formation was initially described as Early Cretaceous but is now most plausibly regarded as late Middle Jurassic.
 
-Afrovenator abakensis was a large megalosaurid theropod from the Tiourarén Formation of Niger. Sereno and colleagues named it in 1994 from the holotype MNN TIG1 (formerly UC OBA 1), a relatively complete partial skull and skeleton that preserves substantial portions of the body.
-
-The original description interpreted the Tiourarén Formation as Early Cretaceous. A later review found that its dinosaur fauna is more consistent with a pre-Kimmeridgian, probably late Middle Jurassic age. The profile therefore uses about 168–161 million years ago while retaining the dating history as an explicit scientific uncertainty.
-
 ## Anatomy & life
 
 Afrovenator was a large two-legged meat-eater from what is now the southern Sahara. The single known skeleton belonged to an animal roughly seven to eight metres long, with a long, low skull, blade-like serrated teeth and strong, three-fingered hands tipped with large claws.
@@ -107,7 +103,7 @@ Because only one skeleton is known, everything said about the species rests on t
 
 ## Where it lived
 
-The profile follows the late Middle Jurassic interpretation of the Tiourarén Formation. Some databases give a broader interval because the age of the rock unit has been estimated in different ways.
+The Tiourarén Formation is now usually dated to the late Middle Jurassic. Some databases give a broader interval because its age has been estimated in different ways.
 
 ## Classification
 

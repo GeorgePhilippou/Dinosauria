@@ -70,7 +70,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Psittacosaurus_mongoliensis_-_Naturmuseum_Senckenberg_-_DSC02251.JPG"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38844"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Species diversity and ontogeny"
@@ -84,10 +84,6 @@ parked:
 ## Overview
 
 Psittacosaurus was a diverse Early Cretaceous ceratopsian genus from Asia, represented by hundreds of specimens and numerous named species. The type species P. mongoliensis is anatomically well known, but genus-wide claims must distinguish species.
-
-Psittacosaurus ("parrot lizard") is one of the most species-rich dinosaur genera — over 12 species are recognised from the Early Cretaceous of Asia (~126–101 Ma) — and one of the most completely understood, from hatchling to adult, because thousands of specimens exist including individuals at every ontogenetic stage. A distinctive parrot-like beak gave it its name.
-
-An extraordinary specimen preserves long bristle-like structures projecting from the tail — not true feathers but possibly for display. Melanosome analysis of preserved skin has reconstructed a counter-shaded colour pattern: dark on the back, paler on the belly, consistent with camouflage in a forest-edge environment. Psittacosaurus was a bipedal early ceratopsian, a reminder that Triceratops's four-legged posture evolved later in the lineage.
 
 ## Anatomy & life
 

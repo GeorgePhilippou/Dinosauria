@@ -64,7 +64,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/deinonychus.html"
   - cite: "AMNH 3015 mount — Source page, photographer and reuse licence for the mounted specimen photograph."
     url: "https://commons.wikimedia.org/wiki/File:Deinonychus_antirrhopus_-_AMNH_-_DSC06297.JPG"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: The Dinosaur Renaissance"
@@ -78,10 +78,6 @@ parked:
 ## Overview
 
 Deinonychus antirrhopus was a medium-sized predatory dromaeosaurid from the Cloverly Formation and equivalent units of North America. Multiple partial skeletons, skull elements, teeth and growth stages document the animal, although many early reconstructions combined several individuals.
-
-Deinonychus antirrhopus sparked the Dinosaur Renaissance. John Ostrom's 1969 description overturned a century of thinking about dinosaurs as slow, cold-blooded, tail-dragging reptiles by demonstrating that this Early Cretaceous predator was active, agile and held its tail rigid for balance. The "Velociraptors" in Jurassic Park are modelled directly on Deinonychus — roughly twice the size of an actual Velociraptor.
-
-Multiple Deinonychus specimens found near a Tenontosaurus carcass in Montana generated the still-debated pack-hunting hypothesis. Whether it hunted cooperatively or whether multiple individuals simply fed opportunistically at a carcass is unresolved; the fossil association alone cannot distinguish between the two interpretations.
 
 ## Anatomy & life
 

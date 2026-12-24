@@ -47,7 +47,7 @@ sites:
     region: Free State, South Africa
     lat: -29
     lon: 27.5
-    note: Two juvenile partial skeletons representing the only known specimens of Aardonyx were excavated here, providing critical data on transitional locomotor anatomy.
+    note: The bones of at least two young animals, the only known Aardonyx, were excavated at Marc's Quarry in the Free State.
   - name: Elliot Formation (upper member)
     region: Eastern Cape, South Africa
     lat: -31.5
@@ -65,7 +65,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Aardonyx_skull.png"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=157362"
-reviewed: 2026-07-23
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and Naming"
@@ -81,10 +81,6 @@ parked:
 ## Overview
 
 Aardonyx was a large early sauropodomorph from Early Jurassic South Africa. Its jaws and limbs preserve a combination of features associated with mostly bipedal ancestors and the bulk-feeding, quadrupedal sauropods that evolved later.
-
-Aardonyx celestae was a sauropodomorph dinosaur that lived in what is now South Africa during the Early Jurassic, approximately 201–193 million years ago. It reached an estimated length of over 8 metres and a mass of around 1,500 kilograms, making it one of the larger animals of its time and place. Fossils were recovered from the Elliot Formation of the Free State Province. Uniquely, the known remains represent two juvenile individuals, meaning the adults may have been even larger.
-
-Aardonyx is scientifically significant as a transitional form between bipedal prosauropod ancestors and the fully quadrupedal sauropods that followed. Osteological evidence suggests it habitually walked on its hind legs but was anatomically capable of bearing weight on all four limbs. Named in 2009 by Yates and colleagues, it occupies a position within Sauropodiformes and illuminates the evolutionary pathway leading to the great long-necked giants of the Jurassic.
 
 ## Anatomy & life
 
@@ -123,7 +119,7 @@ Because the bones were found disarticulated and both animals were still growing,
 
 Two juvenile partial skeletons representing the only known specimens of Aardonyx were excavated here, providing critical data on transitional locomotor anatomy.
 
-The profile follows the Early Jurassic upper Elliot Formation assignment of the Marc’s Quarry type assemblage. The original description did not provide a narrow numerical radiometric age for the quarry.
+The rocks belong to the Early Jurassic upper Elliot Formation. The original description gave no precise radiometric age for the quarry.
 
 ## Classification
 

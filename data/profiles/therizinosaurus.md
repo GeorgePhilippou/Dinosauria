@@ -78,10 +78,6 @@ parked:
 
 Therizinosaurus cheloniformis was a giant therizinosaurid from the Nemegt Formation, known mainly from enormous forelimbs and claws plus limited hindlimb material.
 
-Therizinosaurus cheloniformis is known primarily from enormous claws — the longest manual claws of any known animal, reaching nearly 1 metre along their outer curve. Found in the Late Cretaceous Nemegt Formation of Mongolia (~70 Ma), the animal was initially described as a giant turtle-like creature before additional material from relatives (therizinosaurs from China) revealed its true nature as a large, bizarre herbivorous theropod.
-
-Therizinosaurs represent one of the most dramatic evolutionary reversals in dinosaur history: derived from carnivorous coelurosaur ancestors, they evolved broad hips (convergent with ornithischians), leaf-shaped teeth and long necks suited for browsing vegetation. Therizinosaurus itself may have reached 9–10 metres, making it the largest known therizinosaur.
-
 ## Anatomy & life
 
 Therizinosaurus was one of the largest members of Therizinosauria, an unusual group of theropods that turned away from meat-eating. Its forelimbs were enormous: the complete arm of one referred specimen is about 2.4 metres long, and the hand claws reach around half a metre along their curve, the longest known from any land animal.

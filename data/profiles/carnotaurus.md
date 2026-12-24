@@ -59,7 +59,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Carnotaurus_skull_lateral_view.JPG"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=54533"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery"
@@ -73,10 +73,6 @@ parked:
 ## Overview
 
 Carnotaurus sastrei was a horned abelisaurid from the La Colonia Formation of Patagonia. Its single holotype is a nearly complete articulated skeleton with a skull and extensive skin impressions, providing exceptional anatomical evidence from one individual.
-
-Carnotaurus sastrei was a large Late Cretaceous abelisaurid from Patagonia with two thick bull-like brow horns, an extremely short deep skull, and the most vestigial forelimbs of any large non-avian theropod. Exceptional skin impressions preserve a mosaic of large boss-like scales and smaller flat scales, with no feather evidence — making it one of the best-documented theropod integument samples.
-
-The single known specimen, discovered by Bonaparte in 1984, is near-complete with skull, much of the vertebral column and extensive skin. As an abelisaurid it represents the South American apex predator lineage that evolved in Gondwanan isolation from the tyrannosaurs of the northern continents.
 
 ## Anatomy & life
 

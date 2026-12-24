@@ -61,7 +61,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/kentrosaurus.html"
   - cite: "Berlin mounted skeleton — Source page, creator details and reuse licence for the photograph of the composite mount."
     url: "https://commons.wikimedia.org/wiki/File:Kentrosaurus_aethiopicus_01.jpg"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: The Tendaguru excavation"
@@ -75,10 +75,6 @@ parked:
 ## Overview
 
 Kentrosaurus aethiopicus was a stegosaurid from the Tendaguru Formation of Tanzania. Abundant disarticulated remains from many individuals represent most of the skeleton and armour, but no single complete skeleton preserves the full sequence of plates and spikes.
-
-Kentrosaurus aethiopicus was Africa's answer to Stegosaurus — a smaller stegosaur (~5 m) from the Tendaguru Formation of Tanzania (~155–150 Ma) that replaced the broad plates of its North American cousin with a dramatic array of paired spikes running the length of its back and tail, plus a distinctive shoulder spike projecting laterally from each flank. Thousands of Kentrosaurus bones were excavated by German expeditions between 1909 and 1913.
-
-Biomechanical studies of the tail show that Kentrosaurus could swing its spiked tail with enough force to puncture bone — a defensive weapon significantly more dangerous than Stegosaurus's thagomizer. The shoulder spikes would have made approach from the flanks hazardous for any predator. As part of the Tendaguru fauna alongside Giraffatitan, it shows that the Late Jurassic stegosaur radiation extended across both Laurasia and Gondwana.
 
 ## Anatomy & life
 
@@ -130,7 +126,7 @@ No articulated armour series exists. The familiar arrangement is a composite bui
 
 ### How many individuals are represented?
 
-The quarry St bonebed yielded bones from dozens of animals, but because they were disarticulated, individual skeletons cannot be reassembled with confidence.
+The main bonebed, known as Quarry St, yielded bones from dozens of animals, but because they were disarticulated, individual skeletons cannot be reassembled with confidence.
 
 ### What was the tail for?
 

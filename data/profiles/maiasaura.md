@@ -68,7 +68,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Maiasaura_MOR.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38765"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: The discovery that changed palaeontology"
@@ -82,10 +82,6 @@ parked:
 ## Overview
 
 Maiasaura peeblesorum was a hadrosaurid from the Two Medicine Formation of Montana, documented by nesting grounds, eggs, juveniles, adults and large bonebeds.
-
-Maiasaura peeblesorum ("good mother lizard") transformed understanding of dinosaur parental behaviour. From the Late Cretaceous Two Medicine Formation of Montana (~76 Ma), nesting colonies preserving eggs, hatchlings and juveniles at different stages were discovered by Jack Horner and Bob Makela in 1978. The hatchlings' underdeveloped limb bones showed they were born helpless and required parental feeding in the nest — the first evidence of extended parental care in non-avian dinosaurs.
-
-The Maiasaura bonebeds in Montana are extraordinary: a single catastrophic event — possibly a volcanic ashfall — killed approximately 10,000 individuals in one horizon. This mass-death assemblage across a wide area provides bone histology data for the entire population, showing Maiasaura grew at rates comparable to modern large mammals rather than reptiles.
 
 ## Anatomy & life
 

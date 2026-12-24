@@ -14,7 +14,7 @@ found_in: [USA]
 fossil_record: 1
 fossil_record_note: "High for hadrosaurid identity; moderate for locomotion; low for cranial anatomy and fine phylogeny."
 classification: [Dinosauria, Ornithischia, Ornithopoda, Iguanodontia, Hadrosauroidea, Hadrosauridae, Saurolophinae]
-summary: "Hadrosaurus foulkii was a hadrosaurid from the Woodbury Formation of New Jersey. Its historic type is one incomplete skeleton without a skull; limb, pelvic and vertebral material supports a distinct hadrosaurid, but most details of the head must not be reconstructed as if directly known."
+summary: "Hadrosaurus foulkii was a hadrosaurid from the Woodbury Formation of New Jersey. Its historic type is one incomplete skeleton without a skull; limb, pelvic and vertebral material supports a distinct hadrosaurid, but most details of the head are unknown."
 image:
   file: Hadrosaurus reconstruction.jpg
   credit: "Jim, the Photographer from Springfield PA, United States of America · CC BY 2.0"

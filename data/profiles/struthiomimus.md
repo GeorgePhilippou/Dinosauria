@@ -74,10 +74,6 @@ parked:
 
 Struthiomimus altus was an ornithomimid from the Dinosaur Park Formation of Alberta, known from several partial skeletons including well-preserved limbs and hands.
 
-Struthiomimus altus ("ostrich mimic") was a large ornithomimosaur from the Campanian of Alberta (~75 Ma), reaching about 4.2 metres. As one of the better-known ornithomimosaurs, it has been at the centre of debates about the diet of these toothless, long-legged theropods — with hypotheses ranging from insectivory to herbivory to filter-feeding depending on the era of analysis.
-
-Current understanding, informed by bone microstructure, jaw mechanics and ecological comparisons, favours an omnivorous diet similar to modern ratite birds: plant material, insects, small vertebrates and occasional carrion. Struthiomimus was fast — likely capable of 50+ km/h — and this speed was its primary defence in a fauna that included the large tyrannosaur Gorgosaurus.
-
 ## Anatomy & life
 
 Struthiomimus was a lightly built theropod about four metres long with a small, toothless, beaked head on a long neck, slender arms ending in three long-clawed fingers, and long, powerful hindlimbs. Its name means ostrich mimic, and the body proportions really are close to those of a large flightless bird with a long tail added.

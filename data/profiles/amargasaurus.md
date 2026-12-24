@@ -22,11 +22,11 @@ related:
     why: An even shorter-necked dicraeosaurid from Jurassic Patagonia.
   - id: diplodocus
     why: Compare with a long-necked diplodocoid cousin of the more familiar body plan.
-summary: A short-necked sauropod from Early Cretaceous Argentina whose neck vertebrae carried paired spines taller than any other known dinosaur's, known from one good partial skeleton.
+summary: A short-necked sauropod from Early Cretaceous Argentina whose neck vertebrae carried very long paired spines, known from one good partial skeleton.
 image:
   file: Amargasaurus Reconstruction Fred Wierum.png
   alt: Life restoration of two Amargasaurus with tall paired spines along the neck
-  caption: Life restoration by Fred Wierum showing the neck spines as a keratin-covered display structure. The soft-tissue covering, colour and the displaying behaviour shown here are interpretive.
+  caption: Life restoration by Fred Wierum showing the neck spines as a horn-covered display structure, an idea that a 2022 bone study did not support. The soft-tissue covering, colour and the displaying behaviour shown here are interpretive.
   credit: "Fred Wierum · CC BY-SA 4.0"
 specimens:
   - id: MACN-N 15
@@ -54,7 +54,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Amargasaurus_cazaui_skeletal_by_Gunnar_Bivens.png"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=53960"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery"
@@ -69,19 +69,15 @@ parked:
 
 Amargasaurus cazaui was a dicraeosaurid sauropod from the La Amarga Formation of Argentina. One partial skeleton preserves much of the vertebral column, including paired, extremely tall cervical neural spines, plus skull and limb elements.
 
-Amargasaurus cazaui was a distinctive Early Cretaceous diplodocoid sauropod from Argentina (~130 Ma), with two parallel rows of tall neural spines running along its neck and back — the most dramatic spinal ornamentation of any sauropod. The spines could have supported a sail-like skin web, individual keratinous spines like a porcupine, or simply been covered in muscle — no soft-tissue evidence directly confirms which.
-
-At around nine metres Amargasaurus was modest-sized for a sauropod, making it more manoeuvrable than the giant Morrison Formation species. Its discovery in 1991 provided important information about the Early Cretaceous sauropod fauna of South America, a continent increasingly isolated from other landmasses as Pangaea continued to break apart.
-
 ## Anatomy & life
 
 Amargasaurus was a small sauropod by the standards of its group, probably around nine to ten metres long. It belonged to the dicraeosaurids, a family of diplodocoid sauropods with unusually short necks that appear to have browsed at low to moderate heights rather than reaching high into the canopy.
 
-Its defining feature is the neck. Each cervical vertebra carried a pair of extremely elongate neural spines that projected upwards and backwards, forming two rows along the neck that continued, at lower height, over the back. Bone microstructure suggests the spines were covered in a hard sheath, but whether they supported a skin sail, a keratin cover or something else is still argued, and their function is unknown.
+Its defining feature is the neck. Each cervical vertebra carried a pair of extremely elongate neural spines that projected upwards and backwards, forming two rows along the neck that continued, at lower height, over the back. A 2022 study of the bone tissue found no support for a horn sheath and favoured a skin sail with ligaments running between the spines. Other reconstructions have been proposed, and what the spines were for is unknown.
 
 The skull is only partly preserved, but the braincase shows that the head was habitually held with the snout angled downwards, consistent with low browsing. Its peg-like teeth, inferred from close relatives, would have stripped rather than chewed vegetation.
 
-- Paired neural spines on the neck vertebrae are the tallest known for any sauropod relative to body size.
+- Extremely long paired neural spines rose from the neck vertebrae.
 - A short neck for a sauropod, typical of dicraeosaurids, suggests feeding close to the ground.
 - Braincase anatomy indicates the head was carried with the snout angled downwards.
 
@@ -89,7 +85,7 @@ The skull is only partly preserved, but the braincase shows that the head was ha
 
 **Movement: Quadrupedal.** Fore- and hindlimb elements are preserved and show the columnar four-legged stance of all sauropods.
 
-**Appearance: Spines supported soft tissue.** Histology shows the spines bore a hard covering, but a sail, keratin sheath or fleshy ridge remain competing reconstructions.
+**Appearance: Probably a neck sail.** Bone tissue studied in 2022 argues against a horn covering and favours a sail of skin; colour and the sail's outline are unknown.
 
 ## Fossil record
 
@@ -102,7 +98,7 @@ The snout, most of the tail and the hands and feet are missing or poorly known, 
 Elongate neural spines provide the key evidence for its unusual neck and back profile.
 
 - The holotype is relatively complete for a dicraeosaurid but is not a full articulated skeleton.
-- The neural spines supported soft tissue, but competing sail, sheath and display reconstructions are not decisively resolved.
+- A sail is the reconstruction best supported by bone tissue, though no soft tissue itself is preserved.
 
 ## Where it lived
 
@@ -118,7 +114,7 @@ Amargasaurus is a dicraeosaurid, a family of short-necked diplodocoid sauropods 
 
 ### What covered the neck spines?
 
-Bone histology shows a hard outer covering, but a skin sail, horn-like sheaths and a fleshy crest have all been proposed. No soft tissue is preserved to settle the question.
+Horn-like sheaths, a fleshy crest or hump and a skin sail have all been proposed. A 2022 study of the bone tissue rejected the horn sheaths and supported a sail, but no soft tissue is preserved.
 
 ### What were the spines for?
 

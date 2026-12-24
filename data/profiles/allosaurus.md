@@ -93,10 +93,6 @@ parked:
 
 Allosaurus was a large allosaurid theropod abundant in the Morrison Formation of western North America. Many skulls and skeletons document its anatomy and growth, although the boundaries and diagnoses of named species remain under active revision.
 
-Allosaurus fragilis was the dominant predator of the Late Jurassic Morrison Formation, reaching nearly ten metres and 2.7 tonnes. Its wide-opening jaws were used in a distinctive axe-strike attack — driving the upper jaw downward into prey — rather than the crushing bite of a tyrannosaur, allowing it to wound and incapacitate animals far larger than itself.
-
-Dozens of specimens are known, making it one of the best-studied large theropods. The Cleveland-Lloyd Quarry in Utah has yielded over 70 individuals — probably a predator trap accumulation. Direct fossil evidence of predator-prey interaction with Stegosaurus survives as reciprocal bone injuries on both species.
-
 ## Anatomy & life
 
 Allosaurus was a large, two-legged meat-eater that lived across the floodplains of western North America in the Late Jurassic. Typical adults were about eight to nine metres long and weighed roughly one and a half to two tonnes; a few individuals were larger, and the upper end of its size range is still debated because the biggest bones are fragmentary or of contested identity.

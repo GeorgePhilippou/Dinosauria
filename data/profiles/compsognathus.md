@@ -67,7 +67,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Compsognathus_longipes_01.JPG"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38538"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery"
@@ -81,10 +81,6 @@ parked:
 ## Overview
 
 Compsognathus longipes was a small coelurosaur from the Tithonian lagoonal limestones of Germany and France. Two nearly complete skeletons of different sizes document its slender bipedal body; C. corallestris is generally treated as the same species.
-
-Compsognathus longipes was one of the smallest non-avian dinosaurs, about the size of a turkey (0.65–1 m), from the Late Jurassic Solnhofen Limestone of Germany (~150 Ma). For over a century it held the record as the smallest known dinosaur, and the first specimen described was the most complete theropod known at the time — providing crucial evidence that dinosaurs were slender, active animals rather than lumbering reptiles.
-
-The Solnhofen lagoon-margin environment where Compsognathus is found also preserves Archaeopteryx, and the similarity between the two — a small feathered theropod and a small non-feathered theropod of similar size — fuelled early debates about the origin of birds. Its stomach contents in both known specimens include small lizards, confirming it was a fast active predator.
 
 ## Anatomy & life
 

@@ -76,13 +76,9 @@ parked:
 
 Eoraptor lunensis was a small early saurischian from the Ischigualasto Formation of Argentina. A nearly complete holotype and additional partial specimens preserve much of the skeleton; modern analyses commonly place it near the base of Sauropodomorpha, though dinosaur-root relationships remain debated.
 
-Eoraptor lunensis ("dawn thief of the valley of the moon") is one of the earliest dinosaurs, from the Ischigualasto Formation of Argentina (~231 Ma). At 1.7 metres long and about 10 kg, it was a small, generalist predator-omnivore with a mixed dentition — leaf-shaped teeth for plant material and recurved teeth for flesh. Its exact position in the dinosaur tree has shifted repeatedly: originally considered a basal theropod, it is now placed as a basal sauropodomorph.
-
-The discovery of Eoraptor in 1991 by Paul Sereno's team, alongside Herrerasaurus and the ornithischian Pisanosaurus, confirmed that the major dinosaur lineages diverged rapidly from a common ancestor in the Late Triassic. Its mixed dentition — an omnivorous toolkit — may represent the ancestral dinosaur condition before the dietary specialisations of later groups evolved.
-
 ## Anatomy & life
 
-Eoraptor was a small, lightly built biped only about a metre long and perhaps ten kilograms in weight. It lived in the Ischigualasto valley about 230 million years ago alongside Herrerasaurus, Eodromaeus and a fauna dominated by rhynchosaurs, cynodonts and pseudosuchian archosaurs.
+Eoraptor was a small, lightly built biped about one and a half metres long and perhaps ten kilograms in weight. It lived in the Ischigualasto valley about 230 million years ago alongside Herrerasaurus, Eodromaeus and a fauna dominated by rhynchosaurs, cynodonts and pseudosuchian archosaurs.
 
 Its skull was low and slender with a long snout. The teeth are the puzzle: the front of the jaw carries leaf-shaped teeth like those of plant-eating sauropodomorphs, while further back they become recurved and serrated like a predator's. This mixture is often read as omnivory, but tooth shape alone cannot settle what it ate.
 

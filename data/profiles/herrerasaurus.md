@@ -66,7 +66,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/herrerasaurus.html"
   - cite: "Skull photograph — Source page, creator details and reuse licence for the skull image."
     url: "https://commons.wikimedia.org/wiki/File:Herrerasaurus_skull_def.jpg"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and systematic controversy"
@@ -80,10 +80,6 @@ parked:
 ## Overview
 
 Herrerasaurus ischigualastensis was an early predatory dinosaur from the Ischigualasto Formation of Argentina. Multiple skeletons, including complete skulls and very substantial postcrania, document a lightly built biped; whether herrerasaurids lie inside Theropoda or just outside the sauropodomorph-theropod split remains debated.
-
-Herrerasaurus was one of the largest predators of the Ischigualasto fauna, reaching six metres long around 231 million years ago. Its flexible intramandibular joint — a sliding articulation between the dentary and postdentary bones unique among early dinosaurs — allowed a powerful grip on struggling prey.
-
-Its phylogenetic position remains debated: most analyses treat it as either a basal saurischian (Herrerasauridae) or an early theropod. Either way it documents the very rapid ecological diversification of early dinosaurs in the Late Triassic of South America.
 
 ## Anatomy & life
 

@@ -83,10 +83,6 @@ parked:
 
 Troodon formosus was named from a single tooth collected in Montana. From 2017 the tooth was widely treated as insufficient to anchor the many skeletons historically assigned to Troodon, and those fossils were reassigned to Stenonychosaurus and other taxa. A 2025 study defended Troodon as valid, synonymised Stenonychosaurus with it and proposed a Two Medicine Formation skeleton as a neotype. That neotype requires ICZN action, so the issue is not presented as settled.
 
-Troodon formosus was a small Late Cretaceous coelurosaur from North America with unusually large brain-to-body ratio, large forward-facing eyes suggesting binocular vision, and sickle-shaped second toe claws. These features led Dale Russell's famous 1982 thought experiment imagining a "dinosauroid" — what Troodon might have evolved into had it survived — a humanoid figure with a large brain and bipedal stance.
-
-Troodon is now a complicated taxon: much material historically referred to it may belong to different animals, and recent analyses suggest the name may apply only to isolated teeth, with the skeletal material belonging to Stenonychosaurus. Regardless of nomenclature, troodontids represent the most neurologically sophisticated non-avian dinosaurs documented from the fossil record.
-
 ## Anatomy & life
 
 Troodon was named by Joseph Leidy in 1856 for one small, coarsely serrated tooth from the Judith River beds of Montana, one of the first dinosaurs named from North America. For over a century the tooth was compared with lizards and then with plant-eating dinosaurs before being recognised as belonging to a small theropod.
@@ -111,7 +107,7 @@ The only fossil securely attached to the name Troodon is the holotype tooth ANSP
 
 The holotype is a single tooth crown about a centimetre tall with large, hooked serrations. Referred material, if accepted, includes partial skulls, braincases, limb bones and vertebrae from the Dinosaur Park and Two Medicine formations, together with nests, eggs and embryonic bones.
 
-Everything beyond the tooth depends on a taxonomic argument. The panel treats the tooth as the secure evidence and the rest as provisionally referred.
+Everything beyond the tooth depends on a taxonomic argument: only the tooth is secure, and the rest is provisionally referred.
 
 Dental and partial skeletal evidence once grouped under Troodon has been split or reinterpreted in recent research.
 

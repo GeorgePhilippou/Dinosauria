@@ -66,7 +66,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Utahraptor_ungual_BYU.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=54557"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and the Jurassic Park connection"
@@ -80,10 +80,6 @@ parked:
 ## Overview
 
 Utahraptor ostrommaysorum was a giant dromaeosaurid from the Yellow Cat Member of the Cedar Mountain Formation, known from several incomplete individuals and a difficult multi-individual block.
-
-Utahraptor ostrommaysorum was the largest dromaeosaurid theropod known, reaching 5–7 metres and weighing an estimated 300–500 kg. From the early Early Cretaceous Cedar Mountain Formation of Utah (about 135 million years old), its discovery in 1991 — announced just as Jurassic Park was in production — provided real-world justification for the large "Velociraptors" depicted in the film.
-
-A remarkable Utahraptor bonebed in the Doelling's Bowl area of Utah preserves multiple individuals, including young, trapped in a quicksand-like deposit together. Whether this represents pack behaviour — the animals dying while hunting together — or independent individuals drawn to a prey carcass and individually becoming mired is debated, but the multi-individual deposit is one of the most significant large theropod bonebeds from the Early Cretaceous.
 
 ## Anatomy & life
 

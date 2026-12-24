@@ -74,10 +74,6 @@ parked:
 
 Suchomimus tenerensis was a baryonychine spinosaurid from the Elrhaz Formation of Niger, known from a partial skeleton representing much of the body but assembled from disarticulated material.
 
-Suchomimus tenerensis was a huge spinosaurid from the Early Cretaceous Sahara, with a skull shaped almost exactly like a modern gharial — long, narrow and packed with over 100 interlocking conical teeth suited to gripping fish. A low but distinct neural-spine sail ran along its back. Paul Sereno's team discovered it in Niger's Elrhaz Formation in 1997.
-
-As a close relative of Baryonyx, Suchomimus shares the same fish-specialist bauplan: a long narrow snout, large thumb claw and robust forelimbs. It shared its river-delta world with Nigersaurus, the giant crocodilian Sarcosuchus and a diverse fish fauna in what is now the central Sahara.
-
 ## Anatomy & life
 
 Suchomimus was a large predatory dinosaur from what is now the Ténéré Desert of Niger, described in 1998 from bones collected at Gadoufaoua in the Elrhaz Formation. The main skeleton belonged to an animal roughly ten metres long that was not fully grown; published body masses range from about two and a half to more than five tonnes, and none is well constrained.
@@ -107,7 +103,7 @@ The published estimate of about two thirds of the skeleton refers to the holotyp
 Long jaws, conical teeth and large claw support spinosaurid fish-eating adaptations.
 
 - Long jaws, conical teeth and large thumb claws support spinosaurid feeding specialisation.
-- Fish consumption is likely by comparison and anatomy, but a 5,000 kg point mass is unsupported.
+- Fish-eating is inferred from its anatomy and from its relative Baryonyx.
 
 ## Where it lived
 

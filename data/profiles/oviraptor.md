@@ -76,10 +76,6 @@ parked:
 
 Oviraptor philoceratops was an oviraptorid from the Djadokhta Formation of Mongolia, known from one incomplete skeleton with a crushed skull found beside a nest. Many complete museum reconstructions actually represent Citipati.
 
-Oviraptor philoceratops carries one of the most unfortunate names in palaeontology — "egg thief that loves ceratopsian eggs" — based on a misidentification. The original specimen was found next to a nest of eggs in Mongolia in 1923, assumed to be stealing from a Protoceratops nest. Decades later, embryos inside identical eggs were identified as Oviraptor itself — the animal was brooding its own clutch, not stealing Protoceratops eggs.
-
-This correction transformed understanding of oviraptorosaur behaviour: Oviraptor and its relatives were not nest raiders but careful parents, brooding their eggs in a posture identical to modern birds. Oviraptor is a crested oviraptorosaur from the Djadokhta Formation of Mongolia (~75 Ma), about 1.5–2 metres long with a prominent cranial crest of unknown function.
-
 ## Anatomy & life
 
 Oviraptor was a lightly built, bird-like theropod with a short, deep, toothless skull, long grasping hands and a crest of some kind above the snout. It lived in the dune fields of the Djadokhta Formation of Mongolia during the Campanian, alongside Protoceratops and Velociraptor. Estimates of around one and a half to two metres in length come from the single incomplete skeleton.

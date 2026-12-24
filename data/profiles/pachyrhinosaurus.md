@@ -83,10 +83,6 @@ parked:
 
 Pachyrhinosaurus was a centrosaurine ceratopsid represented by three named North American species and large bonebeds. The type species P. canadensis was named from the St. Mary River Formation of Alberta, with referred material from the Horseshoe Canyon Formation, and bears a thick nasal boss rather than a conventional nasal horn.
 
-Pachyrhinosaurus ("thick-nosed lizard") was a large centrosaurine ceratopsid from the late Campanian and early Maastrichtian of Alberta and Alaska (~73–69 Ma), unusual for lacking a prominent nasal horn in adults — instead bearing a thick bony boss on the nose and a prominent frontal boss between the eyes. Three species are known, including P. perotorum from Alaska, which lived north of the Arctic Circle.
-
-The Alaskan Pachyrhinosaurus population provides some of the best evidence that large dinosaurs could inhabit polar regions: the North Slope of Alaska was above the Arctic Circle at ~70 Ma, and Pachyrhinosaurus experienced months of polar darkness and cool temperatures, demonstrating that at least some dinosaurs could thrive in conditions far from the subtropical environments typically imagined.
-
 ## Anatomy & life
 
 Pachyrhinosaurus was a large, four-legged horned dinosaur of the centrosaurine group that lived in western North America during the last part of the Cretaceous. Adults were about six to eight metres long, with a deep body, a short tail and a heavy skull carrying a parrot-like beak and batteries of shearing teeth.
@@ -123,7 +119,7 @@ Bosses instead of long nose horns and rich bonebeds document centrosaurine diver
 
 Late Cretaceous northern floodplain environments, including high-latitude ecosystems.
 
-The genus-level range spans late Campanian P. lakustai through Maastrichtian P. canadensis and P. perotorum; species ages must not be merged.
+The genus-level range spans late Campanian P. lakustai through Maastrichtian P. canadensis and P. perotorum; each species has its own, narrower age.
 
 ## Classification
 

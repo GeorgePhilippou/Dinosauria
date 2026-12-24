@@ -90,10 +90,6 @@ parked:
 
 Massospondylus carinatus was a common Early Jurassic sauropodomorph of southern Africa, known from many partial and articulated skeletons, skulls, embryos and juvenile material.
 
-Massospondylus was a large herbivorous to omnivorous sauropodomorph dinosaur that lived during the Early Jurassic, in what is now South Africa, Lesotho, and Zimbabwe. Estimated at around 4 metres in length, it moved on two or four legs depending on activity, with rounded front teeth and flat back teeth suited to processing tough plant material. It also swallowed stones (gastroliths) to help grind food in its stomach. The type species is Massospondylus carinatus.
-
-Named by Richard Owen in 1854 from material collected in South Africa, Massospondylus is one of the most completely known early sauropodomorphs, with abundant material including juveniles, embryos, and adults. Embryos discovered in 1978 from nests in the Elliot Formation represent the oldest known dinosaur embryos and provide direct evidence of parental nesting behaviour in early dinosaurs, making Massospondylus one of the most scientifically important Early Jurassic dinosaurs.
-
 ## Anatomy & life
 
 Massospondylus was a lightly built sauropodomorph with a long neck, small head and a long tail, typically four to six metres long as an adult. It was among the most common large animals of Early Jurassic southern Africa, and its remains are found across the upper Elliot and Clarens formations.
@@ -102,7 +98,7 @@ Its skull has been described in detail from CT scans of several specimens. The l
 
 Nests with clutches of eggs containing embryos, together with hatchlings, juveniles and adults, give a growth series that few dinosaurs can match. Bone histology shows growth rates varied markedly between individuals, and biomechanical studies favour bipedal walking in adults.
 
-- A complete growth series from embryo to adult is known, including the oldest dinosaur embryos yet described.
+- A complete growth series from embryo to adult is known, including some of the oldest dinosaur embryos known.
 - Cranial anatomy is established from multiple skulls studied by CT scanning.
 - Adults are interpreted as habitually bipedal on current biomechanical evidence.
 

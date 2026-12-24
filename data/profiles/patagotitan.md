@@ -13,7 +13,7 @@ diet: Herbivore
 posture: on four legs
 found_in: [Argentina]
 fossil_record: 3
-fossil_record_note: Composite completeness and giant size must not be assigned to one complete individual.
+fossil_record_note: The skeleton is a composite of several animals, not one complete individual.
 classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauria, Lognkosauria]
 summary: Patagotitan mayorum was a giant titanosaur from the Cerro Barcino Formation of Patagonia, represented by partial skeletons from at least six individuals accumulated at one locality.
 image:

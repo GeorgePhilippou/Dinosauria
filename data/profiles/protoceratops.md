@@ -66,7 +66,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Protoceratops_AMNH_6417_mounted.png"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38848"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Andrews and the first eggs"
@@ -81,17 +81,13 @@ parked:
 
 Protoceratops andrewsi was a sheep-sized neoceratopsian from the Djadokhta Formation of Mongolia, known from abundant skulls and skeletons across growth stages.
 
-Protoceratops andrewsi was a small sheep-sized ceratopsian (~1.8 m) from the Campanian of Mongolia (~75 Ma), known from hundreds of specimens including eggs, embryos and every growth stage — the most complete growth series of any non-avian dinosaur outside Psittacosaurus. Roy Chapman Andrews' 1923 American Museum expeditions found the first dinosaur eggs ever confirmed as such alongside Protoceratops nests.
-
-A famous specimen preserves Protoceratops and Velociraptor locked together in combat — the "Fighting Dinosaurs" — killed and buried simultaneously during a sandstorm or collapsing dune. Protoceratops had a neck frill but no horns — the skull shows the developmental trajectory from small frill in juveniles to large frill in adults, with males likely having larger frills than females.
-
 ## Anatomy & life
 
 Protoceratops was a stocky, four-legged plant-eater about the size of a sheep, with a parrot-like beak, a broad bony frill at the back of the skull and no true horns. It lived in the sand-dune and oasis landscapes recorded by the Djadokhta Formation of Mongolia and equivalent rocks in Inner Mongolia during the Campanian.
 
 Adults reached roughly two metres in length, and hundreds of specimens from hatchlings to old individuals let palaeontologists trace how the frill and nasal boss enlarged with age. Whether the differences seen among adult frills reflect males and females has been tested statistically and not confirmed.
 
-Protoceratops is also famous for what happened around it. The Fighting Dinosaurs specimen preserves one locked in combat with a Velociraptor, and a nest of fifteen juveniles shows that young animals stayed together after hatching. The eggs once attributed to it, however, turned out to belong to the oviraptorosaur Oviraptor.
+Protoceratops is also famous for what happened around it. The Fighting Dinosaurs specimen preserves one locked in combat with a Velociraptor, and a nest of fifteen juveniles shows that young animals stayed together after hatching. The eggs once attributed to it, however, turned out to belong to oviraptorids, relatives of Oviraptor.
 
 - A short, deep skull with a hooked beak, cheek teeth in shearing batteries and a frill that grew larger with age.
 - Hundreds of individuals across all growth stages, one of the best growth series for any dinosaur.

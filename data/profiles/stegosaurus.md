@@ -79,7 +79,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/studying-stegosaurus-skeleton.html"
   - cite: "Wikimedia Commons: image file page"
     url: "https://commons.wikimedia.org/wiki/File:Stegosaurus_ungulatus.png"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Plates along the back"
@@ -95,10 +95,6 @@ parked:
 ## Overview
 
 Stegosaurus was a large stegosaur from the Morrison Formation, known from multiple species and many partial to nearly complete skeletons, including articulated plates and tail spikes.
-
-Stegosaurus was a Late Jurassic thyreophoran from western North America. Its two most recognisable features are the alternating plates along the back and the spiked tail used for defence.
-
-NHM describes a slow-moving plant-eater with small leaf-shaped teeth. The local DK guide also highlights the Morrison Formation record, including important Stegosaurus material from Dinosaur National Monument.
 
 ## Anatomy & life
 

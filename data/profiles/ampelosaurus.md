@@ -94,10 +94,6 @@ parked:
 
 Ampelosaurus atacis was an early Maastrichtian titanosaur from the Bellevue bonebed in southern France. The holotype is three connected dorsal vertebrae, while abundant referred material includes other vertebrae, girdle and limb bones, teeth and several forms of osteoderm. The bonebed contains multiple individuals, but not every titanosaur bone from Bellevue can automatically be assigned to Ampelosaurus.
 
-Ampelosaurus atacis was a titanosaurian sauropod from the Late Cretaceous of southern France and Spain. Estimated at about 15 metres in length, it is known from teeth, postcranial bones, and notably osteoderms — bony dermal armour — preserved in the Marnes Rouges Inférieures Formation of the Aude region. It inhabited the coastal lowlands of the Ibero-Armorican island landmass during the final stages of the Cretaceous.
-
-Named by Le Loeuff in 1995, Ampelosaurus is classified within Lirainosaurinae, a group of European titanosaurs. The presence of osteoderms in an otherwise modestly-sized titanosaur makes it a valuable taxon for studying the evolution of armour in sauropods. It is one of the best-known European Late Cretaceous sauropods, with material recovered from multiple sites in France and Spain.
-
 ## Anatomy & life
 
 Ampelosaurus was a medium-sized titanosaur that lived in southern France around 71 million years ago, when much of Europe was an archipelago of islands. It had the classic sauropod build of a long neck and tail, a deep body and pillar-like legs, and its skin was studded with bony osteoderms of several shapes.
@@ -134,7 +130,7 @@ Because the bones were not found in association, assigning every element to Ampe
 
 The type locality of Ampelosaurus, yielding teeth, vertebrae, limb bones, and dermal osteoderms that define the genus.
 
-The headline age is restricted to the early Maastrichtian Bellevue type locality. Wider French and Spanish referrals need specimen-level taxonomic review and should not silently extend the range of the genus.
+The Bellevue beds are early Maastrichtian. Bones from other sites in France and Spain have been referred to the genus, but those identifications are less secure.
 
 ## Classification
 

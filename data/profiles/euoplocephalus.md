@@ -66,7 +66,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/euoplocephalus.html"
   - cite: "Skulls AMNH 5405 and ROM 1930 — Source page, creator details and reuse licence for the published skull photographs."
     url: "https://commons.wikimedia.org/wiki/File:Euoplocephalus_skulls.png"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and abundance"
@@ -80,10 +80,6 @@ parked:
 ## Overview
 
 Euoplocephalus tutus was an ankylosaurid from the Dinosaur Park Formation of Alberta and Montana. Multiple skulls and partial skeletons document a broad, armoured quadruped with a tail club, but modern revision removed many historic specimens into Anodontosaurus, Dyoplosaurus and Scolosaurus.
-
-Euoplocephalus tutus was the most completely known ankylosaurid — a heavily armoured tanklike dinosaur from the Campanian of Alberta (~76–75 Ma), about six metres long. Every part of its body, including the eyelids, was armoured with fused bony plates. Its large tail club, formed by fused vertebrae and surrounded by massive bony knobs, could generate forces sufficient to break the fibula of a large theropod.
-
-Euoplocephalus is known from over 40 specimens across multiple formations, making it the most commonly found ankylosaurid in North America. Despite this abundance, most specimens are disarticulated — the heavy, dense body tends to sink and disarticulate in water — and a complete skeleton in natural articulation has not yet been found.
 
 ## Anatomy & life
 

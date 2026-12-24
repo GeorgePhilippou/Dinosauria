@@ -61,7 +61,7 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38801"
   - cite: "NHM: Scelidosaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/scelidosaurus.html"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and Owen's description"
@@ -75,10 +75,6 @@ parked:
 ## Overview
 
 Scelidosaurus harrisonii was an early armoured ornithischian from the Charmouth Mudstone Formation of Dorset, known from several skeletons including a nearly complete skull and postcranium.
-
-Scelidosaurus harrisonii is one of the earliest armoured dinosaurs — an Early Jurassic ornithischian from the Charmouth Mudstone Formation of Dorset, England (~193 Ma). At about four metres, it bore rows of bony scutes (osteoderms) embedded in the skin along its back — the most complete armoured dinosaur from the Early Jurassic. Its exact position as either an early thyreophoran (Stegosauria/Ankylosauria ancestor) or a basal ornithischian outside Thyreophora is debated.
-
-Scelidosaurus is historically significant as the first complete dinosaur skeleton to be described in scientific detail, predating the complete Iguanodon material from Belgium. Richard Owen described it in 1861 from marine sediment — the animal had drifted out to sea after death and been preserved in limestone nodules on the Jurassic coast.
 
 ## Anatomy & life
 

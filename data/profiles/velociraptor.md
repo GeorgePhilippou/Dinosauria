@@ -79,7 +79,7 @@ sources:
     url: "https://www.ivpp.cas.cn/sourcedb/zw/rck/yjy/200908/P020140313543281878681.pdf"
   - cite: "Wikimedia Commons: image file page"
     url: "https://commons.wikimedia.org/wiki/File:Velociraptor_Restoration.png"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Real animal, not the movie version"
@@ -96,13 +96,9 @@ parked:
 
 Velociraptor mongoliensis was a small dromaeosaurid from the Djadokhta Formation of Mongolia, known from several skulls and partial skeletons including the Fighting Dinosaurs specimen.
 
-Velociraptor was a small dromaeosaurid theropod from Late Cretaceous Mongolia. It was far smaller than its film reputation: about 1.8 metres long and approximately 15 kilograms — roughly the size and weight of a large turkey.
-
-The evidence points to an agile feathered predator with grasping hands, a stiffened balancing tail and a large sickle-shaped claw on each second toe.
-
 ## Anatomy & life
 
-Velociraptor was a small, lightly built predator about two metres long and roughly the weight of a large dog. It had a long, low skull with a slightly upturned snout, grasping hands, and an enlarged sickle-shaped claw on the second toe of each foot that was held clear of the ground.
+Velociraptor was a small, lightly built predator about two metres long, much of that tail, and roughly the weight of a turkey. It had a long, low skull with a slightly upturned snout, grasping hands, and an enlarged sickle-shaped claw on the second toe of each foot that was held clear of the ground.
 
 It lived in a semi-arid landscape of dunes and seasonal streams in what is now the Gobi Desert. Knobs on the forearm bones show that it carried long feathers on its arms, and it was almost certainly feathered over the body, although it could not fly.
 

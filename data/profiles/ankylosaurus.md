@@ -69,7 +69,7 @@ sources:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2726940/"
   - cite: "The Anatomical Record: finite element analyses of ankylosaurid tail clubs"
     url: "https://anatomypubs.onlinelibrary.wiley.com/doi/10.1002/ar.20987"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and incomplete record"
@@ -83,10 +83,6 @@ parked:
 ## Overview
 
 Ankylosaurus magniventris was a very large ankylosaurid from latest Cretaceous rocks of western North America. Several incomplete skeletons and skulls collectively document its broad body, armour and tail club, but no single complete skeleton is known.
-
-Ankylosaurus magniventris was the largest known ankylosaurid, reaching about six to eight metres, from the latest Cretaceous Hell Creek Formation (~68–66 Ma). Its massive bony tail club — formed by two large oval knobs fused to a rigid tail handle — could swing laterally to deliver bone-breaking blows to attacking Tyrannosaurus. Ankylosaurus was one of the last surviving non-avian dinosaurs before the K-Pg mass extinction.
-
-Despite being the most famous ankylosaur, Ankylosaurus is known from surprisingly little material: three incomplete skulls and fragmentary postcranial remains. No complete skeleton exists. Most popular reconstructions are based heavily on the better-known Euoplocephalus, which is known from dozens of specimens and is a close but smaller relative.
 
 ## Anatomy & life
 

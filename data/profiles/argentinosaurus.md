@@ -72,7 +72,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Argentinosaurus_Holotype_PLoS_ONE.png"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=66645"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery"
@@ -86,10 +86,6 @@ parked:
 ## Overview
 
 Argentinosaurus huinculensis was a giant titanosaur from the Huincul Formation of Patagonia. Despite its fame, it is known from a small set of enormous vertebrae, ribs and limb-girdle elements; precise maximum length and mass are highly extrapolative.
-
-Argentinosaurus huinculensis is one of the candidates for the largest land animal that has ever existed, from the Cenomanian of Patagonia (~96 Ma). Known from fragmentary remains — several dorsal vertebrae, a tibia and rib fragments — size estimates based on scaling from these elements suggest a body length of 30–40 metres and a mass of 70–80 tonnes or more, though the uncertainty ranges are very wide given the incompleteness of the material.
-
-The fragmentary nature of Argentinosaurus makes precise size determination difficult, and it has been challenged for the "largest dinosaur" title by Patagotitan mayorum (described 2017, known from much more complete material) and possibly Notocolossus. What is clear is that Argentinosaurus represents the upper end of titanosaur gigantism, living in the same ecosystem as the giant theropod Giganotosaurus.
 
 ## Anatomy & life
 
@@ -119,7 +115,7 @@ The lower-leg bone was described as a tibia but is generally reinterpreted as a 
 
 Gigantic vertebrae and limb bones are the basis for its extreme size estimates.
 
-- The holotype includes several dorsal vertebrae, part of the sacrum, an anterior caudal, ribs and a right tibia.
+- The holotype includes several dorsal vertebrae, part of the sacrum, an anterior caudal, ribs and a right lower-leg bone.
 - A giant femoral shaft often discussed with it is not securely associated with the holotype.
 
 ## Where it lived

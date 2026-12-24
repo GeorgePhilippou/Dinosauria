@@ -71,7 +71,7 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38670"
   - cite: "Wikipedia: Mamenchisaurus"
     url: "https://en.wikipedia.org/wiki/Mamenchisaurus"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and Naming"
@@ -87,10 +87,6 @@ parked:
 ## Overview
 
 Mamenchisaurus is a historically broad genus of long-necked Chinese eusauropods. The type species M. constructus is based on a partial skeleton from the Sichuan Basin; other named species differ greatly in completeness and may not form a natural genus.
-
-Mamenchisaurus was a massive herbivorous sauropod dinosaur famous for possessing one of the longest necks relative to body size of any known animal, with the neck comprising nearly half the total body length. It lived during the Late Jurassic, with some species possibly extending into the Early Cretaceous, in the Sichuan Basin and Yunnan Province of China. Various species ranged from roughly 15 to 26 metres in length, with some fragmentary evidence suggesting individuals potentially approaching 35 metres.
-
-Named by Young (C.C. Yang) in 1954 based on material from Mamenchi Ferry on the Jinsha River in Sichuan, Mamenchisaurus belongs to the Mamenchisauridae, a family of Eurasian sauropods characterised by extremely elongated necks with numerous cervical vertebrae. Numerous species have been assigned to the genus over the decades, though the validity of many of these species assignments has been questioned and the taxonomy remains partially unsettled.
 
 ## Anatomy & life
 
@@ -116,7 +112,7 @@ Mamenchisaurus is well represented as a whole, but unevenly. The type species M.
 
 The type species preserves vertebrae, including part of the neck, with ribs, pelvic and limb elements. M. hochuanensis adds a near-complete postcranial skeleton with nineteen cervicals and a tail club; M. youngi adds a near-complete skeleton with skull. M. sinocanadorum is represented by skull bones and a few neck vertebrae.
 
-Because the best skull, the best neck and the type material belong to different species, no single individual shows the whole animal, and measurements should not be combined across species.
+Because the best skull, the best neck and the type material belong to different species, no single individual shows the whole animal, so measurements from different species cannot safely be combined.
 
 - Several species preserve substantial skeletons, but no single completeness claim applies to the whole genus.
 - The extraordinary neck length is directly supported in some species; the largest whole-body estimates depend on scaling incomplete individuals.
@@ -124,9 +120,9 @@ Because the best skull, the best neck and the type material belong to different 
 
 ## Where it lived
 
-Multiple species of Mamenchisaurus have been described from this Late Jurassic formation, including the type species M. constructus.
+Most species come from Middle to Late Jurassic rocks of the Sichuan Basin in south-western China, including the type species M. constructus.
 
-The range is restricted to well-supported Middle-Late Jurassic Chinese species; Early Cretaceous and non-Chinese referrals are not used to extend it.
+Referrals of Early Cretaceous or non-Chinese fossils are doubtful.
 
 ## Classification
 

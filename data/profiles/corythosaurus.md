@@ -66,7 +66,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Corythosaurus_AMNH.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38760"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery"
@@ -80,10 +80,6 @@ parked:
 ## Overview
 
 Corythosaurus casuarius was a helmet-crested lambeosaurine hadrosaurid from the Dinosaur Park Formation of Alberta. Many skulls and skeletons across growth stages, including skin impressions, document its anatomy and the dramatic ontogenetic growth of its hollow crest.
-
-Corythosaurus casuarius ("helmeted lizard") was a large crested hadrosaur from the Campanian of Alberta (~77–75 Ma), reaching about nine metres and distinguished by a tall, thin helmet-like hollow crest on the skull. The crest contained looping nasal passages that may have allowed deep, resonant calls — the most well-supported hypothesis for hollow hadrosaur crests generally.
-
-Exceptional preservation of Corythosaurus skin impressions reveals a complex mosaic of large polygonal scales and smaller tubercles. The crest shape changed through ontogeny: juveniles had small rounded crests, young adults showed intermediate forms and large adults had the full helmet. This ontogenetic change helps distinguish Corythosaurus from the closely related Lambeosaurus.
 
 ## Anatomy & life
 

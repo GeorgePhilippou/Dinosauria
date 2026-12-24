@@ -71,7 +71,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Plateosaurus_Skelett_1.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38644"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and abundance"
@@ -85,10 +85,6 @@ parked:
 ## Overview
 
 Plateosaurus was a large non-sauropodan sauropodomorph from Late Triassic Europe, represented by many skeletons and bonebed assemblages. Species-level nomenclature, especially P. engelhardti versus P. trossingensis, has a complex history.
-
-Plateosaurus engelhardti was one of the most successful dinosaurs of the Late Triassic — a large prosauropod reaching up to seven metres, known from over 100 individuals across central Europe (Germany, France, Switzerland). It was a committed biped that could not walk on four legs, despite early reconstructions showing a quadrupedal posture, and its body plan presages the giant sauropods that would evolve from its lineage.
-
-Mass-death sites in Germany and Switzerland — where dozens of individuals of all sizes are found together — suggest many individuals became mired in soft ground, possibly during seasonal migrations toward water in a semi-arid Triassic landscape. Bone texture studies show that Plateosaurus grew more like a reptile (variable growth rate) than like a bird or mammal (rapid determinate growth).
 
 ## Anatomy & life
 

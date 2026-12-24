@@ -82,7 +82,7 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38683"
   - cite: "NHM: Alamosaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/alamosaurus.html"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and Naming"
@@ -98,10 +98,6 @@ parked:
 ## Overview
 
 Alamosaurus sanjuanensis was a titanosaurian sauropod from Maastrichtian rocks of the south-western United States. The name is founded on an isolated shoulder blade. Many partial skeletons, vertebrae and limb bones have historically been referred to it, but the extent of that referred material is now under renewed taxonomic debate. It is one of the youngest named sauropods from North America, not the continent's only Late Cretaceous sauropod occurrence.
-
-Alamosaurus sanjuanensis was a titanosaurian sauropod that lived in what is now the southwestern United States and northern Mexico during the latest Cretaceous, approximately 70–66 million years ago. Estimates of its length reach up to 21 metres, with some analyses suggesting it could approach the size of the largest known sauropods. It is remarkable for being the only sauropod known from the Late Cretaceous of North America, a continent from which sauropods had been largely absent for tens of millions of years.
-
-Named by Gilmore in 1922, Alamosaurus belongs to the family Saltasauridae within Titanosauria and is one of the best-represented Late Cretaceous sauropods in North America, with dozens of occurrences recorded across Utah, New Mexico, Texas, and Mexico. Its reappearance in North America has been linked to a land connection with South America, where titanosaurs remained abundant throughout the Cretaceous.
 
 ## Anatomy & life
 
@@ -139,7 +135,7 @@ Because the holotype is so incomplete, referrals depend on overlapping bones and
 
 Multiple Alamosaurus specimens including large individuals have been recovered here, making this one of the richest sites for the genus.
 
-Secure and widely accepted records are Maastrichtian. Some older south-western North American sauropod material has been referred to Alamosaurus, but those referrals should not extend the headline range without specimen-level review.
+Secure and widely accepted records are Maastrichtian. Some older south-western North American sauropod material has been referred to Alamosaurus, but those identifications, and the older age they would imply, have not been confirmed.
 
 ## Classification
 

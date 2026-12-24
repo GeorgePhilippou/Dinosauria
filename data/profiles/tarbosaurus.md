@@ -68,7 +68,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Tarbosaurus_holotype_skull.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=53224"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and taxonomy"
@@ -82,10 +82,6 @@ parked:
 ## Overview
 
 Tarbosaurus bataar was a large tyrannosaurine from the Nemegt Formation of Mongolia, known from numerous skulls and skeletons across growth stages.
-
-Tarbosaurus bataar was the apex predator of the Late Cretaceous Nemegt Formation of Mongolia (~70 Ma) — the Asian ecological equivalent of Tyrannosaurus, reaching similar size and filling an identical predatory role in a contemporaneous but geographically distinct ecosystem. Its skull is proportionally even narrower than T. rex and its forelimbs particularly reduced.
-
-Whether Tarbosaurus should be synonymised with Tyrannosaurus (as T. bataar) has been debated since the 1990s. Most current analyses treat them as separate genera based on consistent skull proportions, biogeography and the principle that combining them would require unexplained intercontinental dispersal. The Beringian land bridge may have allowed some exchange, but differences between the two are well supported.
 
 ## Anatomy & life
 

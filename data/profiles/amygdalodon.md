@@ -75,10 +75,6 @@ parked:
 
 Amygdalodon patagonicus is an early sauropod from the Cerro Carnerero Formation of Patagonia, dated from the late Toarcian to early Aalenian across the Early–Middle Jurassic boundary. Its type assemblage is fragmentary and mixed: the sauropod bones represent at least two individuals, and one included element belongs to an indeterminate vertebrate. A posterior dorsal vertebra was selected as the lectotype.
 
-Amygdalodon patagonicus was an early sauropod dinosaur from the Middle Jurassic of Patagonia, Argentina. Reaching an estimated length of about 15 metres, it is known from a single partial skeleton recovered from the Cerro Carnerero Formation of Chubut Province. It is one of the earliest known South American sauropods, making it significant for understanding the origins of the group in Gondwana.
-
-Named by Cabrera in 1947, Amygdalodon is placed within Gravisauria, a clade of relatively primitive eusauropods. Its diagnostic material is limited primarily to vertebrae and a few other elements, rendering many aspects of its anatomy uncertain. Nevertheless, its early age and South American provenance make it a scientifically important, if fragmentary, member of the early sauropod fossil record.
-
 ## Anatomy & life
 
 Amygdalodon was an early sauropod that lived in Patagonia around the boundary between the Early and Middle Jurassic. Its name means "almond tooth", after the broad, spoon-shaped teeth that were among the first bones found.
@@ -112,7 +108,7 @@ Because the assemblage is mixed and disarticulated, only features of the lectoty
 
 ## Where it lived
 
-The only known Amygdalodon specimen — a partial skeleton including vertebrae and other elements — was found here, making this the type locality of the genus.
+All the known Amygdalodon bones and teeth come from this locality in Chubut Province.
 
 Updated Museo de La Plata catalogue data report a late Toarcian–early Aalenian age. This crosses the Early–Middle Jurassic boundary, so a single period label is necessarily a simplification.
 

@@ -74,7 +74,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Ceratosaurus_nasicornis_reconstruction_gilmore_1920.png"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38600"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery"
@@ -88,10 +88,6 @@ parked:
 ## Overview
 
 Ceratosaurus nasicornis was a horned ceratosaurian theropod from the Morrison Formation of western North America. The holotype preserves a skull and much of the skeleton; additional specimens improve coverage, while several proposed species and referrals remain disputed.
-
-Ceratosaurus nasicornis was a medium-large Late Jurassic theropod of the Morrison Formation, about six metres long, recognised by a prominent nasal horn, smaller paired brow horns, and a unique row of small osteoderms along the dorsal midline. It coexisted with the larger and more common Allosaurus.
-
-Ceratosaurus belongs to Ceratosauria — a lineage that diverged from the main tetanuran theropods early in the Jurassic. Its comparatively longer teeth and possible association with fish-bearing deposits have led to suggestions of a partially aquatic hunting strategy, though this remains debated.
 
 ## Anatomy & life
 

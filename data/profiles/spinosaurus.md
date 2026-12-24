@@ -100,10 +100,6 @@ parked:
 
 Spinosaurus aegyptiacus was a very large spinosaurid theropod from Cenomanian North Africa. Its long narrow jaws, conical teeth, retracted nostrils, dense bones and deep tail show strong association with aquatic prey and habitats. How it fed remains actively disputed: proposed underwater pursuit and diving conflict with biomechanical analyses favouring wading or surface feeding.
 
-Spinosaurus was a giant spinosaurid theropod from North Africa, with long neural spines forming a sail-like structure along its back. NHM places it at around 14 metres long and 7.4 tonnes.
-
-It is one of the clearest cases where a dinosaur page needs caveats: new fossils have changed reconstructions dramatically, especially around its hind limbs, tail and how aquatic it really was.
-
 ## Anatomy & life
 
 Spinosaurus was an enormous theropod of the Cenomanian river systems of North Africa, estimated at around fourteen metres long. Its skull was long and narrow like a crocodile's, with conical teeth and nostrils set well back, and tall spines on its back supported a sail more than a metre high.
@@ -142,7 +138,7 @@ Conical teeth, long jaws, tall neural spines and later tail material drive debat
 
 Cretaceous North African river and coastal systems rich in fish and aquatic prey.
 
-The age given here follows Cenomanian material from the Bahariya Formation and Kem Kem Group. Isolated spinosaurid material should not automatically extend the species range.
+The main material is Cenomanian, from the Bahariya Formation and Kem Kem Group. Isolated spinosaurid bones from other rocks may belong to different animals.
 
 ## Classification
 

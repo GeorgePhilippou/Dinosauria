@@ -70,7 +70,7 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38766"
   - cite: "NHM: Parasaurolophus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/parasaurolophus.html"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery"
@@ -84,10 +84,6 @@ parked:
 ## Overview
 
 Parasaurolophus was a long-crested lambeosaurine hadrosaurid from western North America, represented by three named species with several skulls and partial skeletons.
-
-Parasaurolophus walkeri bore the most distinctive cranial crest of any hadrosaur — a long, hollow tube curving backwards from the skull, in large adults reaching over one metre. The crest contained a looping nasal passage connected to the respiratory tract; when air was blown through it, the crest would have produced a deep, foghorn-like resonance specific to each species and sex, used for communication across the forested Late Cretaceous floodplains.
-
-Three species are recognised from the Late Campanian of North America (~76–73 Ma), differing in crest length and shape. Computer modelling of the nasal passage geometry has allowed researchers to synthesise the probable call of Parasaurolophus — the most direct acoustic reconstruction of any prehistoric animal — producing a low-frequency sound in the 30–80 Hz range.
 
 ## Anatomy & life
 
@@ -119,7 +115,7 @@ Crest anatomy is central to sound, display and species-recognition interpretatio
 
 - The hollow crest contains nasal passages and changed shape during growth.
 - Acoustic resonance and visual display are well-supported functional hypotheses, but exact calls cannot be recovered.
-- Species differ in crest curvature and stratigraphic distribution and should not be merged into one skeleton.
+- Species differ in crest curvature and stratigraphic distribution and are known from separate material.
 
 ## Where it lived
 

@@ -57,7 +57,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/dilophosaurus.html"
   - cite: "Holotype skull figure — Source page, creator details and reuse licence for the figure of UCMP 37302."
     url: "https://commons.wikimedia.org/wiki/File:Dilophosaurus_holotype_skull.png"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and naming"
@@ -71,10 +71,6 @@ parked:
 ## Overview
 
 Dilophosaurus wetherilli was a large early theropod from the Kayenta Formation of Arizona. Several partial skeletons, including substantial skull material, document paired cranial crests and a powerful bipedal predator very unlike its fictionalised venom-spitting portrayal.
-
-Dilophosaurus was a large Early Jurassic theropod from Arizona, about six metres long, bearing two thin parallel bony crests along the skull roof. These were display structures — far too fragile for combat — and Dilophosaurus was one of the largest terrestrial predators of its time at ~193 million years ago.
-
-The Jurassic Park portrayal of Dilophosaurus with an expandable neck frill and venom is entirely fictional; no fossil evidence supports either feature. The notch in its upper jaw between the premaxilla and maxilla once led to scavenging hypotheses, since largely refuted by biomechanical analysis.
 
 ## Anatomy & life
 

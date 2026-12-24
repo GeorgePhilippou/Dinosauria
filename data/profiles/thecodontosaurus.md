@@ -76,7 +76,7 @@ A detailed study of its braincase suggests it had good balance and agility, and 
 
 - The fourth dinosaur ever named, and the first from the Triassic.
 - A small, two-legged early relative of the giant sauropods.
-- Known from a brain cavity and inner ear reconstructed from its braincase.
+- Its brain cavity and inner ear have been reconstructed from the braincase.
 
 ## Fossil record
 

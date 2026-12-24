@@ -68,7 +68,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/gorgosaurus.html"
   - cite: "Juvenile with stomach contents — Source page, creator details and reuse licence for the specimen photograph."
     url: "https://commons.wikimedia.org/wiki/File:Gorgosaurus_libratus_juvenile_with_stomach_contents_(TMP_2009.012.0014),_Royal_Tyrrell_Museum,_Drumheller,_Alberta,_2025-07-13.jpg"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery"
@@ -82,10 +82,6 @@ parked:
 ## Overview
 
 Gorgosaurus libratus was an albertosaurine tyrannosaurid from the Dinosaur Park Formation of Alberta and equivalent strata in Montana. Dozens of skulls and skeletons spanning juvenile to adult stages make its growth and anatomy unusually well documented.
-
-Gorgosaurus libratus was a large tyrannosaur from the Campanian of Alberta (~76–75 Ma), the dominant apex predator of the Dinosaur Park Formation ecosystem. It preceded and partially overlapped with Daspletosaurus, the other large tyrannosaur in the same formation. Excellent growth-series specimens allow detailed study of tyrannosaur ontogeny.
-
-Gorgosaurus was for many years synonymised with Albertosaurus, but current opinion treats them as distinct genera: Gorgosaurus is stratigraphically older and differs from Albertosaurus in several cranial features. Both are albertosaurine tyrannosaurs — a clade that preceded and co-existed with the derived tyrannosaurines (Daspletosaurus, Tyrannosaurus) in the Late Cretaceous of North America.
 
 ## Anatomy & life
 

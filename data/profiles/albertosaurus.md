@@ -73,7 +73,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Royal_Tyrrell_Albertosaurus_sarcophagus_(TMP_1985.098.0001).jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38607"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and the Dry Island bonebed"
@@ -88,13 +88,9 @@ parked:
 
 Albertosaurus sarcophagus was an albertosaurine tyrannosaurid from the lower Horseshoe Canyon Formation of Alberta. Numerous skulls and skeletons spanning growth stages, including a multi-individual bonebed, make it one of the better represented large theropods.
 
-Albertosaurus sarcophagus was a large albertosaurine tyrannosaur from the latest Campanian of Alberta (~70 Ma), slightly younger than Gorgosaurus and preceding the arrival of Tyrannosaurus. A single remarkable bonebed in the Horseshoe Canyon Formation preserves at least 26 Albertosaurus individuals of varying ages — the strongest direct fossil evidence for gregarious behaviour in any tyrannosaur.
-
-The Horseshoe Canyon bonebed, discovered by Barnum Brown in 1910 and re-excavated by Philip Currie from 1997, shows a bimodal size distribution: a few large adults and many sub-adults and juveniles. This pattern is consistent with group hunting or at least seasonal aggregation, though the exact nature of the grouping remains debated.
-
 ## Anatomy & life
 
-Albertosaurus was a large two-legged predator of the tyrannosaur family, smaller and more slender than Tyrannosaurus, with a long, low skull, a deep lower jaw and small bony hornlets above the eyes. Adults are estimated at roughly eight to nine metres long, with body mass estimates of around two tonnes depending on the method used.
+Albertosaurus was a large two-legged predator of the tyrannosaur family, smaller and more slender than Tyrannosaurus, with a long, low skull, a deep lower jaw and small bony hornlets above the eyes. Adults are estimated at roughly eight to nine metres long, with body mass estimates of about 1.3 to 2.5 tonnes depending on the method used.
 
 The skull carried a single row of thick, serrated teeth in each jaw and was built to withstand heavy loading, which supports a bite-driven feeding style. The two-fingered arms were very short. Bone histology shows that individuals grew fastest in their teenage years and reached full size at around twenty, with the oldest known animal about twenty-eight years old.
 
@@ -118,7 +114,7 @@ Complete and partial skulls with dentition, cervical, dorsal, sacral and caudal 
 
 Some historical specimens were once referred to other tyrannosaurids, and the type series itself was re-examined in 2010, so referral of older material should be checked against the modern revisions.
 
-The Dry Island bonebed provides the best evidence for social or group behaviour in any large theropod.
+The Dry Island bonebed is often cited as evidence that tyrannosaurids sometimes gathered in groups.
 
 - The Dry Island bonebed preserves many individuals but does not by itself prove coordinated pack hunting.
 - Its lighter build and long hind limbs relative to Tyrannosaurus are anatomically supported; precise speed is not.

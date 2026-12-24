@@ -12,7 +12,7 @@ mass_kg: null
 diet: Herbivore
 found_in: [Argentina]
 fossil_record: 4
-fossil_record_note: Juvenile proportions must not be used as the adult body plan.
+fossil_record_note: Juveniles were proportioned differently from adults.
 classification: [Dinosauria, Saurischia, Sauropodomorpha, Massopoda]
 summary: Mussaurus patagonicus was a sauropodomorph from the Laguna Colorada Formation of Patagonia, known from eggs, hatchlings, juveniles and adults. The name was coined from tiny juveniles, but adults were much larger.
 image:

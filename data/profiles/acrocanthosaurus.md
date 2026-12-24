@@ -69,7 +69,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Museum_of_Natural_Science_Acrocanthosaurus.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38597"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery"
@@ -83,10 +83,6 @@ parked:
 ## Overview
 
 Acrocanthosaurus atokensis was a very large carcharodontosaurian theropod from Aptian-Albian rocks of the south-central United States. Several partial skeletons, including one with much of the skull and postcranium, make its tall neural spines and general anatomy well documented.
-
-Acrocanthosaurus atokensis was the dominant large predator of Early Cretaceous North America (~115–108 Ma), an allosauroid reaching 11–12 metres long with tall neural spines forming a low muscle-supported ridge along its back — distinct from the full sails of Spinosaurus or Ouranosaurus. Trackways from Texas preserve the only direct evidence of a large theropod pursuing a sauropod.
-
-As a carcharodontosaurid — more closely related to Giganotosaurus and Carcharodontosaurus than to Allosaurus despite superficial similarities — Acrocanthosaurus represents the North American branch of a Gondwanan predator lineage that briefly dominated the northern continents before tyrannosaurs replaced them.
 
 ## Anatomy & life
 
@@ -114,14 +110,14 @@ A nearly complete skull and lower jaws, cervical, dorsal, sacral and caudal vert
 
 The holotype and paratype were partly damaged by weathering before collection, and some teeth and bones from other states referred to the genus cannot be confirmed.
 
-Trackways in Texas preserve direct evidence of pursuit behaviour; the neural spines and skull confirm allosauroid identity.
+The tall neural spines and the skull are the main evidence for what it looked like and where it sits in the family tree.
 
 - No specimen is literally complete, but NCSM 14345 preserves much of the skull and skeleton.
 - The elongated neural spines supported a raised ridge of soft tissue; its display or physiological role is unknown.
 
 ## Where it lived
 
-Early Cretaceous North American interior with large sauropods, ornithopods and the first flowering plants.
+Early Cretaceous North American interior with large sauropods, ornithopods and early flowering plants.
 
 Secure records come chiefly from the Antlers and Twin Mountains formations, around the Aptian-Albian boundary.
 

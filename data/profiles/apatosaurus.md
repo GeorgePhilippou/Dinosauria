@@ -73,7 +73,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Apatosaurus_louisae_-_CM.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38665"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: The Brontosaurus saga"
@@ -87,10 +87,6 @@ parked:
 ## Overview
 
 Apatosaurus was a robust diplodocid sauropod from the Morrison Formation of western North America. Multiple partial skeletons document most of the body, but skulls are rare and species-level referrals have been repeatedly revised.
-
-Apatosaurus ajax was one of the most heavily built sauropods of the Late Jurassic Morrison Formation, reaching 21–22 metres and 22 tonnes. Long misidentified as "Brontosaurus" — a name used for over a century before being synonymised in 1903 and partially rehabilitated in 2015 for a distinct species — Apatosaurus was a diplodocid that carried its neck horizontally and fed on low vegetation, unlike the high-browsing Brachiosaurus sharing the same ecosystem.
-
-Its whip-like tail could potentially crack at supersonic speeds, generating a sonic boom. The neck vertebrae were massively built yet heavily pneumatised — honeycomb-like air chambers reduced the neck's mass by roughly 50% despite its enormous bulk. Apatosaurus and Diplodocus occupied different feeding zones in the same ecosystem, reducing competition despite their similar overall body plan.
 
 ## Anatomy & life
 

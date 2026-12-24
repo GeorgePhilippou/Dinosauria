@@ -45,7 +45,7 @@ specimens:
   - id: Giraffatitan brancai
     label: Excluded material
     where: "Tendaguru Formation · Museum für Naturkunde, Berlin"
-    note: The mounted skeletons from Tendaguru, Tanzania, were described as Brachiosaurus brancai in 1914 and long defined the public image of the genus. Since 2009 they are treated as the separate genus Giraffatitan and must not be used to fill gaps in B. altithorax.
+    note: The mounted skeletons from Tendaguru, Tanzania, were described as Brachiosaurus brancai in 1914 and long defined the public image of the genus. Since 2009 they are treated as the separate genus Giraffatitan so they are only an indirect guide to B. altithorax.
 sites:
   - name: Riggs Hill
     region: Mesa County, Colorado, USA
@@ -85,7 +85,7 @@ sources:
     url: "https://pubs.usgs.gov/pp/1062/report.pdf"
   - cite: "Wikimedia Commons: image file page"
     url: "https://commons.wikimedia.org/wiki/File:Brachiosaurus_altithorax_side_profile.png"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: High browsing body plan"
@@ -101,10 +101,6 @@ parked:
 ## Overview
 
 Brachiosaurus altithorax was a brachiosaurid sauropod from the Morrison Formation of Colorado. Its holotype is a partial postcranial skeleton; the well-known African skeletons once called Brachiosaurus brancai belong to the separate genus Giraffatitan.
-
-Brachiosaurus was a high-shouldered sauropod from the Late Jurassic Morrison Formation of North America. Its front legs were longer than its hind legs, giving it a distinctive giraffe-like outline.
-
-NHM lists it at around 22 metres long and 46.9 tonnes. The local DK guide uses slightly rounder figures and describes the animal as a Jurassic high browser, while noting features such as chisel-shaped teeth and nostrils set high on the skull.
 
 ## Anatomy & life
 
@@ -136,7 +132,7 @@ Elevated shoulder anatomy and distinctive limb proportions distinguish it from l
 
 - The holotype FMNH P 25107 was found by Elmer Riggs's team in 1900 near Fruita, Colorado, and described in 1903; it comprises dorsal and sacral vertebrae, ribs, a coracoid, humerus, ilium and femur.
 - No skull is confidently associated with B. altithorax; a Morrison skull (USNM 5730) once assigned to Camarasaurus may belong to Brachiosaurus but is not from the holotype.
-- Long forelimbs and a high shoulder are supported by the holotype, while many popular details derive from Giraffatitan and must not be transferred uncritically.
+- Long forelimbs and a high shoulder are supported by the holotype, while many popular details come from Giraffatitan and may not apply.
 - Taylor's 2009 re-evaluation formalised the separation of the Tanzanian material as Giraffatitan brancai.
 - Referred Morrison material is limited and some referrals are debated.
 

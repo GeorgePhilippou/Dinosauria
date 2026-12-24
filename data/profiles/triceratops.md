@@ -81,7 +81,7 @@ sources:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2617760/"
   - cite: "Wikimedia Commons: image file page"
     url: "https://commons.wikimedia.org/wiki/File:Triceratops_horridus.png"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and fossil record"
@@ -97,10 +97,6 @@ parked:
 ## Overview
 
 Triceratops was a large chasmosaurine ceratopsid from the Hell Creek and Lance formations, known from many skulls and partial skeletons. T. horridus and T. prorsus show stratigraphic and morphological separation.
-
-Triceratops was a huge horned ornithischian from the final stage of the Cretaceous in western North America. Its skull carried two long brow horns, a shorter nose horn and a solid frill behind the head.
-
-The animal was built for powerful low browsing and defence. NHM records it as a 9 metre, 10 tonne herbivore, while the local DK guide describes the body as rhino-like, with sturdy pillar-shaped legs and a beaked ceratopsian skull.
 
 ## Anatomy & life
 

@@ -82,9 +82,7 @@ parked:
 
 Archaeopteryx was a feathered early avialan from the Solnhofen Archipelago limestones of Germany. More than a dozen skeletal specimens, many with flight-feather impressions, document a mosaic of avian and non-avian theropod features.
 
-Archaeopteryx lithographica is the iconic transitional form between non-avian dinosaurs and modern birds, from the Late Jurassic Solnhofen Limestone of Bavaria (~150 Ma). Its exquisite feather impressions — preserved in the fine-grained limestone — show pennaceous flight feathers identical in structure to those of modern birds on a skeleton that retains numerous non-avian features: teeth, a long bony tail and free clawed fingers.
-
-Twelve specimens are currently recognised, the first found just two years after Darwin published On the Origin of Species in 1859. The timing was extraordinary: Archaeopteryx became the central exhibit in debates about evolution, gradualism and the relationship between reptiles and birds. It remains one of the most studied and argued-over fossils in history.
+The first skeleton came to light in the early 1860s, shortly after Darwin published On the Origin of Species, and it soon became part of the argument over evolution.
 
 ## Anatomy & life
 

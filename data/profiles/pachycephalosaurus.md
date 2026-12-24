@@ -76,10 +76,6 @@ parked:
 
 Pachycephalosaurus wyomingensis was a large dome-headed pachycephalosaurid from latest Cretaceous western North America, known mainly from skull roofs and incomplete skulls; postcranial remains are scarce.
 
-Pachycephalosaurus wyomingensis ("thick-headed lizard") was the largest pachycephalosaur — a dome-headed ornithischian from the Hell Creek Formation of the latest Cretaceous North America (~68–66 Ma) reaching about five metres. Its skull roof is a dome of solid bone up to 25 cm thick, reinforced internally by struts and surrounded by a ring of bony knobs and spikes. Whether this dome was used for head-butting combat or lateral flank-pushing is actively debated.
-
-Pachycephalosaurus is relatively rare in the Hell Creek Formation and known mainly from skulls — the extremely dense dome bone preserves well while the rest of the skeleton, being more fragile, rarely survives. It represents the culmination of the pachycephalosaur lineage that originated in the early Late Cretaceous and diversified across North America and Asia.
-
 ## Anatomy & life
 
 Pachycephalosaurus was a two-legged ornithischian from the final two million years of the Cretaceous, living alongside Tyrannosaurus, Triceratops and Edmontosaurus on the floodplains of western North America. It is the largest known pachycephalosaur, with skulls approaching 60 centimetres in length; body length estimates of around four and a half metres rest on scaling the skull against smaller relatives.

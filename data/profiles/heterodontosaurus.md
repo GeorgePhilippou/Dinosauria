@@ -80,10 +80,6 @@ parked:
 
 Heterodontosaurus tucki was a small bipedal ornithischian from the upper Elliot Formation of South Africa. Several skulls and one nearly complete skeleton document a compact herbivore with a beak, cheek teeth and enlarged canine-like teeth.
 
-Heterodontosaurus tucki was a small, early ornithischian from the Early Jurassic of South Africa (~200–190 Ma), about 1.2 metres long, named for its three different tooth types — a unique feature among dinosaurs. It had large canine-like tusks, small incisiform teeth at the jaw front, and cheek teeth with leaf-shaped crowns for processing vegetation, resembling the dental diversity of heterodont mammals.
-
-As one of the earliest well-documented ornithischians, Heterodontosaurus provides crucial information about the ancestral ornithischian body plan. Its small size, complex dentition and possible semi-bipedal locomotion represent a generalised early ornithischian that preceded the major radiations of the group into stegosaurs, ankylosaurs, ornithopods and ceratopsians.
-
 ## Anatomy & life
 
 Heterodontosaurus was a turkey-sized ornithischian that walked on two legs, with a short skull, a horny beak at the tip of the jaws and a long tail. The most complete individual is a little over a metre long; published mass estimates fall in the range of a few kilograms, and the animal was among the smallest dinosaurs of the Elliot fauna.

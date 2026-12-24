@@ -72,7 +72,7 @@ sources:
     url: "https://collections.naturalsciences.be/ssh-paleontology/masterpieces/bernissart"
   - cite: "RBINS open access: Iguanodon bernissartensis memoir"
     url: "https://biblio.naturalsciences.be/rbins-publications/memoirs-of-the-royal-belgian-institute-of-natural-sciences-first-series/bulletin-of-the-royal-belgian-institute-of-natural-sciences-memoirs-of-the-royal-belgian-institute-of-natural-sciences-first-series/7877037054a3478584b906a088fbf5d0"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: The Bernissart discovery"
@@ -87,9 +87,7 @@ parked:
 
 Iguanodon bernissartensis was a large herbivorous iguanodontian best known from the Bernissart mine in Belgium, where numerous associated skeletons and skulls were recovered. Modern revision restricts Iguanodon more narrowly than older books that placed many Early Cretaceous species from Europe and elsewhere in the genus.
 
-Iguanodon bernissartensis was the second dinosaur formally described — named by Gideon Mantell in 1825 from teeth found in Sussex — and one of the three genera that Richard Owen used to define Dinosauria in 1842. In 1878 coal miners in Bernissart, Belgium discovered 38 nearly complete skeletons, providing the first opportunity for scientists to study a dinosaur in full and transforming palaeontology.
-
-For over a century Iguanodon was reconstructed walking upright like a kangaroo, with the famous thumb spike placed on the nose as a horn. Modern analysis shows it walked on four legs with the body held horizontally, and the thumb spike was a true defensive weapon — or possibly a tool for foraging. At 10 metres and 4 tonnes it was one of the largest Early Cretaceous herbivores.
+Gideon Mantell named it in 1825 from teeth found in England, making it one of the first dinosaurs ever described.
 
 ## Anatomy & life
 

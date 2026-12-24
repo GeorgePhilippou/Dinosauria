@@ -76,10 +76,6 @@ parked:
 
 Gallimimus bullatus was a large, long-limbed ornithomimid from the Nemegt Formation of Mongolia. Multiple partial and nearly complete skeletons, including skulls and juveniles, document a toothless, cursorially specialised biped.
 
-Gallimimus bullatus was the largest ornithomimosaur known at the time of its description — up to six metres long — from the Late Cretaceous Nemegt Formation of Mongolia. Its long arms, toothless beak, three-toed feet and overall proportions are remarkably similar to a large flightless bird, and it is one of the first dinosaurs demonstrated by trackways to have run at speeds exceeding 40 km/h.
-
-Originally interpreted as a filter-feeder (based on presumed comb-like structures in the beak), Gallimimus is now thought to have been an omnivore, taking insects, small vertebrates and plant material in the manner of a modern cassowary. The Jurassic Park herd stampede scene used Gallimimus as the first large-scale computer-generated dinosaur crowd.
-
 ## Anatomy & life
 
 Gallimimus was a tall, lightly built theropod from the Nemegt Formation of southern Mongolia. Adults reached about six metres in length, making it the largest ornithomimid known from good material. It had a small head on a long neck, a toothless beak, a compact body and very long hindlimbs with a short thigh and elongated shin and foot.

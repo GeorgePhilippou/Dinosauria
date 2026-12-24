@@ -67,7 +67,7 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=68238"
   - cite: "NHM: Microraptor profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/microraptor.html"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Four wings and flight origin"
@@ -81,10 +81,6 @@ parked:
 ## Overview
 
 Microraptor was a small feathered dromaeosaurid from the Jiufotang Formation of Liaoning, known from hundreds of articulated specimens, especially M. gui; species limits within the genus remain debated.
-
-Microraptor gui was the size of a crow but carried flight feathers on all four limbs — both arms and legs — making it the strongest evidence that the evolution of flight in dinosaurs may have passed through a four-winged stage. Iridescent black plumage has been reconstructed from melanosomes preserved in its feathers, making it one of the few dinosaurs whose colour can be described with confidence.
-
-Hundreds of Microraptor specimens are known from the Yixian Formation of Liaoning, China, making it among the most studied small dinosaurs. Stomach contents preserved in several specimens include fish, lizards and the remains of a small bird, revealing an opportunistic diet despite its tiny size.
 
 ## Anatomy & life
 

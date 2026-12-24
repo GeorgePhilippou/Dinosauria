@@ -63,7 +63,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Camarasaurus_lentus_Carnegie.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38697"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and abundance"
@@ -77,10 +77,6 @@ parked:
 ## Overview
 
 Camarasaurus was an abundant macronarian sauropod from the Morrison Formation of western North America. Many skulls and skeletons across several growth stages document almost the entire anatomy, although the limits and validity of its named species still require revision.
-
-Camarasaurus supremus was the most abundant sauropod of the Late Jurassic Morrison Formation, known from dozens of specimens including several juveniles and complete skulls. Its large, spoon-shaped teeth — far more robust than the peg-like teeth of diplodocids — allowed it to process tougher vegetation: cycads, ferns and woody conifers that diplodocids could not efficiently exploit.
-
-The name "chambered lizard" refers to the large pneumatic chambers in its neck vertebrae that reduced mass. Trackways from the Morrison show that Camarasaurus moved in herds with adults positioned at the periphery protecting juveniles — one of the most direct pieces of fossil evidence for parental or social protective behaviour in sauropods.
 
 ## Anatomy & life
 

@@ -68,7 +68,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/giganotosaurus.html"
   - cite: "Holotype skull bones — Source page, photographer and reuse licence for the photograph of the original skull material."
     url: "https://commons.wikimedia.org/wiki/File:Giganotosaurus_restos_originales_del_cráneo.JPG"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery"
@@ -82,10 +82,6 @@ parked:
 ## Overview
 
 Giganotosaurus carolinii was a giant carcharodontosaurid predator from the Candeleros Formation of Patagonia. It is known from one incomplete skeleton with much of the skull and a referred partial lower jaw; no complete skeleton exists.
-
-Giganotosaurus carolinii was a carcharodontosaurid theropod from the Cenomanian of Patagonia (~98 Ma), and with an estimated length of 12–13 metres it is among the longest carnivorous dinosaurs ever found. Discovered by amateur fossil hunter Rubén Carolini in 1993 in the Neuquén Group, it briefly held the title of "largest carnivore ever" before overlapping size estimates with Spinosaurus and Tyrannosaurus complicated the comparison.
-
-As a carcharodontosaurid, Giganotosaurus was more closely related to Carcharodontosaurus of North Africa than to Tyrannosaurus — yet the two giants lived at almost the same time, representing parallel evolution of enormous predators on separate landmasses. Giganotosaurus shared its ecosystem with the titanosaur Argentinosaurus.
 
 ## Anatomy & life
 

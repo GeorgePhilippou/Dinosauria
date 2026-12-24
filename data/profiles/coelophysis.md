@@ -70,7 +70,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Coelophysis_neotype_skull.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38520"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and the Ghost Ranch bonebed"
@@ -84,10 +84,6 @@ parked:
 ## Overview
 
 Coelophysis bauri was a small early neotheropod from the Chinle Group of the south-western United States. The Ghost Ranch bonebeds contain hundreds of individuals and many articulated skeletons, making its anatomy and growth exceptionally well documented.
-
-Coelophysis was a slender Late Triassic theropod, about two metres long, that inhabited the flood-plains of what is now the American Southwest around 215 million years ago. Its hollow limb bones kept it lightweight and fast; its narrow jaws bore small serrated teeth suited to catching lizards and small vertebrates.
-
-The Ghost Ranch quarry in New Mexico preserves hundreds of Coelophysis individuals of all age classes in a single catastrophic deposit — one of the most productive Triassic sites in the world. These bonebeds allowed the first detailed study of growth and possible social behaviour in an early theropod.
 
 ## Anatomy & life
 

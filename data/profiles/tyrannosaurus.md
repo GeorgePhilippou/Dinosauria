@@ -90,7 +90,7 @@ sources:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC2955550/"
   - cite: "Wikimedia Commons: image file page"
     url: "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_rex_mmartyniuk.png"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and naming"
@@ -106,10 +106,6 @@ parked:
 ## Overview
 
 Tyrannosaurus rex was a giant tyrannosaurine from latest Maastrichtian western North America, known from dozens of skulls and partial to substantial skeletons. The growth series must now be separated from the active dispute over which small-bodied specimens belong to juvenile T. rex versus the distinct contemporary genus Nanotyrannus.
-
-Tyrannosaurus rex was a giant tyrannosaurid theropod from the final two million years of the Cretaceous. It lived in western North America and combined a massive skull, bone-crushing bite, forward-facing vision and a strong sense of smell.
-
-The fossils tell a more nuanced story than a simple movie monster: T. rex was both predator and scavenger, fought with other tyrannosaurs, grew through dramatic body changes and lived in warm, humid floodplain ecosystems.
 
 ## Anatomy & life
 

@@ -89,10 +89,6 @@ parked:
 
 Baryonyx walkeri was a baryonychine spinosaurid from the Barremian Weald Clay Formation of England. The holotype is a substantial partial skull and skeleton, and associated gut-region remains provide rare direct evidence of both fish and ornithopod consumption.
 
-Baryonyx walkeri was discovered in 1983 by amateur fossil hunter William Walker in a clay pit in Surrey, England — one of the most significant British dinosaur finds of the 20th century. Its preserved stomach contents included both fish scales and the bones of a juvenile Iguanodon, proving it had a dual diet as a fish specialist and an opportunistic predator of terrestrial prey.
-
-A spinosaurid closely related to Suchomimus, Baryonyx had a long narrow skull, 96 interlocking conical teeth and an enormous thumb claw over 31 cm long — the feature that gives it its name ("heavy claw"). The original specimen is now one of the centrepiece displays at the Natural History Museum, London.
-
 ## Anatomy & life
 
 Baryonyx was a large theropod with a long, low snout lined with many conical teeth, a kinked upper jaw and a large hooked claw, about 31 centimetres along its curve, on the first finger of each hand. The name means 'heavy claw'. It was the first spinosaurid known from a substantial skeleton, and it reshaped how palaeontologists understood the group.

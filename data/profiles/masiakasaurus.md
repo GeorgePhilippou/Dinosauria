@@ -12,7 +12,7 @@ mass_kg: null
 diet: Carnivore
 found_in: [Madagascar]
 fossil_record: 3
-fossil_record_note: Composite completeness must not be described as a complete skeleton.
+fossil_record_note: The bones come from several animals, so this is not one complete skeleton.
 classification: [Dinosauria, Saurischia, Theropoda, Ceratosauria, Abelisauroidea, Noasauridae]
 summary: Masiakasaurus knopfleri was a small noasaurid theropod from the Maevarano Formation of Madagascar, known from disarticulated material collectively representing much of the skeleton but not one complete individual.
 image:

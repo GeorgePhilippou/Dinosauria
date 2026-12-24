@@ -63,7 +63,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Styracosaurus_albertensis_skull_lateral.png"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38860"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and horn array"
@@ -77,10 +77,6 @@ parked:
 ## Overview
 
 Styracosaurus albertensis was a centrosaurine ceratopsid from the Dinosaur Park Formation, known from skulls, partial skeletons and bonebed material.
-
-Styracosaurus albertensis ("spiked lizard") was a centrosaurine ceratopsid from the Campanian of Alberta (~75 Ma), bearing one of the most elaborate frill and horn arrays of any ceratopsian: a large nasal horn up to 60 cm long, four to six long curved spikes projecting from the frill margin, and smaller frill ornaments. Its elaborate display structures make it one of the most recognisable ceratopsids.
-
-Bone beds in the Dinosaur Park Formation preserve dozens of Styracosaurus individuals together — one of the best-documented centrosaurine bone beds. These mass-death assemblages are interpreted as herd drownings during river crossings, analogous to modern wildebeest migrations, and provide population-level data on growth rates, health and demographics.
 
 ## Anatomy & life
 

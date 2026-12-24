@@ -63,7 +63,7 @@ sources:
     doi: 10.1111/j.1096-3642.2009.00611.x
   - cite: "TMP 1982.038.0001 skull — Source page, creator details and reuse licence for the skull photograph."
     url: "https://commons.wikimedia.org/wiki/File:Lambeosaurus_skull_Royal_Tyrrell.jpg"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and naming"
@@ -76,11 +76,7 @@ parked:
 
 ## Overview
 
-Lambeosaurus was a hollow-crested lambeosaurine hadrosaurid from the Dinosaur Park Formation of Alberta and equivalent strata. L. lambei is represented by multiple skulls and partial skeletons; L. magnicristatus is a separate, rarer species and should not be merged uncritically with it.
-
-Lambeosaurus lambei was a large lambeosaurine hadrosaur from the Campanian of Alberta (~76 Ma), distinguished by a distinctive hatchet-shaped crest consisting of two parts: a forward-projecting hollow crest and a solid posterior spike. At up to nine metres it was among the largest hadrosaurs of the Dinosaur Park Formation. Different crest shapes between specimens reflect sex and age differences rather than different species.
-
-Lambeosaurus and Corythosaurus coexisted in the Dinosaur Park Formation, partitioned by habitat or seasonally segregated despite their overall similarity. Their different crest shapes would have produced distinct low-frequency calls, allowing species recognition without visual contact in dense vegetation — a plausible selective pressure for crest diversity in lambeosaurine hadrosaurs.
+Lambeosaurus was a hollow-crested lambeosaurine hadrosaurid from the Dinosaur Park Formation of Alberta and equivalent strata. L. lambei is represented by multiple skulls and partial skeletons; L. magnicristatus is a separate, rarer species.
 
 ## Anatomy & life
 

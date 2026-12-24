@@ -79,17 +79,13 @@ parked:
 
 Ammosaurus major is a historical name for Early Jurassic sauropodomorph material from the Portland Formation of Connecticut. Detailed revision found its type and the other Manchester quarry skeletons to belong to Anchisaurus polyzelus, making Ammosaurus a junior subjective synonym rather than a separate accepted genus.
 
-Ammosaurus major was a basal sauropodomorph dinosaur that lived in what is now the northeastern United States and Canada during the Early Jurassic. It was about 5 metres long and closely resembled its relative Anchisaurus, sharing a lightly built body plan suited to facultative bipedality. Fossils have been recovered from the McCoy Brook Formation of Nova Scotia and from Connecticut and Massachusetts.
-
-Described by Marsh in 1891, Ammosaurus belongs to the family Anchisauridae and is one of the early sauropodomorphs known from North America. Its exact relationship to Anchisaurus has been debated, with some researchers considering the two genera closely allied or even synonymous. It provides evidence that anchisaurid sauropodomorphs were geographically widespread across Laurasia in the earliest Jurassic.
-
 ## Anatomy & life
 
 Ammosaurus is not, by current understanding, a distinct animal. The name was given by Othniel Marsh in 1891 to the rear half of a sauropodomorph skeleton quarried at Manchester, Connecticut, whose front half had already been built into a bridge. Detailed revision has since shown that this skeleton and the other Manchester specimens belong to the same species as Anchisaurus polyzelus.
 
 The animal those bones represent was a small, lightly built early sauropodomorph, a few metres long, with a slender neck, a small head and grasping hands. It walked mainly on two legs but could probably drop onto all fours, and it fed on plants, though its blunt teeth have led some to suggest a mixed diet.
 
-The Manchester skeletons remain scientifically valuable because they are among the most complete early sauropodomorphs from North America. This page keeps the historical name so that older references make sense; the current science lives under Anchisaurus.
+The Manchester skeletons remain scientifically valuable because they are among the most complete early sauropodomorphs from North America. The old name is kept here so that older references make sense; the accepted name is Anchisaurus.
 
 - The name rests on the rear half of a skeleton whose front half was lost during bridge construction.
 - Revision in 2004 and 2010 found the Manchester skeletons to be one species, Anchisaurus polyzelus.
@@ -118,7 +114,7 @@ The front half of the holotype skeleton was incorporated into a bridge abutment 
 
 Multiple Ammosaurus specimens have been recovered from this Early Jurassic formation, helping establish the geographic range of the genus in eastern North America.
 
-The age given here follows the Early Jurassic Portland Formation material on which Ammosaurus and Anchisaurus were based. Broader records assigned to the historical name should not be treated as proof of a longer-lived separate genus.
+The bones on which Ammosaurus and Anchisaurus were based come from the Early Jurassic Portland Formation.
 
 ## Classification
 

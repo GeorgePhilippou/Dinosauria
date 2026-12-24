@@ -76,7 +76,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/diplodocus-this-is-your-life.html"
   - cite: Carnegie Museum Diplodocus collection
     url: "https://digitalcollections.library.cmu.edu/cmu-collection/carnegie-museum-natural-history-diplodocus-collection"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Carnegie and the plaster Dippies"
@@ -91,9 +91,7 @@ parked:
 
 Diplodocus was a long-necked diplodocid sauropod from the Morrison Formation of western North America. D. carnegii and related material provide several substantial skeletons and skulls, but famous museum mounts are composites and species assignments have been extensively revised.
 
-Diplodocus carnegii ("Carnegie's double beam") was one of the longest animals ever to walk the Earth, reaching 26 metres, though far lighter than the stocky Brachiosaurus at around 15 tonnes. Its neck was held roughly horizontally rather than upright, and the peg-like teeth at the very front of the snout were used exclusively for raking leaves from branches — Diplodocus could not chew and processed no food in the mouth at all.
-
-Andrew Carnegie funded plaster casts of the famous specimen "Dippy" that were shipped to eight museums across Europe, making Diplodocus the most publicly recognised sauropod of the 20th century. The NHM London's Dippy stood in the main entrance hall for 112 years before being replaced by the blue whale skeleton Hope in 2017.
+Plaster casts of one skeleton, paid for by Andrew Carnegie and sent to museums in Europe and elsewhere in the early 1900s, made it one of the first dinosaurs known around the world.
 
 ## Anatomy & life
 

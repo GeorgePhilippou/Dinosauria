@@ -74,7 +74,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Carcharodontosaurus_saharicus_skull_reconstruction.png"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38576"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and the WWII loss"
@@ -88,10 +88,6 @@ parked:
 ## Overview
 
 Carcharodontosaurus saharicus was a giant carcharodontosaurid from Cenomanian North Africa. The name originated with now-lost Algerian teeth and is stabilised by a large partial Moroccan neotype skull; the destroyed Egyptian skeleton long used to reconstruct it was separated in 2025 as Tameryraptor markgrafi.
-
-Carcharodontosaurus saharicus was a massive carcharodontosaurid theropod from the Cenomanian of North Africa (~100–94 Ma), rivalling Tyrannosaurus in length and sharing its continent with Spinosaurus in a vast river-delta ecosystem. Its name — "shark-toothed lizard" — refers to its large, flattened, serrated teeth convergent with those of great white sharks.
-
-The original specimens, described by Stromer in 1931, were destroyed in the 1944 Allied bombing of Munich. New material described by Sereno and colleagues in 1996 from Morocco provided a far more complete picture of this giant predator and confirmed it as a carcharodontosaurid distinct from South American relatives.
 
 ## Anatomy & life
 
@@ -122,7 +118,7 @@ Postcranial features once attributed to Carcharodontosaurus came from the destro
 Large blade-like serrated teeth and skull material define its carcharodontosaurid identity.
 
 - The Moroccan neotype SGM-Din 1 preserves a large but incomplete skull, not a full skeleton.
-- Postcranial and crest details from the Bahariya specimen named Tameryraptor must no longer be presented as C. saharicus anatomy.
+- Body and crest details taken from the Bahariya specimen, now named Tameryraptor, do not describe C. saharicus.
 
 ## Where it lived
 

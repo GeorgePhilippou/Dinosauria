@@ -70,7 +70,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/edmontosaurus.html"
   - cite: "Holotype skull CMN 2288 — Source page, creator details and reuse licence for the figure of the type cranium."
     url: "https://commons.wikimedia.org/wiki/File:Edmontosaurus_regalis_skull_CMN_2288.png"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: The mummies"
@@ -83,17 +83,13 @@ parked:
 
 ## Overview
 
-Edmontosaurus regalis was a large, broad-beaked saurolophine hadrosaurid from the Horseshoe Canyon and equivalent formations of Canada. Numerous skulls and skeletons across growth stages document its anatomy; later Maastrichtian E. annectens is a separate species and should not be blended into one undifferentiated profile.
-
-Edmontosaurus regalis and E. annectens were among the largest hadrosaurs, reaching 12–13 metres and up to 4 tonnes, from the latest Cretaceous of North America (~73–66 Ma). A remarkable "Edmontosaurus mummy" — with extensive skin and soft-tissue preservation including a fleshy crest on the head — provided unprecedented detail about hadrosaur integument and revealed a cock's-comb-like structure not visible in the skeleton alone.
-
-Edmontosaurus was the most abundant large herbivore at the very end of the Cretaceous, sharing its world with Tyrannosaurus and Triceratops. Bite marks on Edmontosaurus tail vertebrae from a large tyrannosaur — and a healed tail that shows the animal survived the attack — provide direct evidence of sublethal predator-prey interaction between T. rex and its most common prey.
+Edmontosaurus regalis was a large, broad-beaked saurolophine hadrosaurid from the Horseshoe Canyon and equivalent formations of Canada. Numerous skulls and skeletons across growth stages document its anatomy; the later E. annectens is a separate species.
 
 ## Anatomy & life
 
 Edmontosaurus regalis was one of the largest hadrosaurids, with adults around nine to twelve metres long. Its skull was long and low, ending in a broad, toothless beak, and behind the beak the jaws carried dental batteries of hundreds of closely packed teeth that formed a continuous grinding surface. Unlike its crested relatives it had no hollow bony crest.
 
-The animal is known from many individuals of different sizes, so its growth is unusually well documented. Skull shape changed considerably as it grew, and some historic species names were founded on juveniles or on individuals of the closely related, later species Edmontosaurus annectens. This profile is scoped to E. regalis.
+The animal is known from many individuals of different sizes, so its growth is unusually well documented. Skull shape changed considerably as it grew, and some historic species names were founded on juveniles or on individuals of the closely related, later species Edmontosaurus annectens. The description here is of E. regalis.
 
 A specimen from the Wapiti Formation preserves the impression of a fleshy comb on top of the head, a structure that bones alone would never have revealed. Other specimens preserve patches of small, non-overlapping scales. Neither shows colour, and the comb's function is unknown.
 
@@ -125,7 +121,7 @@ Hadrosaur skulls, dental batteries, skeletons and skin impressions document anat
 
 Late Cretaceous North American floodplains and coastal plains.
 
-The profile is scoped to E. regalis, primarily about 73-69 Ma; E. annectens extends the genus into the latest Maastrichtian but is taxonomically distinct.
+E. regalis lived mainly about 73 to 69 million years ago; E. annectens extends the genus into the latest Maastrichtian but is taxonomically distinct.
 
 ## Classification
 
