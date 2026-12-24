@@ -65,7 +65,7 @@ def check(pid):
             if hi < age[1] - 1.5 or lo > age[0] + 1.5:
                 errors.append(f'prose age {a}–{b} Ma contradicts age_ma {age}')
 
-    low = body.lower()
+    low = (body + ' ' + str(f.get('fossil_record_note') or '') + ' ' + str(f.get('summary') or '')).lower()
     for j in JARGON:
         if j in low:
             errors.append(f'internal review wording in prose: "{j}"')

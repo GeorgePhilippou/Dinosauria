@@ -13,7 +13,7 @@ diet: Herbivore
 found_in: [USA]
 fossil_record: null
 specialist_review: pending
-fossil_record_note: Do not reconstruct a separate full-bodied genus without stating the Triceratops hypothesis.
+fossil_record_note: "Whether it is a separate animal or an unusual Triceratops is unresolved."
 classification: [Dinosauria, Ornithischia, Ceratopsia, Ceratopsidae, Chasmosaurinae]
 summary: Nedoceratops hatcheri is founded on a single chasmosaurine skull from the Lance Formation of Wyoming. Its lack of a nasal horn and small frill openings have produced an unresolved debate over whether it is distinct or an unusual Triceratops.
 image:

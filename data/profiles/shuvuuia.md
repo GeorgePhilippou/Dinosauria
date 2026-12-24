@@ -12,7 +12,7 @@ mass_kg: null
 diet: Omnivore
 found_in: [Mongolia]
 fossil_record: 3
-fossil_record_note: "Diet is cleared; forelimb specialisation is direct while feathering and activity pattern remain partly inferred."
+fossil_record_note: "The specialised forelimbs are directly known; feathering, diet and activity pattern are partly inferred."
 classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Alvarezsauria, Alvarezsauridae]
 summary: Shuvuuia deserti was a small alvarezsaurid from Campanian Gobi formations, represented by several skulls and partial skeletons with short, powerful single-clawed forelimbs.
 image:

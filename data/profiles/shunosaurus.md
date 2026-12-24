@@ -12,7 +12,7 @@ mass_kg: null
 diet: Herbivore
 found_in: [China]
 fossil_record: 4
-fossil_record_note: Composite measurements should not be assigned to one individual.
+fossil_record_note: "Well represented, though published measurements combine different individuals."
 classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Eusauropoda]
 summary: Shunosaurus lii was a basal eusauropod from the Lower Shaximiao Formation of Sichuan, known from numerous skeletons including skulls and articulated tails.
 image:

@@ -12,7 +12,7 @@ mass_kg: null
 diet: Omnivore
 found_in: [Mongolia]
 fossil_record: 2
-fossil_record_note: "No skull or direct diet evidence; do not count Nomingia separately from Elmisaurus under the reviewed taxonomy."
+fossil_record_note: "No skull or direct evidence of diet is known; it is probably the same animal as Elmisaurus."
 classification: [Dinosauria, Saurischia, Theropoda, Oviraptorosauria, Caenagnathidae, Elmisaurus]
 summary: Nomingia gobiensis was named for a partial oviraptorosaur skeleton from the Nemegt Formation, notable for fused terminal tail vertebrae. A 2021 revision found it most likely to be the same taxon as Elmisaurus rarus.
 image:

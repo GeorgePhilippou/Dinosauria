@@ -12,7 +12,7 @@ mass_kg: null
 diet: Herbivore
 found_in: [China]
 fossil_record: 3
-fossil_record_note: "The inherited categorical diet is cleared; gastroliths do not identify exact foods or prove specialised grinding."
+fossil_record_note: "Stomach stones are preserved, but they do not show which foods it ate."
 classification: [Dinosauria, Ornithischia, Ceratopsia]
 summary: Yinlong downsi was an early ceratopsian from the Shishugou Formation of Xinjiang, known from multiple skeletons including skulls.
 image:

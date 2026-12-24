@@ -13,7 +13,7 @@ diet: Herbivore
 posture: on 4 legs
 found_in: [USA]
 fossil_record: 3
-fossil_record_note: Mass is cleared and no composite should be described as a complete skeleton.
+fossil_record_note: "No single complete skeleton is known, and mass estimates are uncertain."
 classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Diplodocoidea, Diplodocidae, Diplodocinae]
 summary: Supersaurus vivianae was a very large diplodocid from the Morrison Formation, founded on a scapulocoracoid and known through referred partial skeletons.
 image:

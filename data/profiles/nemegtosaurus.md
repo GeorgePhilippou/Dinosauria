@@ -12,7 +12,7 @@ mass_kg: null
 diet: Herbivore
 found_in: [Mongolia]
 fossil_record: 1
-fossil_record_note: Do not attach the Opisthocoelicaudia skeleton to this skull as established fact.
+fossil_record_note: "Known from a skull; its association with the Opisthocoelicaudia skeleton is not established."
 classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauria]
 summary: Nemegtosaurus mongoliensis is a titanosaur from the Nemegt Formation of Mongolia, named from a skull and lower jaw. Sparse postcranial remains have been proposed as referrals, but no complete Nemegtosaurus skeleton is known.
 image:

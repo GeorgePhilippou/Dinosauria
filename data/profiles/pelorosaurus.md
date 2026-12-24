@@ -51,38 +51,26 @@ tier: drafted
 
 ## Overview
 
-Pelorosaurus (meaning 'monstrous lizard') was a large titanosauriform sauropod from the Early Cretaceous of England, UK, and possibly France. Fossils assigned to Pelorosaurus include material from the Wealden Group and Lower Greensand of southern England. It was one of the larger dinosaurs known from the Early Cretaceous of Europe. It was a quadrupedal herbivore.
+Pelorosaurus was a sauropod from the Early Cretaceous of England, named by Gideon Mantell in 1850. It is one of the earliest sauropod names.
 
-Named by Gideon Mantell in 1850, Pelorosaurus is one of the earliest-named sauropods and has a notoriously complex taxonomic history: numerous species from England and other countries were assigned to the genus over more than a century, most of which have since been reassigned or declared nomina dubia. The first-named species, P. conybeari, is now considered a junior synonym of Cetiosaurus brevis. The genus is placed within Titanosauriformes (PBDB and NHM both confirm this). Despite the nomenclatural confusion, 'Pelorosaurus' material remains scientifically important as among the earliest evidence for large-bodied titanosauriforms in western Europe.
+For more than a century the name collected bones of many different animals. Little can now be said securely about the original one.
 
 ## Anatomy & life
 
-The Early Cretaceous of western Europe was a time of reduced terrestrial faunal diversity compared to the Late Jurassic. Sauropods were less abundant but still present, and material assigned to Pelorosaurus documents the persistence of large titanosauriforms into the Hauterivian and Aptian of Britain. These animals would have inhabited the seasonal subtropical lowlands of the European archipelago.
-
-Despite its taxonomic difficulties, Pelorosaurus material from England has contributed to understanding the anatomy of early titanosauriforms. The humerus from the type specimen, described by Mantell, was one of the first sauropod bones to be formally illustrated and discussed, making it historically significant in the development of vertebrate palaeontology as a discipline.
+It was a large four-legged plant-eater. Its overall proportions cannot be reconstructed from the name-bearing bones.
 
 ## Fossil record
 
-Pelorosaurus conybeari was named by Gideon Mantell in 1850, making it one of the oldest names applied to any sauropod. Mantell based it on a humerus and vertebral material from Sussex, England. The name 'monstrous lizard' reflects nineteenth-century appreciation of the animal's enormous size. The genus name Pelorosaurus was among the first to be given to any sauropod dinosaur, predating widespread understanding of sauropod biology.
-
-Historically associated humerus and caudal material; numerous old referrals now excluded.
-
-- The name has been applied inconsistently since the nineteenth century.
-- Pelorosaurus becklesii was removed to the separate genus Haestasaurus in a modern revision.
-- A precise body plan or family-level placement for P. conybeari is not secure.
+The type concept rests on an upper arm bone and tail vertebrae historically associated with it. Many later referrals have been removed.
 
 ## Where it lived
 
-Early Cretaceous terrestrial to brackish deposits of East and West Sussex, Isle of Wight, and surrounding areas, principal source of material assigned to Pelorosaurus.
-
-The type material comes from the Hastings Group.
+The type material comes from the Wealden succession of southern England.
 
 ## Classification
 
-More than a dozen species have been assigned to Pelorosaurus over the past 170 years, from England, Portugal, the United States and elsewhere. The vast majority of these assignments have since been rejected or reassigned to other genera. P. conybeari itself is now a junior synonym of Cetiosaurus brevis. This species-level instability makes Pelorosaurus a cautionary example of how historical 'wastebasket' taxa can accumulate unrelated material.
+Pelorosaurus conybeari is generally placed among the neosauropods, but its family is uncertain. The well-known forelimb with a skin impression once called "Pelorosaurus" becklesii is a different animal, now named Haestasaurus.
 
 ## Open questions
 
-- The composition and diagnostic validity of P. conybeari remain disputed.
-- Historical referrals cannot be treated as one genus.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+- It is disputed whether the type material belongs to one individual and whether it can be diagnosed.

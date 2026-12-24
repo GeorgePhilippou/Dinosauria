@@ -31,6 +31,8 @@ sites:
     note: Additional PBDB-recorded occurrences from Montana's Late Cretaceous deposits.
 formations: "Two Medicine Formation, Montana, USA; Montana (general Cretaceous beds), Montana, USA"
 sources:
+  - cite: "Senter (2006), comparison of forelimb function between Deinonychus and Bambiraptor"
+    doi: "10.1671/0272-4634(2006)26[897:COFFBD]2.0.CO;2"
   - cite: Burnham et al. (2000), Remarkable new birdlike dinosaur from the Upper Cretaceous of Montana
     url: "https://kuscholarworks.ku.edu/bitstream/handle/1808/3761/Burnham_2000_LR.pdf"
   - cite: "Larson & Currie (2013), Multivariate analyses of small theropod dinosaur teeth and palaeoecological turnover"
@@ -47,37 +49,29 @@ tier: drafted
 
 ## Overview
 
-Bambiraptor was a small dromaeosaurid theropod dinosaur that lived during the Late Cretaceous period, in what is now Montana, USA. It was a swift, bird-like predator equipped with the sickle-shaped claws typical of the dromaeosaurid family. Its fossils were recovered from the Two Medicine Formation and described in 2000 by Burnham and colleagues.
+Bambiraptor was a small dromaeosaurid, one of the sickle-clawed relatives of birds, from what is now Montana. It is best known from a largely complete, partially articulated skeleton of a young animal.
 
-Bambiraptor is scientifically significant for its remarkably bird-like skeleton, which contributed to debates on theropod-bird relationships. The holotype is a juvenile, raising questions about whether it represents a distinct genus or a young individual of Saurornitholestes; some researchers have suggested the specimen may even be a chimera. The genus was named after the Disney character Bambi, reflecting the specimen's small, young appearance, and its study at major US universities underscored early 21st-century interest in avian origins among dromaeosaurids.
+That skeleton makes it one of the more informative small theropods of North America, but because it was still growing, the appearance and proportions of an adult are uncertain. Burnham and colleagues described it in 2000.
 
 ## Anatomy & life
 
-The known specimen appears to be a juvenile, so adult size is uncertain. Like other dromaeosaurids, Bambiraptor likely possessed a rigid tail, raptorial hind claws, and grasping forelimbs. Its proportionally large brain case and wrist anatomy have been cited as evidence for close evolutionary ties between dromaeosaurids and birds.
+Like other dromaeosaurids it walked on two legs and carried an enlarged, curved claw on each foot. A study of its forelimbs found that the shoulder moved much as in Deinonychus: the upper arm could be raised to roughly horizontal, and the elbow could flex strongly but not straighten fully.
+
+Its teeth and anatomy point to a diet of animal prey. How it hunted, and how adults differed from the young animal that is best known, cannot be read directly from the fossils.
 
 ## Fossil record
 
-The holotype of Bambiraptor was discovered by a young fossil hunter, Wes Linster, on the Blackfeet Reservation in Montana in 1994. It was purchased by the Feinberg family and lent to the Graves Museum of Natural History in Florida. The genus and species Bambiraptor feinbergorum were formally named by Burnham, Derstler, Currie, Bakker, Zhou, and Ostrom in 2000, with the name commemorating the Feinberg family and referencing the Disney character Bambi due to the specimen's small, young appearance.
-
-A largely complete, partially articulated juvenile holotype (AMNH FR 30556), plus a separate paratype assemblage containing duplicate elements from at least two larger individuals.
-
-- The species was originally named feinbergi; the later spelling feinbergorum is not a mandatory correction.
-- The holotype and multi-individual paratype assemblage must be kept distinct.
-- Adult size, proportions and ecology cannot be derived securely from the juvenile holotype.
+The holotype, AMNH FR 30556, is a juvenile skeleton. A separate set of paratype bones contains duplicate elements from at least two larger individuals, so it cannot be combined into a single adult skeleton.
 
 ## Where it lived
 
-Bambiraptor's bird-like skeletal proportions, particularly its forelimb and brain anatomy, made it a focal point in discussions of the dinosaur-to-bird transition. However, its taxonomic validity remains disputed: the holotype may be a juvenile Saurornitholestes, and the possibility that elements from multiple individuals were combined in the specimen has been raised. These unresolved questions make Bambiraptor an important but cautionary case in palaeoecological interpretation.
+The fossils come from the upper part of the Two Medicine Formation in Montana, rocks laid down on land in the Late Cretaceous.
 
-The Two Medicine Formation environment was a semi-arid floodplain ecosystem at the southern margin of the Western Interior Seaway. Bambiraptor shared this habitat with hadrosaurs and other small theropods. As a small, active predator, it likely hunted lizards, small mammals, and other vertebrates.
+## Classification
 
-Late Campanian-age formation that yielded the holotype specimen, a near-complete juvenile skeleton.
-
-The holotype comes from the late Campanian upper Two Medicine Formation.
+Bambiraptor is a member of Dromaeosauridae. Its species name was originally spelled feinbergi; the later spelling feinbergorum is not a required correction.
 
 ## Open questions
 
-- The paratype combines at least two larger individuals and cannot define one adult skeleton.
-- The holotype may represent a juvenile of another dromaeosaurid.
-- A modern monographic redescription is needed.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+- The holotype may be a juvenile of another dromaeosaurid, such as Saurornitholestes.
+- Adult size and proportions are unknown.

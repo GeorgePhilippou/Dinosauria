@@ -12,7 +12,7 @@ mass_kg: null
 diet: Carnivore
 found_in: [Mongolia]
 fossil_record: 2
-fossil_record_note: "The inherited categorical diet is cleared; sensory ecology and adult size are uncertain."
+fossil_record_note: "Diet, sensory ecology and adult size are uncertain."
 classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Troodontidae]
 summary: Saurornithoides mongoliensis was a troodontid from the Djadokhta Formation of Mongolia, known principally from a partial skull and skeleton.
 image:

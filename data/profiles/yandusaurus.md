@@ -12,7 +12,7 @@ diet: Herbivore
 found_in: [China]
 fossil_record: null
 specialist_review: pending
-fossil_record_note: Do not import Hexinlusaurus anatomy or attach a narrow numerical age to this genus.
+fossil_record_note: "A partial skeleton that has not been fully redescribed; its precise age is unresolved."
 classification: [Dinosauria, Ornithischia, Neornithischia]
 summary: Yandusaurus hongheensis was a small neornithischian from the Shaximiao Formation near Honghe Dam, known from a partial skeleton with skull.
 image:
@@ -31,6 +31,8 @@ sites:
     note: The broader Zigong region is noted for exceptional Middle Jurassic dinosaur assemblages including multiple small ornithischians.
 formations: "Lower Shaximiao Formation, Sichuan, China; Zigong area, Sichuan, China"
 sources:
+  - cite: "Maidment & Barrett (2025), Enigmacursor mollyborthwickae"
+    doi: "10.1098/rsos.242195"
   - cite: He (1979), original description of Yandusaurus hongheensis
     url: "https://naturalhistory.si.edu/sites/default/files/media/translated_publications/He_79.pdf"
   - cite: Boyd (2015), The systematic relationships and biogeographic history of ornithischian dinosaurs
@@ -43,37 +45,26 @@ tier: drafted
 
 ## Overview
 
-Yandusaurus ('Yandu lizard') was a basal neornithischian or small ornithopod dinosaur from the Middle Jurassic of Sichuan Province, China. The type species, Yandusaurus hongheensis, was described in 1979 from the Lower Shaximiao Formation and reached about 3 metres in length. It was a lightly built, bipedal herbivore, one of a suite of small dinosaurs known from the richly productive Jurassic beds of the Sichuan Basin.
+Yandusaurus was a small two-legged plant-eating dinosaur from the Jurassic of Sichuan, China, named in 1979.
 
-Yandusaurus contributes to the picture of neornithischian diversity during the Middle Jurassic of China, a period and region that is increasingly recognised as important for understanding early ornithischian evolution. Its precise phylogenetic placement — whether it is a basal ornithopod or a more stemward neornithischian — has been debated, and it has at times been compared with Agilisaurus from the same formation, though these two are now generally treated as distinct genera.
+It is known from a partial skeleton with skull. A second species once placed here has since been moved to Hexinlusaurus, so older descriptions may mix the two.
 
 ## Anatomy & life
 
-The Lower Shaximiao Formation is one of the richest Middle Jurassic dinosaur assemblages in the world, yielding sauropods such as Shunosaurus and Omeisaurus, stegosaurs, large theropods, and numerous small ornithischians. Yandusaurus shared this environment with a diverse array of contemporaries, and the formation preserves a valuable window into Middle Jurassic ecosystems in East Asia before the diversification events of the Late Jurassic.
-
-Early literature sometimes confused or synonymised Yandusaurus with Agilisaurus louderbacki, another small neornithischian from the same formation that was described separately in 1990. Modern consensus treats them as distinct taxa with different anatomical features, though both are among the small bipedal ornithischians that characterise the basal radiation of Neornithischia in Middle Jurassic China.
+It was a lightly built neornithischian, the group that includes ornithopods and their relatives.
 
 ## Fossil record
 
-Yandusaurus hongheensis was named by He Xinlu in 1979 from material discovered in the Lower Shaximiao Formation of Sichuan Province. The genus name refers to Yandu, an old name for the Zigong area of Sichuan, while the species name hongheensis references the Honghe (Red River) area of the locality. The specimen consists of partial skeletal material including limb elements and vertebrae.
-
-Partial skeleton with skull and postcranium; second historical species excluded.
-
-- Yandusaurus multidens was transferred to Hexinlusaurus and should not expand Yandusaurus anatomy.
-- Published accounts disagree over whether the type belongs to the lower or upper member of the Shaximiao Formation.
-- Its exact position among early neornithischians varies.
+The type is a partial skeleton including skull and body bones. It has not been comprehensively redescribed.
 
 ## Where it lived
 
-Middle Jurassic floodplain deposits of the Sichuan Basin from which Yandusaurus was described.
-
-The type locality is near Honghe Dam in the Shaximiao Formation, but lower-versus-upper member assignment is disputed; no narrow stage or numerical age is defensible.
+It comes from the Shaximiao Formation near Honghe Dam. Published accounts disagree on whether the beds belong to the lower or upper part of the formation.
 
 ## Classification
 
-Yandusaurus was a lightly built, bipedal herbivore with elongated hindlimbs suggesting a cursorial lifestyle. Its classification has fluctuated between Hypsilophodontidae (now considered a wastebasket taxon), basal Ornithopoda, and basal Neornithischia. Modern analyses tend to place it either as an early ornithopod or as a basal neornithischian outside Ornithopoda, in a position that makes it informative for early ornithischian diversification.
+Its place among early neornithischians varies. A 2025 study of Enigmacursor, from North America, found Yandusaurus to be that animal's closest relative.
 
 ## Open questions
 
-- The type needs modern comprehensive redescription and its member assignment remains unresolved.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+- The age of the type specimen and its relationships are both unsettled.

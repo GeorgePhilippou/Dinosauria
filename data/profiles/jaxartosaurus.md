@@ -46,36 +46,26 @@ tier: drafted
 
 ## Overview
 
-Jaxartosaurus (meaning 'Jaxartes River lizard') was a herbivorous lambeosaurine hadrosaur from the Late Cretaceous of Kazakhstan and China, living approximately 90–84 million years ago. Known only from a skull roof and braincase, it is one of the more fragmentarily represented hadrosaurs from Central Asia. It was named by Anatoly Nikolaevich Riabinin in 1939 from material found in the Dabrazhin Formation (Coniacian) of Kazakhstan.
+Jaxartosaurus was a duck-billed dinosaur from the Late Cretaceous of southern Kazakhstan, named after the ancient name of the Syr Darya river. It was described in 1939.
 
-Jaxartosaurus is placed within Lambeosaurinae, the hollow-crested hadrosaurs, suggesting it may have borne a crest similar to those of Parasaurolophus or Corythosaurus. However, the limited material makes the precise crest morphology unknown. Its Central Asian location is significant for understanding hadrosaur biogeography: as hadrosaurs diversified across Laurasia in the Late Cretaceous, Central Asian forms like Jaxartosaurus may represent early members of lineages that later dispersed into both Asia and North America.
+It belongs to the lambeosaurines, the hadrosaurs that typically carried hollow head crests, but it is known mainly from an incomplete skull.
 
 ## Anatomy & life
 
-Only a skull roof and braincase are known for Jaxartosaurus, making detailed anatomical reconstruction impossible. The elements present indicate a large hadrosaur and are consistent with lambeosaurine affinities, potentially suggesting a cranial crest, though its form remains unknown.
-
-Jaxartosaurus is one of the few lambeosaurine hadrosaurs documented from Central Asia, and its geographic position is informative for understanding hadrosaur dispersal routes between Asia and North America during the Late Cretaceous. Despite its fragmentary nature, it remains a biogeographically important taxon in studies of Cretaceous hadrosaur diversity.
+Like other hadrosaurs it was a plant-eater. The preserved skull is not complete enough to show the shape of a full crest.
 
 ## Fossil record
 
-Jaxartosaurus aralensis was described in 1939 by A.N. Riabinin from skull material found in Kazakhstan. The genus name refers to the Jaxartes River (modern Syr Darya), near which the fossils were found, and the species name references the Aral Sea region. Additional material has been tentatively referred to Jaxartosaurus from Xinjiang, China.
-
-Incomplete type skull with fragmentary postcranial material from the same dinosaur-bearing deposit.
-
-- The skull is incomplete and the same-deposit postcranium is fragmentary.
-- The shape of a complete crest cannot be recovered confidently from the preserved type alone.
-- Herbivory is secure at the hadrosaurid level, but detailed ecology is unknown.
+The type material is chiefly a partial skull. Fragmentary bones of the body from the same deposits have also been referred to it, but no complete skeleton is known.
 
 ## Where it lived
 
-The Coniacian deposits of Kazakhstan record Late Cretaceous terrestrial environments on the western margins of the Asian continent. Jaxartosaurus would have inhabited river systems and floodplains in this region, in an ecosystem that likely included other ornithopods, ankylosaurs, and theropods of Late Cretaceous Asia.
+The fossils come from dinosaur-bearing beds near Kyrk-Kuduk and Alym-Tau in southern Kazakhstan.
 
-The source of the type skull roof and braincase, from Coniacian-age deposits near the ancient Jaxartes (Syr Darya) River.
+## Classification
 
-Rozhdestvensky placed the southern Kazakhstan dinosaur beds containing Jaxartosaurus in the Coniacian-Santonian; the unrelated Syuk-Syuk occurrence is excluded.
+Jaxartosaurus is generally treated as an early-diverging lambeosaurine. Its precise relationships are uncertain.
 
 ## Open questions
 
-- The type is fragmentary and lacks a modern comprehensive redescription.
-- Crest form, referred postcrania and precise lambeosaurine relationships require specialist review.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+- The form of the crest and the referral of the body bones both need re-examination.

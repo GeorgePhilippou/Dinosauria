@@ -12,7 +12,7 @@ diet: Herbivore
 found_in: [China]
 fossil_record: null
 specialist_review: pending
-fossil_record_note: "Length and numerical age are cleared; validity and body proportions remain uncertain."
+fossil_record_note: "One incomplete skeleton; its validity, proportions and precise age are uncertain."
 classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Eusauropoda]
 summary: Yuanmousaurus jiangyiensis was a Chinese eusauropod from the Zhanghe Formation, based on one incomplete postcranial skeleton. Later comparison questioned whether its proposed diagnostic characters are unique.
 image:
@@ -41,34 +41,26 @@ tier: drafted
 
 ## Overview
 
-Yuanmousaurus ('Yuanmou lizard') was a large eusauropod dinosaur from the Middle Jurassic of Yunnan Province, China. It appears to have been a large animal for a Middle Jurassic sauropod. The type and only species, Yuanmousaurus jiangyiensis, was described from an incomplete skeleton collected near Yuanmou County.
+Yuanmousaurus was a sauropod from the Jurassic of Yunnan, China, named by Lü Junchang and colleagues in 2006 after Yuanmou County.
 
-Named by Lü and colleagues in 2006, Yuanmousaurus is placed within Eusauropoda, the vast majority of sauropods excluding the most primitive genera. Yunnan Province, where it was found, has long been recognised as a hotspot for Jurassic sauropod diversity, and Yuanmousaurus adds to the record of large Middle Jurassic sauropods from East Asia. Its size suggests that by the Middle Jurassic, Chinese sauropods had already achieved the enormous body dimensions characteristic of the group.
+It is known from one incomplete skeleton without a skull.
 
 ## Anatomy & life
 
-The available skeleton of Yuanmousaurus, while incomplete, indicates an animal of very large size for a Middle Jurassic taxon. Its vertebrae show the typical eusauropod features of well-developed pleurocoels (hollows) and complex articulating surfaces, adaptations for lightening the vertebral column while maintaining structural integrity in very large animals. The limb proportions are consistent with a graviportal quadruped.
-
-Yunnan Province has yielded a succession of sauropodomorphs spanning the Early to Middle Jurassic, including Lufengosaurus, Yimenosaurus, and various eusauropods. Yuanmousaurus fits into the broader pattern of sauropod gigantism developing through the Middle Jurassic in East Asia, a trend that would culminate in the enormous mamenchisaurids such as Mamenchisaurus and Omeisaurus known from the slightly later Upper Shaximiao Formation of Sichuan.
-
-Yuanmousaurus is known from an incomplete skeleton lacking the skull, which limits confident determination of its diet and sensory capabilities. Its phylogenetic placement within Eusauropoda is broadly agreed upon, but more precise relationships to other Asian Middle Jurassic sauropods await either better material or a comprehensive phylogenetic analysis incorporating the full suite of Asian taxa from this interval.
+It was a large four-legged plant-eater. The describers noted a complex arrangement of bony struts on its back vertebrae. Little of the neck is preserved.
 
 ## Fossil record
 
-Yuanmousaurus jiangyiensis was described in 2006 by Lü Junchang, Li Tiangui, Ji Shu'an, Wang Zhenghui, Zhang Xingliao, and Dong Zhiming from an incomplete skeleton recovered near Yuanmou County, Yunnan Province. The genus name references Yuanmou, while the species name jiangyiensis refers to the locality Jiangyi. The specimen includes vertebrae, limb elements, and girdle elements sufficient for a preliminary phylogenetic assessment.
-
-One incomplete postcranial skeleton without skull and with little neck.
-
-- The skull is absent and the neck is very incomplete.
-- Body length is not estimated here because the specimen is incomplete and the name’s validity uncertain.
+The only specimen is a partial skeleton of the body.
 
 ## Where it lived
 
-Middle Jurassic deposits of Yunnan Province from which Yuanmousaurus jiangyiensis was recovered.
+It comes from the Zhanghe Formation of the Yuanmou Basin.
 
-The Zhanghe Formation is Middle Jurassic but lacks a narrow, universally agreed stage or numerical date.
+## Classification
+
+The original study placed it among eusauropods, more advanced than Omeisaurus and less so than Euhelopus, and noted similarities to Patagosaurus.
 
 ## Open questions
 
-- Diagnostic validity, phylogeny, age and size need specialist reassessment.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+- Later comparison has questioned whether the features used to define it are unique.

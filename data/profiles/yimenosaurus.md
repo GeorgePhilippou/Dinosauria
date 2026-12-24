@@ -40,37 +40,26 @@ tier: drafted
 
 ## Overview
 
-Yimenosaurus ('Yimen lizard') was a large sauropodomorph dinosaur from the Early Jurassic of Yunnan Province, China. It reached about 9 metres in length, making it one of the largest sauropodomorphs of its time in Asia, and is known from approximately 10 partial skeletons and at least one skull collected near Yimen County. The type species, Yimenosaurus youngi, was named in 1990 in honour of the eminent Chinese palaeontologist C.C. Young.
+Yimenosaurus was an early relative of the sauropods from the Early Jurassic of Yunnan, China, named in 1990 by Bai Zhikui, Yang Jianwei and Wang Guofu.
 
-Yimenosaurus is placed within basal Sauropodomorpha (informally 'prosauropods'), though it occupies a relatively advanced position closer to true sauropods than many earlier members of the group. Its relatively complete material makes it one of the better-known Early Jurassic sauropodomorphs from China and provides valuable data on the morphological transition between prosauropods and true sauropods in Asia during the Jurassic.
+More than ten partial skeletons have been reported, yet the animal is little understood because they have not been described in detail.
 
 ## Anatomy & life
 
-Yimenosaurus is known from approximately 10 partial skeletons, making it one of the better-represented Early Jurassic sauropodomorphs from China. Available material includes cranial and postcranial elements that reveal a large-bodied, long-necked animal retaining leaf-shaped teeth appropriate for herbivory. Its larger size relative to earlier sauropodomorphs like Lufengosaurus from the same region suggests either different ecological specialisation or temporal evolution toward the sauropod grade.
-
-Yunnan Province is one of the most productive regions in the world for Early and Middle Jurassic dinosaur fossils, with formations spanning the Triassic–Jurassic transition through the Middle Jurassic. The successive sauropodomorph faunas of this region — from basal forms like Lufengosaurus through Yimenosaurus and on to the abundant sauropods of the later Jurassic — provide an unusually detailed record of sauropod origins.
+It was a plant-eater. The reported material includes informative skull and jaw bones, but the original account gives few illustrations, so its anatomy cannot yet be assessed fully.
 
 ## Fossil record
 
-Yimenosaurus youngi was described in 1990 by Bai Zhikui, Yang Jianwei, and Wang Guofu from material collected in Yunnan Province, China. The genus name references Yimen County, the area of the type locality, while the species name honours the pioneering Chinese vertebrate palaeontologist Chung Chien Young (Yang Zhongjian), a founding figure of Chinese dinosaur science.
-
-More than ten partial skeletons reported, including substantial cranial and postcranial material.
-
-- The reported sample is much larger than two skeletons and includes informative skull and jaw material.
-- The original account is brief and inadequately illustrated relative to the amount of material.
-- A modern first-hand redescription is needed before specimen-level completeness, diagnosis and adult size can be assessed securely.
+The reported sample includes substantial skull and body material from several individuals. Their maturity and completeness have not been documented specimen by specimen.
 
 ## Where it lived
 
-Early Jurassic fluvial deposits of Yunnan Province from which Yimenosaurus youngi was described.
-
-The Fengjiahe Formation is Early Jurassic, but the Yimenosaurus horizon is not dated well enough to justify a narrow stage or numerical range.
+The fossils come from the Fengjiahe Formation of Yimen County.
 
 ## Classification
 
-Yimenosaurus occupies a relatively advanced position among basal sauropodomorphs, with some analyses placing it closer to true sauropods than Plateosaurus or Massospondylus. Yunnan Province had already produced abundant prosauropod material (notably the Lufeng Formation fauna including Lufengosaurus), and Yimenosaurus from slightly younger deposits represents a continuation of sauropodomorph evolutionary trends toward greater size and obligate quadrupedality.
+Yimenosaurus is treated as a non-sauropod sauropodomorph within Massopoda.
 
 ## Open questions
 
-- Abundant material is reported, but the genus still lacks a modern comprehensive first-hand redescription and phylogenetic test.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+- A modern first-hand redescription and analysis of its relationships are needed.

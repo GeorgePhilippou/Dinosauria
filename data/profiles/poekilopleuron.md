@@ -44,36 +44,26 @@ tier: drafted
 
 ## Overview
 
-Poekilopleuron (meaning 'varied ribs') was a large carnivorous theropod from the Middle Jurassic of what is now Normandy, France, living approximately 168–165 million years ago. It was described by Eudes-Deslongchamps in 1837–1838. It is known from a single partial skeleton—including forelimb, hind limb, and vertebral elements—found in the Calcaires de Caen Formation near Caen in Basse-Normandie.
+Poekilopleuron was a large predatory theropod from the Middle Jurassic of Normandy, described by Eudes-Deslongchamps in 1838. It was one of the earliest dinosaurs to be studied.
 
-Poekilopleuron belongs to Megalosauridae within the Tetanurae and is currently placed in the subfamily Eustreptospondylinae by some authorities; its PBDB record synonymises it partly with Megalosaurus. The original specimen was also lost during World War II bombing of Caen, leaving science dependent on earlier descriptions and casts. Its large forelimbs were an early observation that informed understanding of megalosauroid anatomy.
+Its only skeleton, held in Caen, was destroyed during the Second World War, so it is now known from the original descriptions, casts and a few surviving pieces.
 
 ## Anatomy & life
 
-Known elements include forelimb bones, vertebrae, pelvic fragments, and hind limb material. The forelimbs were notably robust, consistent with the megalosaurid body plan. It was evidently one of the larger European theropods of the Jurassic, though the skeleton is only partial.
+The skeleton showed a two-legged carnivore with strong forelimbs. Eudes-Deslongchamps made observations that have since been read as hints that it ate some fish. No complete skull was found.
 
 ## Fossil record
 
-Poekilopleuron bucklandii was described by Jacques-Amand Eudes-Deslongchamps in 1837–1838 from material excavated near Caen, Normandy. It was among the earliest large theropods to be scientifically described in France. The specimen was destroyed during Allied bombardment of Caen in World War II.
-
-Poekilopleuron has had a complicated taxonomic history; material was at times referred to Megalosaurus, and the PBDB treats it as Megalosaurus (Poekilopleuron). It is currently regarded by many workers as a distinct genus within Megalosauridae, though its precise relationships within that family remain uncertain given the incompleteness of material.
-
-Destroyed partial skeleton documented by old descriptions, illustrations, casts and limited surviving pieces.
-
-- The holotype included vertebrae, ribs, forelimbs and hindlimb parts but no complete skull.
-- Its megalosauroid affinity is likely, but exact placement and even continued diagnosability are debated.
-- Many later species once assigned to Poekilopleuron have been removed.
+The lost holotype included vertebrae, ribs and parts of the forelimbs and hindlimbs. Casts of some elements have since been located.
 
 ## Where it lived
 
-The Calcaires de Caen Formation represents shallow marine and coastal deposits of Bathonian age, suggesting Poekilopleuron lived in a near-coastal lowland environment. The French Jurassic was an archipelago landscape, and large theropods appear to have been apex predators across these island-studded seas.
+The skeleton came from the Caen limestone of Normandy.
 
-Middle Jurassic limestone deposits near Caen that produced the only known Poekilopleuron skeleton.
+## Classification
 
-The Calcaire de Caen type unit is Bathonian, approximately 168-166 million years old.
+It is usually regarded as a megalosauroid. Many species once placed in the genus have been removed, including the Normandy skull now called Dubreuillosaurus.
 
 ## Open questions
 
-- The original type is destroyed, limiting modern character testing.
-- Some surviving material and casts require a modern comprehensive audit.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+- With the original destroyed, it is hard to test whether the species can still be diagnosed.

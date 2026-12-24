@@ -13,7 +13,7 @@ diet: Carnivore
 posture: on 2 legs
 found_in: [China]
 fossil_record: 3
-fossil_record_note: Length and mass are cleared because current values conflate species and specimens.
+fossil_record_note: "Size figures combine different species and specimens."
 classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Allosauroidea, Metriacanthosauridae]
 summary: Yangchuanosaurus was a metriacanthosaurid from the Upper Shaximiao Formation, represented by substantial skulls and partial skeletons assigned to Y. shangyouensis and the possibly synonymous Y. magnus.
 image:

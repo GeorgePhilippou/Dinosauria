@@ -14,7 +14,7 @@ found_in: [Mongolia]
 fossil_record: 2
 fossil_record_note: Plant-dominated feeding is well supported, but exact diet and whole-body proportions remain partly inferred.
 classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, Therizinosauria, Therizinosauridae]
-summary: Segnosaurus galbinensis was a large therizinosaurid from the Bayanshiree Formation of Mongolia. It is known from several partial individuals, including distinctive lower jaws and postcranial bones. Its jaws and specialised teeth support herbivory or plant-dominated omnivory, so the former catalogue label of carnivore was misleading.
+summary: Segnosaurus galbinensis was a large therizinosaurid from the Bayanshiree Formation of Mongolia. It is known from several partial individuals, including distinctive lower jaws and postcranial bones. Its jaws and specialised teeth support herbivory or plant-dominated omnivory.
 image:
   file: Segnosaurus skeletal.png
   credit: "IJReid · CC BY 4.0"

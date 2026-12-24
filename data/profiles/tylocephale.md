@@ -12,7 +12,7 @@ mass_kg: null
 diet: Herbivore
 found_in: [Mongolia]
 fossil_record: 1
-fossil_record_note: "Length is cleared; no postcranial skeleton, exact diet or behaviour."
+fossil_record_note: "No skeleton behind the skull is known, so size, exact diet and behaviour are uncertain."
 classification: [Dinosauria, Ornithischia, Pachycephalosauria, Pachycephalosauridae]
 summary: Tylocephale gilmorei was a pachycephalosaurid from the Baruungoyot Formation of Mongolia, known from a partial skull and jaw.
 image:

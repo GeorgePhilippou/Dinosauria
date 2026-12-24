@@ -46,36 +46,26 @@ tier: drafted
 
 ## Overview
 
-Graciliceratops (meaning 'gracile horned face') was a tiny herbivorous ceratopsian dinosaur from the Late Cretaceous of Mongolia, estimated to have lived approximately 100–84 million years ago. Known from a partial skull and skeleton recovered from the Baynshire Formation of Omnogov, it is remarkable for its diminutive size — potentially as small as 80 centimetres in length — making it one of the smallest known ceratopsians. It was named by Paul Sereno in 2000.
+Graciliceratops was a small early relative of the horned dinosaurs from the Late Cretaceous of Mongolia. Paul Sereno named it in 2000.
 
-Graciliceratops is classified within Neoceratopsia and may represent a transitional form between the primitive, smaller ceratopsians of Asia and the larger, more derived forms that would later flourish in North America. Its small size and relatively simple frill provide information on the early stages of ceratopsian evolution. The limited material available means several aspects of its anatomy and exact phylogenetic position remain uncertain.
+It is known from a fragmentary skeleton that probably belonged to a young animal, so its small size may not reflect that of an adult.
 
 ## Anatomy & life
 
-The known material includes partial skull elements and some postcranial bones, suggesting an animal potentially no more than 80 centimetres long. Like other basal neoceratopsians, Graciliceratops would have had a small frill and a beak adapted for cropping vegetation. Its gracile proportions distinguish it from the robust protoceratopsids.
-
-Graciliceratops contributes to the understanding of small-bodied ceratopsian diversity in Asia during the Cenomanian. Its position within Neoceratopsia, combined with its age and geography, informs discussions about the evolutionary transition between Asian basal forms and the large-bodied Ceratopsidae that radiated in North America.
+Its teeth and jaws show that it was a plant-eater, as other neoceratopsians were. The skull is represented only by limited parts of the jaws and frill, and the detail of its diet and behaviour is unknown.
 
 ## Fossil record
 
-Graciliceratops mongoliensis was named in 2000 by Paul Sereno based on partial skull and postcranial material from the Baynshire Formation of Mongolia. The genus name reflects the slender build of the animal compared to larger ceratopsians. The specimen is among the smallest ceratopsians described from Asia.
-
-One fragmentary, probably juvenile partial skeleton with limited cranial material.
-
-- The holotype is neither complete nor securely adult.
-- Small body size may partly reflect immaturity.
-- Herbivory is supported by ceratopsian teeth and jaws, but detailed diet is unknown.
+The material is a single partial skeleton, neither complete nor securely adult.
 
 ## Where it lived
 
-The Baynshire Formation preserves a Late Cretaceous semi-arid environment in what is now the Gobi region of southern Mongolia. Graciliceratops would have been a small browsing herbivore in this setting, potentially vulnerable to the theropod predators known from equivalent formations.
+The fossils come from the Bayan Shireh Formation of Mongolia.
 
-The sole formally documented source of Graciliceratops material, dating to the Cenomanian stage of the Late Cretaceous.
+## Classification
 
-Bayan Shireh dating remains broad and should not be rendered as a precise single age.
+Graciliceratops belongs to Neoceratopsia, the group that includes Protoceratops and the large horned dinosaurs. Its exact position among the early forms is uncertain. Some fossils once included under Microceratops were later assigned to this genus.
 
 ## Open questions
 
-- The type is fragmentary and immature.
-- A comprehensive modern redescription and renewed differential diagnosis are needed.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+- A modern redescription is needed to confirm which features distinguish it from other small neoceratopsians.

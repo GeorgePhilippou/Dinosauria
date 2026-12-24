@@ -13,7 +13,7 @@ diet: Carnivore
 posture: on two legs
 found_in: [Argentina]
 fossil_record: 2
-fossil_record_note: Mass is cleared and composite completeness must not be assigned to one skeleton.
+fossil_record_note: "Known from incomplete skeletons; body mass estimates rest on scaling."
 classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Carcharodontosauridae, Giganotosaurini]
 summary: Tyrannotitan chubutensis was a giant carcharodontosaurid from the Cerro Barcino Formation of Patagonia, known from two incomplete individuals with cranial and postcranial material.
 image:

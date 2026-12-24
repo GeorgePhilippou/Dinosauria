@@ -31,6 +31,8 @@ sites:
     note: "Fine-grained Early Cretaceous clay unit within the Wealden Supergroup; primary source of Becklespinax material."
 formations: "Hastings Beds / Wealden, East Sussex, England, UK; Wadhurst Clay Formation, East Sussex, England, UK"
 sources:
+  - cite: "Maisch (2016), nomenclatural status of Altispinax"
+    doi: "10.1127/njgpa/2016/0576"
   - cite: "Carrano, Benson & Sampson (2012), The phylogeny of Tetanurae and status of fragmentary taxa"
     doi: 10.1080/14772019.2011.630927
   - cite: "Naish (2010), Pneumaticity, the early years: Wealden dinosaurs and saurischian pneumaticity"
@@ -47,38 +49,30 @@ tier: drafted
 
 ## Overview
 
-Becklespinax was a large theropod dinosaur from the Early Cretaceous of England, approximately 139–133 million years ago (Berriasian to Valanginian), known from vertebrae with notably tall neural spines found in the Hastings Beds of East Sussex. It was a predator of the Wealden ecosystem. The genus is fragmentary and its exact relationships within Tetanurae remain uncertain.
+Becklespinax is a name for a large theropod known from three back vertebrae with unusually tall spines, found in the Early Cretaceous rocks of southern England.
 
-Named by Gregory Paul in 1988 (with the genus formally erected in 1991 by Olshevsky) and associated with earlier material known as 'Altispinax', Becklespinax has a convoluted nomenclatural history. The tall neural spines on the dorsal vertebrae have invited comparisons with sail-backed theropods, though whether these formed a sail, hump, or muscle attachment ridge is unknown. Its taxonomic status within Tetanurae is poorly resolved due to fragmentary material.
+So little is preserved that most modern reviews treat the name as dubious. The tall spines do not show what shape any crest or sail along the back would have taken.
 
 ## Anatomy & life
 
-Becklespinax is known only from three articulated dorsal vertebrae with markedly elongated neural spines, suggesting a prominent dorsal ridge or sail-like structure in life. Without skull, limb or pelvic material, body length cannot be estimated reliably. The tall spines are reminiscent of those in Acrocanthosaurus and some spinosaurids, but direct phylogenetic comparison is hampered by the paucity of material.
+The vertebrae show that the animal had elongated spines over at least part of its back. Richard Owen, who described the bones when they were still assigned to Megalosaurus, thought their ridges had housed extensions of the lungs.
+
+Nothing is known of its skull, limbs or tail, so reconstructions showing a complete animal are borrowed from other theropods.
 
 ## Fossil record
 
-The vertebrae now assigned to Becklespinax were originally part of a collection made by amateur collector Samuel Beckles from Wealden deposits of East Sussex in the 19th century. The material was long associated with the name 'Altispinax' before Gregory Paul reassigned it in 1988. The genus name Becklespinax honours Beckles and references the tall spines ('spinax' from Latin spina, spine).
-
-Three associated dorsal vertebrae.
-
-- The name-bearing specimen NHMUK R1828 comprises three associated dorsal vertebrae.
-- The better-known name Altispinax dunkeri is also problematic and should not be used to supply a skull, limbs or a sail.
+The name rests on NHMUK R1828, three associated dorsal vertebrae from East Sussex.
 
 ## Where it lived
 
-During the Early Cretaceous the Wealden of southern England was a broad, low-lying fluvial plain with rivers, lakes, and deltaic environments. Becklespinax shared this landscape with other theropods, ornithopods such as Iguanodon, and sauropods. It was likely an apex or near-apex predator in this system.
-
-Lower Cretaceous Wealden fluvial and lacustrine sediments yielding theropod vertebrae attributed to Becklespinax.
-
-The specimen is from the Valanginian Wadhurst Clay/Hastings Beds succession.
+The bones come from the Hastings Beds, part of the Wealden succession of river and floodplain deposits in southern England.
 
 ## Classification
 
-The genus has a complex history, having been variously assigned to Altispinax, to unnamed Tetanurae, and debated as potentially synonymous with other Wealden theropods. Current consensus treats Becklespinax as a valid but highly fragmentary and incertae sedis tetanuran. Future discoveries of more complete material from Wealden beds would be needed to clarify its relationships.
+The vertebrae are those of a tetanuran theropod, but its family cannot be settled. The naming history is tangled: Gregory Paul proposed the species name altispinax in 1988, and George Olshevsky coined Becklespinax in 1991.
 
 ## Open questions
 
-- The specimen may be indeterminate Tetanurae.
-- Diagnostic validity and correct nomenclature need specialist review.
-- The neural-spine soft tissue is unknown.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+### What should the animal be called?
+
+A 2016 study by Michael Maisch argued that the older name Altispinax dunkeri is valid for these vertebrae, which would make Becklespinax a junior synonym. The wider question of whether such limited material can support any genus remains.

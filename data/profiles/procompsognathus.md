@@ -13,7 +13,7 @@ diet: Carnivore
 found_in: [Germany]
 fossil_record: null
 specialist_review: pending
-fossil_record_note: Do not reconstruct the skull or claim a precise coelophysoid position as certain.
+fossil_record_note: "The skull may belong to a different animal, and its position among early theropods is uncertain."
 classification: [Dinosauria, Saurischia, Theropoda, Neotheropoda incertae sedis]
 summary: Procompsognathus triassicus is based on a small, incomplete skeleton from the Lowenstein Formation of Germany. The specimen is poorly preserved, and parts of the skull may belong to a non-dinosaurian archosaur.
 image:
@@ -44,36 +44,26 @@ tier: drafted
 
 ## Overview
 
-Procompsognathus (meaning 'before Compsognathus') was a small carnivorous theropod from the Late Triassic of Germany, living approximately 215–211 million years ago. Named by Eberhard Fraas in 1913, it is known from a single, badly crushed partial skeleton from the Löwenstein Formation of Baden-Württemberg. It is classified within Coelophysoidea, making it one of the earliest members of that group.
+Procompsognathus was a small reptile from the Late Triassic of Germany, named by Eberhard Fraas in 1913 and long presented as one of the earliest predatory dinosaurs.
 
-Procompsognathus is scientifically significant as one of the earliest known small theropods from Europe, providing evidence of theropod diversity at the dawn of the dinosaur radiation. However, because the holotype is so poorly preserved—crushed and incomplete—its exact anatomy and phylogenetic placement remain uncertain. Some features attributed to it may be taphonomic artefacts rather than genuine anatomical details.
+The fossils are badly crushed, and the skull and body associated under the name may not belong to the same kind of animal.
 
 ## Anatomy & life
 
-The holotype specimen is severely crushed and disarticulated, making accurate anatomical reconstruction extremely difficult. Some features of the skull that were initially described may be preservation artefacts; this has led to uncertainty about its exact phylogenetic position, with some analyses placing it outside Coelophysidae.
-
-Procompsognathus lived during the Norian stage, shortly after the Carnian Pluvial Event. Early dinosaurs were diversifying rapidly across the supercontinent Pangaea, and small carnivorous forms like Procompsognathus competed with other archosaurs including early crocodylomorphs in semi-arid European environments.
-
-Despite its fragmentary nature, Procompsognathus represents one of the few body fossil records of small theropods from the Late Triassic of Europe, complementing the richer track record from this interval. It provides important biogeographic data on the early spread of Coelophysoidea across Pangaea.
+The body bones suggest a lightly built, two-legged animal similar to the early theropods called coelophysoids. Its head, diet and size cannot be established with confidence.
 
 ## Fossil record
 
-Procompsognathus triassicus was described by Eberhard Fraas in 1913 from a badly crushed partial skeleton collected in Württemberg. The name reflects its perceived similarity to the later Jurassic Compsognathus, though the two are not closely related. Fraas placed it among early theropods based on its small size and bipedal posture.
-
-Poorly preserved incomplete skeleton with possibly misassociated cranial pieces.
-
-- The postcranium is broadly consistent with a small neotheropod or coelophysoid.
-- Cranial material was historically overinterpreted and may be chimaeric.
-- Precise diet, size and relationships cannot be established confidently.
+The material is a poorly preserved partial skeleton with associated cranial pieces.
 
 ## Where it lived
 
-Late Triassic (Norian) continental redbeds of southwestern Germany yielding the only known Procompsognathus specimen.
+It comes from the Löwenstein Formation of Baden-Württemberg.
 
-The type specimen is Norian (Late Triassic) in age.
+## Classification
+
+The body is consistent with an early neotheropod. In 1992 Sereno and Wild argued that the type is a composite, with a theropod body and the skull of an early relative of crocodiles.
 
 ## Open questions
 
-- The skull association and diagnostic validity need further revision.
-- Fine theropod placement is unresolved.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+- Which parts belong together, and whether the name can be diagnosed, remain unsettled.

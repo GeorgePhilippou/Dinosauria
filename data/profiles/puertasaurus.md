@@ -13,7 +13,7 @@ diet: Herbivore
 posture: on four legs
 found_in: [Argentina]
 fossil_record: 1
-fossil_record_note: Do not present a precise mass, length or complete skeleton.
+fossil_record_note: "Too little is preserved for a precise mass, length or full skeletal restoration."
 classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauria, Lognkosauria]
 summary: "Puertasaurus reuili was a giant titanosaur from southern Patagonia, based on only four vertebrae: one cervical, one dorsal and two caudals."
 image:

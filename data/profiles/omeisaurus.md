@@ -13,7 +13,7 @@ diet: Herbivore
 found_in: [China]
 fossil_record: null
 specialist_review: pending
-fossil_record_note: Do not present a composite of all named species as one complete animal.
+fossil_record_note: "The skeleton is pieced together from several named species, so no single animal is known in full."
 classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Eusauropoda, Mamenchisauridae]
 summary: Omeisaurus is a genus of Chinese eusauropods centred on the Middle Jurassic Shaximiao succession. Several species and many skeletons have been assigned to it, but genus limits and species referrals require modern revision.
 image:
@@ -51,36 +51,26 @@ tier: drafted
 
 ## Overview
 
-Omeisaurus (meaning 'Omei lizard') was a large sauropod dinosaur from the Middle to Late Jurassic of Sichuan Province and adjacent regions of China. Fossils are known from the Shaximiao Formation and related deposits of Sichuan, Gansu and Chongqing. Multiple species have been named. It was a quadrupedal herbivore that moved in gregarious groups.
+Omeisaurus was a long-necked sauropod from the Jurassic of China, named by C. C. Young in 1939 after Mount Emei in Sichuan.
 
-Described by Young (C.C. Young) in 1939, Omeisaurus is placed in Mamenchisauridae, a family of East Asian sauropods characterised by very elongated necks. PBDB confirms its family placement as Mamenchisauridae. Omeisaurus is among the most abundant sauropods from the Chinese Jurassic fossil record and has been important for understanding East Asian sauropod diversity, with multiple well-preserved specimens from the Dashanpu quarry site near Zigong, Sichuan.
+Several species and many skeletons have been assigned to it, but they have not all been shown to belong to one genus.
 
 ## Anatomy & life
 
-Like other mamenchisaurids, Omeisaurus had an exceptionally long neck relative to its body, formed by elongated cervical vertebrae. The neck may have accounted for nearly half the total body length in some species, potentially serving as an adaptation for browsing at heights or angles unavailable to shorter-necked herbivores. Neck length estimates vary among species.
-
-Several species have been assigned to Omeisaurus over the decades, including O. junghsiensis, O. tianfuensis, O. luoquanensis and others. Their validity and interrelationships are subjects of ongoing study. Some phylogenetic analyses suggest the genus is paraphyletic as currently defined, and future revision may affect how many distinct species are recognised.
+It was a four-legged plant-eater with a very long neck. Measurements and features differ between the named species, so a single composite animal would be misleading. The bony tail club often drawn on it comes from material whose species is uncertain.
 
 ## Fossil record
 
-Omeisaurus junghsiensis was described by the Chinese palaeontologist C.C. Young in 1939 from material recovered near Mount Emei (Omei Shan) in Sichuan. Subsequent excavations at Dashanpu, Zigong, have produced multiple additional species and some of the most complete sauropod skeletons known from China, substantially expanding knowledge of the genus.
-
-Multiple partial to substantial skeletons assigned to several species; some cranial material.
-
-- Material attributed to different species collectively covers much of the skeleton, including skulls in some species.
-- The tail-club often shown in reconstructions is based on referred material whose species association is uncertain.
-- Long neck and quadrupedal herbivory are well supported broadly, but measurements must remain species-specific.
+Between them the referred species cover much of the skeleton, including some skull material. New species have continued to be named, such as O. puxiani from Chongqing in 2020.
 
 ## Where it lived
 
-Omeisaurus co-existed with other iconic Chinese Jurassic dinosaurs at Dashanpu, including the stegosaur Huayangosaurus, the sauropod Datousaurus, the ornithopod Xiaosaurus, and the theropod Gasosaurus. The Dashanpu quarry has been called the richest Jurassic dinosaur locality in Asia. This diverse fauna offers a detailed picture of a Middle Jurassic ecosystem.
+Most material comes from the Shaximiao Formation and equivalent rocks of Sichuan and Chongqing.
 
-Middle Jurassic deposits of the Sichuan Basin, including the Dashanpu quarry, yielding numerous Omeisaurus specimens.
+## Classification
 
-The reviewed range follows Middle Jurassic type and core species; later referrals are not used to extend the genus automatically.
+Omeisaurus is a eusauropod, usually allied with Mamenchisaurus in Mamenchisauridae.
 
 ## Open questions
 
-- The genus is probably oversplit or non-monophyletic.
-- Several historical specimens lack rigorous species-level reassessment.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+- The genus may contain too many species, or species that are not each other's closest relatives.

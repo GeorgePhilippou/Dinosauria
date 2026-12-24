@@ -13,7 +13,7 @@ diet: Herbivore
 found_in: [United Kingdom, Wales]
 fossil_record: null
 specialist_review: pending
-fossil_record_note: Do not scale juvenile anatomy confidently to an adult.
+fossil_record_note: "Known from a young animal; adult anatomy and size are unknown."
 classification: [Dinosauria, Saurischia, Sauropodomorpha]
 summary: Pantydraco caducus is a small basal sauropodomorph from fissure deposits at Pant-y-ffynnon, Wales, based mainly on an immature partial skeleton formerly assigned to Thecodontosaurus.
 image:
@@ -41,36 +41,28 @@ tier: drafted
 
 ## Overview
 
-Pantydraco (meaning 'Pant-y-ffynnon dragon', after the Welsh quarry where it was found) was an early sauropodomorph dinosaur from the latest Triassic (Rhaetian) of Wales, United Kingdom. It is known from a partial juvenile skeleton previously thought to belong to Thecodontosaurus. It was a lightly built, herbivorous or omnivorous early dinosaur.
+Pantydraco was a small early sauropodomorph from the latest Triassic of south Wales. Its name joins that of the Pant-y-ffynnon quarry, where it was found, with the Latin for dragon.
 
-Named by Galton, Yates and Kermack in 2007, Pantydraco caducus is significant as one of the few dinosaurs from Wales and one of the earliest sauropodomorphs from the British Isles. PBDB places it within Sauropodomorpha without a more precise family assignment. Its description was based on the realisation that a juvenile specimen from the Pant-y-ffynnon fissure-fill quarry near Bonvilston was distinct from Thecodontosaurus material from the same site.
+It was first described as a species of Thecodontosaurus and was given its own genus by Galton, Yates and Kermack in 2007. It is known from a young animal, and whether it is really distinct is debated.
 
 ## Anatomy & life
 
-The holotype skeleton is from a juvenile individual, which complicates diagnosis because many skeletal features change substantially during growth in sauropodomorphs. The Pant-y-ffynnon material had previously been assigned to Thecodontosaurus, a better-known sauropodomorph from nearby Bristol, UK. Recognition of Pantydraco as a separate taxon rests on differences in vertebral and limb bone morphology visible even in juvenile specimens.
-
-Early sauropodomorphs like Pantydraco were among the first large-bodied herbivores in terrestrial ecosystems following the end-Triassic mass extinction. They occupied a range of body sizes and ecological niches, from small cursorial animals to heavier browsing forms.
+The teeth and relationships of the group point to a diet mostly of plants. The naming study identified air openings in some neck vertebrae as a distinguishing feature. Adult size and posture are unknown.
 
 ## Fossil record
 
-Pantydraco caducus was formally described in 2007 by Peter Galton, Adam Yates and David Kermack, though the material itself was found much earlier at the Pant-y-ffynnon quarry in the Vale of Glamorgan. The genus name combines the Welsh quarry name with the Latin 'draco' for dragon. The species name caducus means 'falling' or 'perishable', alluding to its small, delicate juvenile bones.
-
-Immature partial skeleton with cranial and postcranial elements, plus referred fragments.
-
-- The material includes partial skull and postcranium but represents a young individual.
-- The genus was erected for differences from Thecodontosaurus antiquus.
-- Recent comparison has questioned whether those differences exceed juvenile variation, so validity remains open.
+The material is an immature partial skeleton preserving parts of the skull and body, with some referred fragments.
 
 ## Where it lived
 
-Dinosaurs from Wales are exceptionally rare. Pantydraco joins Thecodontosaurus as one of the very few Triassic-Jurassic dinosaurs from the British Isles. The fissure-fill deposits of South Wales and the Bristol area preserve a unique window into early dinosaur faunas of the Late Triassic, when Britain was part of a subtropical archipelago near the equator of Pangaea.
+The bones were preserved in sediments filling fissures in older limestone. In the Rhaetian, this part of Britain was a landscape of small islands.
 
-Latest Triassic fissure-fill deposits near Bonvilston, Vale of Glamorgan, yielding the holotype partial juvenile skeleton of Pantydraco.
+## Classification
 
-The Pant-y-ffynnon fissure fauna is latest Triassic in age, but the fossil horizon itself is not tightly dated.
+Pantydraco is an early-diverging sauropodomorph, very close to Thecodontosaurus.
 
 ## Open questions
 
-- Its distinction from juvenile Thecodontosaurus is unresolved.
-- Adult anatomy and size are unknown.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+### A juvenile Thecodontosaurus?
+
+A 2020 redescription of Thecodontosaurus found little anatomical support for separating the two, suggesting that Pantydraco may be a young individual of that species.

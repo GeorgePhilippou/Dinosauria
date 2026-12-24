@@ -12,7 +12,7 @@ mass_kg: null
 diet: Carnivore
 found_in: [Mongolia]
 fossil_record: 1
-fossil_record_note: "Length is cleared; plumage pattern and ecology are unknown."
+fossil_record_note: "Very fragmentary; body size, plumage and ecology are unknown."
 classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Dromaeosauridae]
 summary: Shanag ashile was a small dromaeosaurid from the Oosh Formation of Mongolia, known from one very fragmentary specimen consisting mainly of jaw and limited postcranial bones.
 image:

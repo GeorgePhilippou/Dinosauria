@@ -12,7 +12,7 @@ mass_kg: null
 diet: Herbivore
 found_in: [Mongolia]
 fossil_record: 3
-fossil_record_note: Head form and feeding anatomy should not be copied from Nemegtosaurus as fact.
+fossil_record_note: "The head and feeding anatomy are unknown."
 classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauria]
 summary: Opisthocoelicaudia skarzynskii was a titanosaur from the Nemegt Formation of Mongolia, represented by one well-preserved, largely articulated postcranial skeleton lacking the neck and skull.
 image:

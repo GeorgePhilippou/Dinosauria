@@ -13,7 +13,7 @@ diet: Herbivore
 found_in: [USA]
 fossil_record: null
 specialist_review: pending
-fossil_record_note: Length is cleared, and no diet detail or full anatomy should be attributed to Othnielia from its type alone.
+fossil_record_note: "Only an isolated thigh bone can be tied to the name, so size, diet and body form are unknown."
 classification: [Dinosauria, Ornithischia, Neornithischia]
 summary: Othnielia rex is a historical Morrison Formation name founded on a nondiagnostic isolated femur. It is a nomen dubium, and the type cannot be linked securely to the more complete small-bodied Morrison ornithischian skeletons once referred to Othnielia.
 image:
@@ -46,37 +46,28 @@ tier: drafted
 
 ## Overview
 
-Othnielia was a small ornithischian dinosaur from the Late Jurassic (Kimmeridgian-Tithonian) of the Morrison Formation in Wyoming and Colorado, USA. The type species is Othnielia rex, a lightly built, bipedal herbivore. It was described by Peter Galton in 1977, honouring the palaeontologist Othniel Charles Marsh.
+Othnielia is a historical name for a small plant-eating dinosaur from the Late Jurassic of the western United States. Peter Galton proposed it in 1977, honouring Othniel Charles Marsh.
 
-Othnielia has a complicated taxonomic history and its validity as a distinct genus is uncertain: the NHM notes that 'scientists no longer consider this a valid dinosaur', reflecting ongoing debate about whether the material is diagnosable. PBDB places it within Ornithopoda without a family assignment. Much of the material that was formerly attributed to Othnielia has been reassigned to Othnielosaurus or considered undiagnosable, making this one of the more problematic ornithopod taxa from the Morrison Formation.
+The name rests on a single thigh bone that cannot be told apart from those of other animals, so it is regarded as dubious. The complete skeletons once shown under this name cannot be securely linked to it.
 
 ## Anatomy & life
 
-Small ornithopods were a component of the famously diverse Morrison Formation fauna, sharing the landscape with large sauropods such as Diplodocus and Brachiosaurus, stegosaurs, and large theropods like Allosaurus and Ceratosaurus. Their small body size, bipedal agility and herbivorous diet suggest they were ecological counterparts of modern small cursorial mammals.
-
-Despite its uncertain validity, 'Othnielia' material from the Morrison Formation has contributed to understanding the diversity of small ornithischians in the Late Jurassic. The specimens have been important reference points in discussions of basal ornithopod phylogeny, even as the taxon itself has been progressively dismantled through taxonomic revision.
+The bone belongs to a small two-legged ornithischian. Its overall build, size and diet cannot be established from the type.
 
 ## Fossil record
 
-Othnielia rex was named by Peter Galton in 1977, honouring Othniel Charles Marsh, the American palaeontologist famous for his role in the 'Bone Wars'. The material comes from the Morrison Formation of the American West. The species name rex means 'king', a somewhat ironic choice for such a small animal.
-
-Nondiagnostic isolated femur; historically referred skeletons cannot be attached securely to the name.
-
-- The holotype alone does not establish a complete body plan, precise size or a distinct valid genus.
-- Carpenter and Galton (2018) proposed combining Othnielia and several other names within Nanosaurus.
-- Barrett and Maidment (2025) found that the proposed Nanosaurus synonymy was unsupported because the inadequate type specimens cannot be compared diagnostically.
+The holotype is an isolated femur. More complete small skeletons from the Morrison Formation were formerly referred to Othnielia, but those referrals are not secure.
 
 ## Where it lived
 
-Late Jurassic semi-arid floodplain deposits of Wyoming where material attributed to Othnielia has been collected.
-
-The historical material is Late Jurassic Morrison Formation.
+The bone comes from the Morrison Formation of Wyoming.
 
 ## Classification
 
-The taxonomy of Othnielia has been highly unstable. Material originally referred to the genus has been variously assigned to Laosaurus, Nanosaurus and other small Morrison ornithopods over the decades. Galton and others later argued that the holotype material is too fragmentary to diagnose, and much of the referred material has been transferred to Othnielosaurus consors. Some researchers regard Othnielia as a nomen dubium.
+It can be placed only broadly, among early neornithischians.
 
 ## Open questions
 
-- The exact neornithischian affinity of the isolated type femur cannot be resolved.
-- Specialist confirmation is still required before this profile is marked primary-literature reviewed.
+### Is Othnielia the same as Nanosaurus?
+
+In 2018 Carpenter and Galton folded Othnielia and several other names into Nanosaurus agilis. Barrett and Maidment re-examined the type specimens in 2025 and concluded that none can be diagnosed, treating all of these names as dubious.

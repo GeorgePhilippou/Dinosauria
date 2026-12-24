@@ -13,7 +13,7 @@ diet: Herbivore
 posture: on 4 legs
 found_in: [China]
 fossil_record: 2
-fossil_record_note: Do not claim a precise 17-pair plate sequence as articulated fact.
+fossil_record_note: "The exact number and arrangement of the plates are not established."
 classification: [Dinosauria, Ornithischia, Thyreophora, Stegosauria, Stegosauridae]
 summary: Tuojiangosaurus multispinus was a stegosaur from the Upper Shaximiao Formation, known from a partial skeleton including skull fragments, plates and tail spikes.
 image:

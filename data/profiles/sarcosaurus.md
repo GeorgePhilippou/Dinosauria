@@ -12,7 +12,7 @@ mass_kg: null
 diet: Carnivore
 found_in: [England, United Kingdom]
 fossil_record: 1
-fossil_record_note: "Length is cleared; no secure skull or detailed ecology can be reconstructed."
+fossil_record_note: "No secure skull is known, and little can be said about its ecology."
 classification: [Dinosauria, Saurischia, Theropoda, Neotheropoda]
 summary: Sarcosaurus woodi was an early neotheropod from the Lias Group of England, founded on fragmentary pelvic and hindlimb material. A modern redescription upheld a diagnosis but could not resolve its exact branch.
 image:
