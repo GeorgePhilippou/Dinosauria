@@ -12,7 +12,7 @@ mass_kg: 4000
 size_note: "about 6–8 m · roughly 3–4 t"
 diet: Herbivore
 posture: on 4 legs
-found_in: [Canada]
+found_in: [Canada, USA]
 fossil_record: 3
 fossil_record_note: Every skeletal region is represented across the bonebed material, but the postcranium is known mainly from disarticulated bones and individual skeletons are incomplete.
 classification: [Dinosauria, Ornithischia, Ceratopsia, Ceratopsidae, Centrosaurinae, Pachyrhinosaurini]
@@ -68,7 +68,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Pachyrhinosaurus_skull_Royal_Tyrrell.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38858"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and bone beds"

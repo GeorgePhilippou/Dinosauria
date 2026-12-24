@@ -24,17 +24,7 @@ sites:
     lat: 30.5
     lon: -3.8
     note: "Primary locality; yielded the holotype partial skeleton alongside other large theropods such as Spinosaurus and Carcharodontosaurus."
-  - name: Baharija Formation
-    region: Matruh, Egypt
-    lat: 28.2
-    lon: 28.5
-    note: Referred material tentatively attributed to Deltadromeus from this Cenomanian-age formation.
-  - name: Gara Sbaa Formation
-    region: Illizi, Algeria
-    lat: 26
-    lon: 9.5
-    note: Additional occurrence records suggest the genus may have ranged across the Cenomanian Saharan coastline.
-formations: "Kem Kem Beds, Drâa-Tafilalet, Morocco; Baharija Formation, Matruh, Egypt; Gara Sbaa Formation, Illizi, Algeria"
+formations: "Kem Kem Beds, Drâa-Tafilalet, Morocco"
 sources:
   - cite: Sereno et al. (1996), Predatory dinosaurs from the Sahara and Late Cretaceous faunal differentiation
     doi: 10.1126/science.272.5264.986

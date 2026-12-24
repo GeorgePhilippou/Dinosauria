@@ -20,7 +20,7 @@ const PERIOD_META = {
   'Late Cretaceous':  { ma:[101,66],  mid:83,  col:'var(--late-cretaceous)', raw:'#b0432a', short:'L. Cretaceous' },
 };
 const DIET_COL = { Carnivore:'var(--carnivore)', Herbivore:'var(--herbivore)', Omnivore:'var(--omnivore)' };
-const DIET_RAW = { Carnivore:'#c0503a', Herbivore:'#4f9d63', Omnivore:'#9a63c0' };
+const DIET_RAW = { Carnivore:'#c0503a', Herbivore:'#4f9d63', Omnivore:'#9a63c0', Uncertain:'#888888' };
 const CLADE_RAW = { Saurischia:'#6b62c4', Ornithischia:'#c08a2a' };
 const VALIDITY_LABELS = { valid:'Valid', nomen_dubium:'Nomen dubium', contested:'Contested', synonymised:'Synonymised' };
 
@@ -288,7 +288,7 @@ function renderCatalog() {
             <input id="cat-q" type="text" placeholder="Search name, trait, formation…" autocomplete="off">
           </div>
           <select id="f-period"><option value="all">All periods</option>${PERIOD_ORDER.map(p=>`<option>${p}</option>`).join('')}</select>
-          <select id="f-diet"><option value="all">Any diet</option>${['Carnivore','Herbivore','Omnivore'].map(x=>`<option>${x}</option>`).join('')}</select>
+          <select id="f-diet"><option value="all">Any diet</option>${['Carnivore','Herbivore','Omnivore','Uncertain'].map(x=>`<option>${x}</option>`).join('')}</select>
           <select id="f-clade"><option value="all">Both orders</option><option>Saurischia</option><option>Ornithischia</option></select>
           <select id="f-place"><option value="all">Any locality</option>${places.map(p=>`<option>${esc(p)}</option>`).join('')}</select>
           <select id="f-validity"><option value="all">Any status</option><option value="valid">Valid</option><option value="contested">Contested</option><option value="nomen_dubium">Nomen dubium</option></select>

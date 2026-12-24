@@ -1,6 +1,6 @@
 ---
 name: Pelorosaurus
-species: Pelorosaurus conybearei
+species: Pelorosaurus conybeari
 meaning: monstrous lizard
 pronunciation: pel-oh-ROW-sore-us
 status: historically valid name with disputed diagnosis and content
@@ -30,12 +30,7 @@ sites:
     lat: 51.1
     lon: -0.5
     note: Aptian-age marine-influenced deposits of southern England that have yielded sauropod bones referred to Pelorosaurus.
-  - name: Nord-Pas-de-Calais deposits
-    region: Nord-Pas-de-Calais, France
-    lat: 50.5
-    lon: 2.5
-    note: PBDB records a possible European occurrence from northern France with material tentatively assigned to or related to Pelorosaurus.
-formations: "Wealden Group, England, United Kingdom; Lower Greensand, England, United Kingdom; Nord-Pas-de-Calais deposits, Nord-Pas-de-Calais, France"
+formations: "Wealden Group, England, United Kingdom; Lower Greensand, England, United Kingdom"
 sources:
   - cite: "Upchurch, Mannion & Taylor (2015), revision of Pelorosaurus becklesii and British sauropod nomenclature"
     doi: 10.1371/journal.pone.0125819

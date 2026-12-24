@@ -12,7 +12,7 @@ mass_kg: null
 diet: Herbivore
 found_in: [France, Spain]
 fossil_record: 2
-fossil_record_note: Do not combine all European rhabdodontid material under Rhabdodon.
+fossil_record_note: "Much European material once called Rhabdodon belongs to other animals."
 classification: [Dinosauria, Ornithischia, Ornithopoda, Rhabdodontomorpha, Rhabdodontidae]
 summary: "Rhabdodon priscus was a robust rhabdodontid ornithopod from southern France. Its lectotype is a dentary; broader anatomy comes from numerous disarticulated specimens whose species assignments require locality-level care."
 image:
@@ -29,17 +29,7 @@ sites:
     lat: 42.8
     lon: -2.7
     note: Spanish Late Cretaceous units yielding Rhabdodon remains across multiple provinces.
-  - name: Grünbach / Gosau Formation
-    region: Niederösterreich, Austria
-    lat: 47.8
-    lon: 15.8
-    note: Austrian Campanian to Maastrichtian deposits with Rhabdodon and other European Late Cretaceous dinosaurs.
-  - name: "Sebeș Formation"
-    region: Alba / Hunedoara, Romania
-    lat: 46
-    lon: 23.5
-    note: Romanian Late Cretaceous beds known for insular dinosaur assemblages including Rhabdodon and the dwarf sauropod Magyarosaurus.
-formations: "Marnes Rouges Inférieures / Grès à Reptiles, Provence-Alpes-Côte d'Azur, France; Vitoria / Sedano Formations, Castilla y León / Cataluña, Spain; Grünbach / Gosau Formation, Niederösterreich, Austria; Sebeș Formation, Alba / Hunedoara, Romania"
+formations: "Marnes Rouges Inférieures / Grès à Reptiles, Provence-Alpes-Côte d'Azur, France; Vitoria / Sedano Formations, Castilla y León / Cataluña, Spain"
 sources:
   - cite: "Czepiński & Madzia (2025), Exploring the diversity and disparity of rhabdodontomorph ornithopods from the Late Cretaceous European archipelago"
     doi: 10.1038/s41598-025-98083-z

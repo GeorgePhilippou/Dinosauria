@@ -36,7 +36,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/emausaurus.html"
   - cite: "Wikipedia: Emausaurus"
     url: "https://en.wikipedia.org/wiki/Emausaurus"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 
@@ -56,7 +56,7 @@ The genus is based on sparse material, so body size, detailed armour arrangement
 
 One incomplete juvenile or subadult partial skeleton with skull fragments and osteoderms.
 
-- The wiki Middle Jurassic age is incorrect; Emausaurus is Early Jurassic.
+- It is Early Jurassic in age, not Middle Jurassic as sometimes reported.
 - The specimen is immature and incomplete.
 - It was a herbivorous thyreophoran, but its complete armour arrangement is unknown.
 

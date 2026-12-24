@@ -13,7 +13,7 @@ diet: Carnivore
 posture: on 2 legs
 found_in: [England, United Kingdom]
 fossil_record: 2
-fossil_record_note: Do not use the old global wastebasket record or call it a complete skeleton.
+fossil_record_note: "Much material once called Megalosaurus belongs to other animals, and no complete skeleton is known."
 classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Megalosauroidea, Megalosauridae]
 summary: Megalosaurus bucklandii was a large megalosaurid from the Taynton Limestone Formation of Oxfordshire. Modern revision restricts the genus to the type dentary and a limited set of comparable local bones, not the worldwide wastebasket once called Megalosaurus.
 image:
@@ -38,7 +38,7 @@ sources:
     doi: 10.1111/j.1475-4983.2008.00751.x
   - cite: "NHM: Megalosaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/megalosaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 
@@ -70,7 +70,7 @@ The Stonesfield Slate was deposited in warm, shallow-marine to coastal settings 
 
 Middle Jurassic European terrestrial to nearshore environments.
 
-The reviewed age follows the middle Bathonian Taynton Limestone and does not import unrelated Megalosaurus referrals.
+The age given here follows the middle Bathonian Taynton Limestone and leaves out unrelated material once called Megalosaurus.
 
 ## Open questions
 

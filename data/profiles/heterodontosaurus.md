@@ -65,7 +65,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Heterodontosaurus_specimen_AM_4766.jpg"
   - cite: "NHM: Heterodontosaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/heterodontosaurus.html"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and the three-tooth system"
@@ -112,7 +112,7 @@ The end of the tail is not preserved in any specimen, and no skin, filament or g
 
 Three distinct tooth types in one jaw and a small but complete skeleton make this one of the most informative early ornithischians known.
 
-- The profile Late Triassic age is incorrect; secure material is Early Jurassic.
+- Secure material is Early Jurassic; older reports of a Late Triassic age are not supported.
 - Canine-like teeth do not prove a carnivorous diet and may have had display or defence roles.
 - Jaw mechanics and tooth wear support effective plant processing, while opportunistic animal matter remains possible but unproven.
 

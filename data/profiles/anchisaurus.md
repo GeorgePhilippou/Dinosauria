@@ -1,6 +1,6 @@
 ---
 name: Anchisaurus
-species: Anchisaurus polyzelous
+species: Anchisaurus polyzelus
 meaning: near lizard
 pronunciation: ANK-ee-sore-us
 status: valid
@@ -22,7 +22,7 @@ sites:
     region: Connecticut and Massachusetts, USA
     lat: 41.8
     lon: -72.7
-    note: PBDB-listed Early Jurassic source unit for Anchisaurus.
+    note: Early Jurassic source unit for Anchisaurus.
 sources:
   - cite: Yates (2010), Revision of the Manchester sauropodomorphs and status of Anchisaurus
     doi: 10.1111/j.1475-4983.2010.00952.x
@@ -34,7 +34,7 @@ sources:
     url: "https://en.wikipedia.org/wiki/Anchisaurus"
   - cite: "PBDB: Anchisaurus"
     url: "https://paleobiodb.org/navigator/?taxon_id=38637"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 
@@ -42,7 +42,7 @@ tier: basic
 
 Anchisaurus was a small early sauropodomorph from the Early Jurassic of northeastern North America. It lived before the gigantic sauropods, at a stage when sauropodomorphs were still relatively light-bodied animals that could move actively on land.
 
-The genus has a tangled naming history, replacing earlier names that were already occupied. PBDB records it from the Portland / Agawam unit in Connecticut and Massachusetts, making it part of the early Jurassic rift-basin dinosaur record of eastern North America.
+The genus has a tangled naming history, replacing earlier names that were already occupied. It comes from the Portland Formation of Connecticut and Massachusetts, making it part of the early Jurassic rift-basin dinosaur record of eastern North America.
 
 ## Anatomy & life
 

@@ -14,7 +14,7 @@ posture: on 4 legs
 found_in: [Australia]
 fossil_record: null
 specialist_review: pending
-fossil_record_note: Do not transfer the complete Kunbarrasaurus skull and skeleton to Minmi.
+fossil_record_note: "The complete skull and skeleton once used to picture Minmi belong to Kunbarrasaurus."
 classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria]
 summary: Minmi paravertebra was an Australian ankylosaur based on a partial skeleton from the Bungil Formation of Queensland. The much more complete skeleton formerly called Minmi sp. was renamed Kunbarrasaurus and must not supply Minmi anatomy.
 image:
@@ -41,7 +41,7 @@ sources:
     url: "https://www.biodiversitylibrary.org/page/48741913"
   - cite: "NHM: Minmi profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/minmi.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 

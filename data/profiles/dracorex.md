@@ -28,7 +28,7 @@ sites:
     region: Montana, USA
     lat: 47
     lon: -106
-    note: Additional PBDB occurrences in related latest Cretaceous deposits of the northern Great Plains.
+    note: Additional occurrences in related latest Cretaceous deposits of the northern Great Plains.
 formations: "Hell Creek Formation, South Dakota, USA; Hell Creek / Montana equivalent strata, Montana, USA"
 sources:
   - cite: "Horner & Goodwin (2009), Extreme cranial ontogeny in Pachycephalosaurus"

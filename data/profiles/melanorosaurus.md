@@ -9,10 +9,10 @@ age_ma: [227, 208]
 age_note: Norian, about 227-208 million years ago
 length_m: 12
 mass_kg: null
-diet: Omnivore
+diet: Herbivore
 found_in: [South Africa]
 fossil_record: 2
-fossil_record_note: Do not combine the famous referred skull and all postcrania as one complete animal.
+fossil_record_note: "The well-known skull once referred to it may not belong with the other bones."
 classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropodiformes]
 summary: Melanorosaurus readi is a large non-sauropodan sauropodomorph from the lower Elliot Formation of South Africa. Its name-bearing series is incomplete and historically confused with other Elliot sauropodomorph material.
 image:

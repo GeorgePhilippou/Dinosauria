@@ -10,7 +10,7 @@ age_note: Campanian, about 75-71 million years ago
 length_m: 2
 mass_kg: 20
 size_note: "about 1.6–2 m · estimate"
-diet: "Unresolved · toothless beak"
+diet: Uncertain
 posture: on 2 legs
 found_in: [Mongolia]
 fossil_record: 2
@@ -61,7 +61,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Oviraptor_skull.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38559"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: The egg thief that wasn't"

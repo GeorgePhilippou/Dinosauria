@@ -24,12 +24,7 @@ sites:
     lat: 28.3
     lon: 28.9
     note: Cenomanian tidal-flat and mangrove deposits of the Western Desert of Egypt, yielding Paralititan remains including a massive forelimb element.
-  - name: Illizi Basin deposits
-    region: Illizi, Algeria
-    lat: 28
-    lon: 8.5
-    note: PBDB records a possible Cenomanian occurrence from Algeria that may be referable to or related to Paralititan.
-formations: "Baharîye Formation, Al Jizah, Egypt; Illizi Basin deposits, Illizi, Algeria"
+formations: "Baharîye Formation, Al Jizah, Egypt"
 sources:
   - cite: Smith et al. (2001), a giant sauropod from an Upper Cretaceous mangrove deposit
     doi: 10.1126/science.1060561

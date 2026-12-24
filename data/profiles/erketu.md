@@ -32,12 +32,7 @@ sites:
     lat: 44.5
     lon: 109.5
     note: "Primary type locality; articulated cervical vertebrae and other elements described by Ksepka and Norell in 2006."
-  - name: Wangshi Formation
-    region: Shandong, China
-    lat: 36.5
-    lon: 118.5
-    note: A second occurrence attributed to Erketu from this Campanian-age formation in eastern China, though this referral may require verification.
-formations: "Baynshire Formation, Dornogov Province, Mongolia; Wangshi Formation, Shandong, China"
+formations: "Baynshire Formation, Dornogov Province, Mongolia"
 sources:
   - cite: "Ksepka & Norell (2006), Erketu ellisoni, a long-necked sauropod from Mongolia"
     doi: "10.1206/0003-0082(2006)3508%5B1:EEALSF%5D2.0.CO;2"

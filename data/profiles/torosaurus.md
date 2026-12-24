@@ -15,7 +15,7 @@ found_in: [USA]
 fossil_record: 2
 fossil_record_note: "The fenestrated frill is direct evidence; whether it marks a genus or a growth stage remains contested."
 classification: [Dinosauria, Ornithischia, Marginocephalia, Ceratopsia, Ceratopsidae, Chasmosaurinae, Triceratopsini]
-summary: Torosaurus was a very large chasmosaurine ceratopsid from latest Cretaceous North America, diagnosed mainly from skulls with an elongated, fenestrated frill. A prominent hypothesis interprets Torosaurus as the fully mature form of Triceratops, but other analyses and Canadian material support retaining it as a distinct genus. The wiki presents this as an unresolved taxonomic debate.
+summary: Torosaurus was a very large chasmosaurine ceratopsid from latest Cretaceous North America, diagnosed mainly from skulls with an elongated, fenestrated frill. A prominent hypothesis interprets Torosaurus as the fully mature form of Triceratops, but other analyses and Canadian material support retaining it as a distinct genus. This remains an unresolved taxonomic debate.
 image:
   file: Torosaurus BW.jpg
   credit: "Nobu Tamura · CC BY 3.0"
@@ -40,7 +40,7 @@ sources:
     doi: 10.1093/zoolinnean/zlab120
   - cite: "NHM: Torosaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/torosaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 

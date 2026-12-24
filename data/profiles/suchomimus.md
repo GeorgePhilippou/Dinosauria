@@ -10,7 +10,7 @@ age_note: late Aptian-early Albian, about 115-112 million years ago
 length_m: 11
 mass_kg: null
 size_note: "about 9.5–11 m · mass estimates vary widely"
-diet: "Carnivore · fish likely"
+diet: Carnivore
 posture: on 2 legs
 found_in: [Niger]
 fossil_record: 3
@@ -59,7 +59,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Suchomimus,_Cristatusaurus,_and_Baryonyx_rostra.png"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=53367"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery"

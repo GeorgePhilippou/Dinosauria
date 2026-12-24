@@ -10,7 +10,7 @@ age_note: Hettangian-Pliensbachian, about 201-183 million years ago
 length_m: 4
 mass_kg: 70
 size_note: "about 4–6 m · adults"
-diet: Herbivore, possibly omnivorous
+diet: Herbivore
 posture: on 2 or 4 legs
 found_in: [Lesotho, South Africa, Zimbabwe]
 fossil_record: 4
@@ -73,7 +73,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Neotype_skeleton_of_Massospondylus_carinatus.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38642"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and Naming"

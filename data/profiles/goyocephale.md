@@ -23,7 +23,7 @@ sites:
     region: Omnogov, Mongolia
     lat: 43.5
     lon: 104
-    note: "PBDB records the genus from Omnogov; formation-level context is not yet resolved in the local enrichment."
+    note: "Recorded from Ömnögovi; the exact rock unit is not given."
 sources:
   - cite: Perle et al. (1982), Goyocephale lattimorei, a new flat-headed pachycephalosaur
     url: "https://www.app.pan.pl/archive/published/app27/app27-115.pdf"
@@ -33,7 +33,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/goyocephale.html"
   - cite: "Wikipedia: Goyocephale"
     url: "https://en.wikipedia.org/wiki/Goyocephale"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 
@@ -41,13 +41,13 @@ tier: basic
 
 Goyocephale was a small pachycephalosaurian ornithischian from Late Cretaceous Mongolia. Unlike many dome-headed dinosaurs known mainly from skull roofs, it is represented by a disarticulated skeleton including much of the skull, limbs, pelvis and vertebrae, giving a broader view of pachycephalosaur anatomy.
 
-Its name means "decorated head", combining Mongolian and Greek roots, and the species name honours Owen Lattimore. PBDB records it from Omnogov, Mongolia, but formation-level data still needs manual confirmation in this dataset.
+Its name means "decorated head", combining Mongolian and Greek roots, and the species name honours Owen Lattimore. It comes from Ömnögovi in Mongolia.
 
 ## Anatomy & life
 
 Goyocephale gives useful postcranial information for pachycephalosaurs, a group often represented by skull domes rather than fuller skeletons.
 
-The local PBDB record lacks formation detail, so ecological comparisons should stay regional until the source locality is manually verified.
+Its limb and hip bones show that it walked on two legs.
 
 ## Fossil record
 

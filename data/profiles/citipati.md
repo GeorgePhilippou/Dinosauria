@@ -8,7 +8,7 @@ period: Late Cretaceous
 age_ma: [75, 71]
 length_m: 2.1
 mass_kg: null
-diet: "diet uncertain; omnivory or herbivory plausible"
+diet: Uncertain
 found_in: [Mongolia]
 fossil_record: 4
 fossil_record_note: "Anatomy and nest association are strong; colour, sex, exact diet and species assignment of every specimen are uncertain."

@@ -56,7 +56,7 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=56398"
   - cite: "NHM: Afrovenator profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/afrovenator.html"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Known skeleton"
@@ -107,7 +107,7 @@ Because only one skeleton is known, everything said about the species rests on t
 
 ## Where it lived
 
-The profile follows the late Middle Jurassic interpretation of the Tiourarén Formation. PBDB spans a broader interval because its occurrence set includes records and formation assignments with different age resolutions.
+The profile follows the late Middle Jurassic interpretation of the Tiourarén Formation. Some databases give a broader interval because the age of the rock unit has been estimated in different ways.
 
 ## Classification
 

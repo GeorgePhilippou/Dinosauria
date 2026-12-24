@@ -38,7 +38,7 @@ sites:
     region: Soriano, Uruguay
     lat: -33.5
     lon: -57.5
-    note: Late Cretaceous deposits of Uruguay where PBDB records possible Neuquensaurus occurrences.
+    note: Late Cretaceous deposits of Uruguay with possible Neuquensaurus occurrences.
 formations: "Anacleto / Neuquén Formation, Neuquén, Argentina; Allen Formation, Río Negro, Argentina; Lecho / Salta Formation, Salta, Argentina; Asencio Formation, Soriano, Uruguay"
 sources:
   - cite: Otero (2010), appendicular skeleton of Neuquensaurus

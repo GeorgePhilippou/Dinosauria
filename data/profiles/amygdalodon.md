@@ -58,7 +58,7 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38655"
   - cite: "NHM: Amygdalodon profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/amygdalodon.html"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and Naming"
@@ -114,7 +114,7 @@ Because the assemblage is mixed and disarticulated, only features of the lectoty
 
 The only known Amygdalodon specimen — a partial skeleton including vertebrae and other elements — was found here, making this the type locality of the genus.
 
-Updated Museo de La Plata catalogue data report a late Toarcian–early Aalenian age. This crosses the Early–Middle Jurassic boundary, so the catalogue period label is necessarily simplified.
+Updated Museo de La Plata catalogue data report a late Toarcian–early Aalenian age. This crosses the Early–Middle Jurassic boundary, so a single period label is necessarily a simplification.
 
 ## Classification
 

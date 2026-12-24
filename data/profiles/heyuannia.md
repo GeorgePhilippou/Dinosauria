@@ -10,11 +10,11 @@ age_note: Campanian, roughly 83-72 million years ago
 length_m: 2
 mass_kg: null
 diet: Omnivore
-found_in: [Mongolia]
+found_in: [China, Mongolia]
 fossil_record: 2
 fossil_record_note: "High for species identity and anatomy; moderate for genus assignment; low for exact diet."
 classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Oviraptorosauria, Oviraptoridae]
-summary: "The Mongolian oviraptorid long known as Ingenia yanshini was renamed Ajancingenia because Ingenia was preoccupied, and has subsequently been combined as Heyuannia yanshini by some analyses. It is represented by a partial skull and skeleton from the Baruungoyot Formation; this page must explain the nomenclatural and phylogenetic disagreement."
+summary: "Heyuannia was a small oviraptorid from the Late Cretaceous of China and Mongolia. The Mongolian species, long known as Ingenia yanshini, was renamed Ajancingenia and is treated by some analyses as Heyuannia yanshini."
 image:
   file: Holotype block of Heyuannia huangi.png
   credit: "Rui Qiu1, Yanli Du2, Zhiqing Huang2, Xufeng Zhu1, Xiaoli Yang2, Qiang Wang3, Xiaolin Wang · CC BY 4.0"
@@ -47,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-This page covers a small oviraptorid from the Late Cretaceous of Mongolia, long known as Ingenia yanshini.
+Heyuannia was a small oviraptorid from the Late Cretaceous of China and Mongolia. The Mongolian animal was long known as Ingenia yanshini.
 
 ## Anatomy & life
 

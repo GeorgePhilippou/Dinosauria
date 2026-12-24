@@ -9,7 +9,7 @@ age_ma: [96, 83]
 age_note: approximately 96-83 million years ago
 length_m: 3.5
 mass_kg: null
-diet: "diet uncertain; omnivory or herbivory plausible"
+diet: Uncertain
 found_in: [China]
 fossil_record: 2
 fossil_record_note: Mixed, disarticulated remains and poor cranial evidence limit body-size and feeding claims.
@@ -24,12 +24,7 @@ sites:
     lat: 43.5
     lon: 116
     note: The primary source of Archaeornithomimus material, this formation has also yielded other important Late Cretaceous dinosaurs including Bactrosaurus and early tyrannosauroids.
-  - name: Dabrazhin Formation
-    region: Turkestan (Qyzylorda), Kazakhstan
-    lat: 44
-    lon: 67
-    note: Referred material from this Central Asian formation extends the known range of Archaeornithomimus into Kazakhstan.
-formations: "Iren Dabasu Formation, Nei Mongol (Inner Mongolia), China; Dabrazhin Formation, Turkestan (Qyzylorda), Kazakhstan"
+formations: "Iren Dabasu Formation, Nei Mongol (Inner Mongolia), China"
 sources:
   - cite: "Sues & Averianov (2016), Ornithomimosauria from the Upper Cretaceous of Uzbekistan"
     doi: 10.1016/j.cretres.2015.07.012

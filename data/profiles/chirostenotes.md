@@ -8,7 +8,7 @@ period: Late Cretaceous
 age_ma: [77, 75]
 length_m: 1.7
 mass_kg: null
-diet: "diet uncertain; omnivory or herbivory plausible"
+diet: Uncertain
 found_in: [Canada]
 fossil_record: 2
 fossil_record_note: Composite anatomy is useful but taxonomic association limits precise size and species claims.
@@ -23,17 +23,12 @@ sites:
     lat: 51
     lon: -111.5
     note: Late Campanian formation in southern Alberta, yielding numerous Chirostenotes specimens including type material.
-  - name: Hell Creek Formation
-    region: Montana and South Dakota, USA
-    lat: 47.5
-    lon: -104.5
-    note: Latest Cretaceous (Maastrichtian) formation yielding caenagnathid material referred to Chirostenotes.
   - name: Judith River Formation
     region: Montana, USA
     lat: 48
     lon: -108
     note: Campanian-age formation that has produced Chirostenotes material alongside diverse Late Cretaceous dinosaurs.
-formations: "Dinosaur Park Formation / Belly River Group, Alberta, Canada; Hell Creek Formation, Montana and South Dakota, USA; Judith River Formation, Montana, USA"
+formations: "Dinosaur Park Formation / Belly River Group, Alberta, Canada; Judith River Formation, Montana, USA"
 sources:
   - cite: Sues (1997), On Chirostenotes and the relationships of caenagnathids
     doi: 10.1080/02724634.1997.10011018

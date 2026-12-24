@@ -24,12 +24,7 @@ sites:
     lat: 47.5
     lon: 142.7
     note: Late Santonian marine-influenced deposits on Sakhalin Island that yielded the only known Nipponosaurus specimen.
-  - name: Yezo Group region
-    region: Hokkaido, Japan
-    lat: 43.5
-    lon: 143
-    note: Contemporaneous Late Cretaceous deposits of northern Japan where lambeosaurine material has occasionally been reported, potentially related to Nipponosaurus or close relatives.
-formations: "Ryugase Formation, Sakhalin, Russia; Yezo Group region, Hokkaido, Japan"
+formations: "Ryugase Formation, Sakhalin, Russia"
 sources:
   - cite: "Suzuki, Weishampel & Minoura (2004), anatomy and systematics of Nipponosaurus"
     url: "https://doc.rero.ch/record/15180/files/PAL_E2456.pdf"

@@ -41,17 +41,12 @@ sites:
     lat: null
     lon: null
     note: Portland Formation, Hartford Basin. The map shows a state-level reference because exact quarry coordinates are not plotted.
-  - name: McCoy Brook Formation
-    region: Nova Scotia, Canada
-    lat: 45.5
-    lon: -64.5
-    note: Multiple Ammosaurus specimens have been recovered from this Early Jurassic formation, helping establish the geographic range of the genus in eastern North America.
   - name: Portland Formation
     region: Connecticut / Massachusetts, USA
     lat: 41.8
     lon: -72.7
     note: Original Ammosaurus material was found here in the Connecticut Valley, in red sandstone that has also yielded important trackways and other Early Jurassic vertebrates.
-formations: "McCoy Brook Formation, Nova Scotia, Canada; Portland Formation, Connecticut / Massachusetts, USA"
+formations: "Portland Formation, Connecticut / Massachusetts, USA"
 sources:
   - cite: Yates (2004), Anchisaurus polyzelus and the evolution of gigantism among sauropodomorph dinosaurs
     url: "https://elischolar.library.yale.edu/peabody_museum_natural_history_postilla/230/"
@@ -67,7 +62,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/ammosaurus.html"
   - cite: "PBDB: Ammosaurus occurrence data"
     url: "https://paleobiodb.org/navigator/?taxon_id=38636"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and Naming"
@@ -117,13 +112,13 @@ The front half of the holotype skeleton was incorporated into a bridge abutment 
 - Marsh named the material Anchisaurus major in 1889 and erected Ammosaurus for it in 1891.
 - Yates's 2010 revision found the Manchester skeletons conspecific and referred them to the older name Anchisaurus polyzelus.
 - The International Commission on Zoological Nomenclature designated the almost complete YPM 1883 skeleton as the neotype of Anchisaurus polyzelus in 2015, stabilising that name.
-- This page is retained to explain the historical name and should not be counted as a separate valid dinosaur genus.
+- The name is kept here for reference and is not counted as a separate valid genus.
 
 ## Where it lived
 
 Multiple Ammosaurus specimens have been recovered from this Early Jurassic formation, helping establish the geographic range of the genus in eastern North America.
 
-The reviewed range follows the Early Jurassic Portland Formation material on which Ammosaurus and Anchisaurus were based. Broader records assigned to the historical name should not be treated as proof of a longer-lived separate genus.
+The age given here follows the Early Jurassic Portland Formation material on which Ammosaurus and Anchisaurus were based. Broader records assigned to the historical name should not be treated as proof of a longer-lived separate genus.
 
 ## Classification
 

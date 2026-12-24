@@ -28,12 +28,12 @@ sites:
     region: Montana, USA
     lat: 47.5
     lon: -109
-    note: Campanian-age formation of north-central Montana from which PBDB records nodosaurid occurrences attributed to Panoplosaurus.
+    note: Campanian-age formation of north-central Montana which has yielded nodosaurid occurrences attributed to Panoplosaurus.
   - name: Two Medicine Formation
     region: Montana, USA
     lat: 48.3
     lon: -112.5
-    note: Middle Campanian deposits of northern Montana with additional PBDB-recorded Panoplosaurus material.
+    note: Middle Campanian deposits of northern Montana with additional Panoplosaurus material.
 formations: "Dinosaur Park Formation, Alberta, Canada; Judith River / Montana, Montana, USA; Two Medicine Formation, Montana, USA"
 sources:
   - cite: Livius et al. (2026), CT redescription of the Panoplosaurus holotype skull

@@ -10,7 +10,7 @@ age_note: approximately 84-72 million years ago
 length_m: 1
 mass_kg: null
 diet: Herbivore
-found_in: [Mongolia]
+found_in: [Mongolia, China]
 fossil_record: 3
 fossil_record_note: "Cranial anatomy is strong; exact species synonymy, adult mass and behaviour are less certain."
 classification: [Dinosauria, Ornithischia, Cerapoda, Ceratopsia, Neoceratopsia, Bagaceratopsidae]

@@ -9,7 +9,7 @@ age_ma: [151, 148]
 length_m: 0.5
 mass_kg: 0.32
 size_note: "about 0.5 m · near-complete skeletons"
-diet: Carnivore, probably small prey
+diet: Carnivore
 posture: "bipedal; capable of active flight, exact flight style debated"
 found_in: [Germany]
 fossil_record: 4
@@ -67,7 +67,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Berlin_Archaeopteryx.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=39240"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and scientific impact"

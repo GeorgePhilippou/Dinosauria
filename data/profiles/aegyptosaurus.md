@@ -30,12 +30,12 @@ sites:
     region: Matruh, Egypt
     lat: 29.2
     lon: 25.5
-    note: PBDB-listed Egyptian record for Aegyptosaurus.
+    note: Egyptian record for Aegyptosaurus.
   - name: Tegama-related deposits
     region: Niger
     lat: 16.5
     lon: 8
-    note: PBDB lists Nigerien records from Tegama and associated units.
+    note: Less securely referred material from Niger.
 sources:
   - cite: "Stromer (1932), Ergebnisse der Forschungsreisen Prof. E. Stromers in den Wuesten Aegyptens: Aegyptosaurus"
     url: "https://www.biodiversitylibrary.org/page/28682600"
@@ -45,13 +45,13 @@ sources:
     url: "https://en.wikipedia.org/wiki/Aegyptosaurus"
   - cite: "PBDB: Aegyptosaurus"
     url: "https://paleobiodb.org/navigator/?taxon_id=38681"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 
 ## Overview
 
-Aegyptosaurus was a titanosaurian sauropod from Cretaceous North Africa. The wiki dataset records it from Egypt and Niger, and PBDB links it to several units including the Baharije Formation and Tegama-related deposits.
+Aegyptosaurus was a titanosaurian sauropod from Cretaceous North Africa. It is best documented from the Bahariya Formation of Egypt. Material from Niger has also been referred to it, but less securely.
 
 Its scientific history is shaped by loss as much as discovery: early North African dinosaur material described by Ernst Stromer was heavily affected by wartime destruction. As a result, Aegyptosaurus remains a useful but incomplete signal of sauropod diversity in northern Africa.
 

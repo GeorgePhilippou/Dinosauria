@@ -9,7 +9,7 @@ age_ma: [75, 71]
 age_note: Campanian, roughly 75-71 million years ago
 length_m: 1.8
 mass_kg: null
-diet: Omnivore
+diet: Uncertain
 found_in: [Mongolia]
 fossil_record: 3
 fossil_record_note: "High for anatomy and bipedality; moderate for variation; low for diet and sex attribution."

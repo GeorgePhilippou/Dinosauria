@@ -24,17 +24,7 @@ sites:
     lat: 43.5
     lon: 116
     note: Multiple Bactrosaurus individuals including juveniles and adults were recovered from this formation, providing important ontogenetic data for one of the earliest known hadrosaurids.
-  - name: Dabrazhin Formation
-    region: Turkestan (Qyzylorda), Kazakhstan
-    lat: 44
-    lon: 67
-    note: Referred hadrosauroid material from this Central Asian formation extends the biogeographic range of Bactrosaurus beyond China.
-  - name: Baynshire Formation
-    region: Ömnögovi, Mongolia
-    lat: 43.5
-    lon: 104
-    note: Additional material tentatively referred to Bactrosaurus or close relatives has been identified from this Mongolian formation.
-formations: "Iren Dabasu Formation, Nei Mongol (Inner Mongolia), China; Dabrazhin Formation, Turkestan (Qyzylorda), Kazakhstan; Baynshire Formation, Ömnögovi, Mongolia"
+formations: "Iren Dabasu Formation, Nei Mongol (Inner Mongolia), China"
 sources:
   - cite: Godefroit et al. (2011), Osteology and relationships of Bactrosaurus johnsoni
     doi: 10.1111/j.1475-4983.2011.01053.x

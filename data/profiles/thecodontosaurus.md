@@ -10,7 +10,7 @@ age_note: Rhaetian
 length_m: 2.5
 mass_kg: null
 size_note: up to about 2.5 m
-diet: Herbivore or omnivore
+diet: Uncertain
 posture: Bipedal
 found_in: [United Kingdom]
 fossil_record: 3
@@ -58,7 +58,7 @@ sources:
     doi: 10.1126/sciadv.abq5201
   - cite: "Natural History Museum Dino Directory: Thecodontosaurus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/thecodontosaurus.html"
-reviewed: 2026-09-22
+reviewed: 2026-12-24
 tier: revised
 ---
 

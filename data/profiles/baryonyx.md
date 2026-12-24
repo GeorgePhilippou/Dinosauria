@@ -9,7 +9,7 @@ age_ma: [130, 125]
 length_m: 10
 mass_kg: 2000
 size_note: "about 7.5–10 m · possibly immature"
-diet: "Carnivore · fish and other dinosaurs"
+diet: Carnivore
 posture: on 2 legs
 found_in: [England, Spain, United Kingdom]
 fossil_record: 3
@@ -74,7 +74,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Baryonyx_fossil_elements.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=58891"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery"

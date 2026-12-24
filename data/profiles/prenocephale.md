@@ -12,7 +12,7 @@ mass_kg: null
 diet: Herbivore
 found_in: [Mongolia]
 fossil_record: 2
-fossil_record_note: Do not state head-butting or a specific diet as observed fact.
+fossil_record_note: "A skull and partial skeleton are known; diet and head-butting are not directly shown."
 classification: [Dinosauria, Ornithischia, Pachycephalosauria, Pachycephalosauridae]
 summary: Prenocephale prenes was a dome-headed pachycephalosaurid from the Baruungoyot Formation of Mongolia, known from a skull with partial postcranium and additional cranial material.
 image:
@@ -29,12 +29,7 @@ sites:
     lat: 43.2
     lon: 100.8
     note: Campanian desert-dune deposits preserving Prenocephale and co-occurring ankylosaurs and theropods.
-  - name: Kirtland Formation
-    region: New Mexico, USA
-    lat: 36.7
-    lon: -108
-    note: Possible North American pachycephalosaur occurrences tentatively referred to Prenocephale, though their attribution is uncertain.
-formations: "Nemegt Formation, Omnogov, Mongolia; Baruungoyot Formation, Omnogov, Mongolia; Kirtland Formation, New Mexico, USA"
+formations: "Nemegt Formation, Omnogov, Mongolia; Baruungoyot Formation, Omnogov, Mongolia"
 sources:
   - cite: Sullivan (2003), Revision of the dinosaur Stegoceras Lambe (Ornithischia, Pachycephalosauridae)
     url: "https://www.tandfonline.com/doi/abs/10.1671/0272-4634%282003%2923%5B181%3AROTDSL%5D2.0.CO%3B2"

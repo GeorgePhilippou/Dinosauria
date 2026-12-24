@@ -24,12 +24,7 @@ sites:
     lat: 50.7
     lon: -111.5
     note: Campanian coastal plain deposits with multiple Chasmosaurus specimens including the type and beautifully preserved skulls.
-  - name: Aguja Formation
-    region: Texas, USA
-    lat: 29.5
-    lon: -103.5
-    note: Campanian deposits with Chasmosaurus-like material extending the known range southward.
-formations: Dinosaur Park Formation, Alberta, Canada
+formations: "Dinosaur Park Formation, Alberta, Canada"
 sources:
   - cite: "Maidment & Barrett (2011), A new specimen and taxonomic revision of Chasmosaurus"
     doi: 10.11646/zootaxa.2963.1.1
@@ -37,7 +32,7 @@ sources:
     doi: 10.1371/journal.pone.0145805
   - cite: "Natural History Museum, Dino Directory: chasmosaurus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/chasmosaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 

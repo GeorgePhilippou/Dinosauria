@@ -12,7 +12,7 @@ mass_kg: null
 diet: Herbivore
 found_in: [Austria, France, Romania, Spain]
 fossil_record: 2
-fossil_record_note: Do not merge all species into one complete 2.5 m individual or treat the Santonian referral as certain.
+fossil_record_note: "Fragmentary material from three species; no complete individual is known."
 classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Nodosauridae]
 summary: Struthiosaurus was a small European nodosaurid represented by three named species and numerous fragmentary specimens from Austria, Hungary, Romania and France.
 image:

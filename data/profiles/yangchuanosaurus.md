@@ -33,7 +33,7 @@ sources:
     doi: 10.1080/14772019.2011.630927
   - cite: "NHM: Yangchuanosaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/yangchuanosaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 
@@ -52,7 +52,7 @@ Substantial skulls and partial skeletons from more than one named species.
 Large theropod skull, serrated teeth and allosauroid proportions confirm its identity as the apex predator of the Chinese Late Jurassic.
 
 - The type species is well represented, but the largest size figures come from referred material and do not apply to every species.
-- Size fields are cleared pending species-specific treatment.
+- No single size is given until the species are treated separately.
 
 ## Where it lived
 

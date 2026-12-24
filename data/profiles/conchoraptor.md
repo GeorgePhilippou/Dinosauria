@@ -9,7 +9,7 @@ age_ma: [84, 72]
 age_note: approximately 84-72 million years ago
 length_m: 1.5
 mass_kg: null
-diet: "diet uncertain; omnivory or herbivory plausible"
+diet: Uncertain
 found_in: [Mongolia]
 fossil_record: 3
 fossil_record_note: "Anatomy is moderately strong; species referrals, diet, colour and plumage details remain uncertain."

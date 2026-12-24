@@ -9,7 +9,7 @@ age_ma: [68, 66]
 age_note: latest Maastrichtian, about 68-66 million years ago
 length_m: 3.5
 mass_kg: null
-diet: Herbivore or omnivore (uncertain)
+diet: Uncertain
 found_in: [Canada, USA]
 fossil_record: 3
 fossil_record_note: "No fossil heart is accepted; keep species and diet uncertainty explicit."

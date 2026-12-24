@@ -28,7 +28,7 @@ sites:
     region: Scotland, UK
     lat: 57.2
     lon: -5.9
-    note: Scottish Hettangian–Sinemurian deposits attributed to Sarcosaurus or a close relative based on PBDB occurrences.
+    note: Scottish Hettangian–Sinemurian deposits attributed to Sarcosaurus or a close relative on limited evidence.
   - name: Lias Group outcrops
     region: England, UK
     lat: 51.8

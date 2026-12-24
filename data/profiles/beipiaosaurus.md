@@ -9,7 +9,7 @@ age_ma: [125, 125]
 age_note: about 125 million years ago
 length_m: 2
 mass_kg: null
-diet: "diet uncertain; herbivory or omnivory plausible"
+diet: Uncertain
 found_in: [China]
 fossil_record: 3
 fossil_record_note: "Anatomy and plumage are well supported; adult size, colour and precise diet remain uncertain."

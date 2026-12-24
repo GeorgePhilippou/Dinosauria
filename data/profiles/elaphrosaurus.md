@@ -24,17 +24,7 @@ sites:
     lat: -10
     lon: 39
     note: "The only confirmed locality; a nearly complete but headless skeleton was recovered during the German Tendaguru expeditions."
-  - name: Morrison Formation
-    region: Wyoming, USA
-    lat: 43
-    lon: -107
-    note: Fragmentary material from the Morrison Formation of Wyoming has been tentatively referred to Elaphrosaurus, though these attributions require verification.
-  - name: Kem Kem Beds
-    region: Drâa-Tafilalet, Morocco
-    lat: 30.5
-    lon: -3.8
-    note: "A possible Cretaceous-age occurrence suggests a long temporal range or represents a related noasaurid; referral to Elaphrosaurus is uncertain."
-formations: "Tendaguru Formation, Lindi, Tanzania; Morrison Formation, Wyoming, USA; Kem Kem Beds, Drâa-Tafilalet, Morocco"
+formations: "Tendaguru Formation, Lindi, Tanzania"
 sources:
   - cite: "Rauhut & Carrano (2016), The theropod dinosaur Elaphrosaurus bambergi and noasaurid evolution"
     doi: 10.1111/zoj.12425

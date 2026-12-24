@@ -1,6 +1,6 @@
 ---
 name: Fukuisaurus
-species: Fukuisaurus tetoriensius
+species: Fukuisaurus tetoriensis
 meaning: Fukui lizard
 pronunciation: foo-koo-I-sore-us
 status: valid

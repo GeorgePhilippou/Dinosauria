@@ -10,7 +10,7 @@ age_note: Cenomanian, about 100–94 million years ago
 length_m: 14
 mass_kg: null
 size_note: "about 14 m · composite estimate"
-diet: Fish and other prey
+diet: Carnivore
 posture: "Bipedal on land; swimming ability disputed"
 found_in: [Egypt, Morocco]
 fossil_record: 2
@@ -83,7 +83,7 @@ sources:
     url: "https://dash.harvard.edu/entities/publication/126073b8-222d-4c00-898a-9d3b67b170bb"
   - cite: "Wikimedia Commons: image file page"
     url: "https://commons.wikimedia.org/wiki/File:Spinosaurus_life_restoration_based_on_fossil_reconstruction.png"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and lost fossils"
@@ -142,7 +142,7 @@ Conical teeth, long jaws, tall neural spines and later tail material drive debat
 
 Cretaceous North African river and coastal systems rich in fish and aquatic prey.
 
-The reviewed range follows Cenomanian material from the Bahariya Formation and Kem Kem Group. Isolated spinosaurid material should not automatically extend the species range.
+The age given here follows Cenomanian material from the Bahariya Formation and Kem Kem Group. Isolated spinosaurid material should not automatically extend the species range.
 
 ## Classification
 

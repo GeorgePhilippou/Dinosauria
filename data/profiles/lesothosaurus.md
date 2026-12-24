@@ -11,7 +11,7 @@ length_m: 1
 mass_kg: 10
 diet: Herbivore
 posture: on 2 legs
-found_in: [Lesotho]
+found_in: [Lesotho, South Africa]
 fossil_record: 3
 fossil_record_note: "High for anatomy, age and bipedality; moderate for ontogenetic taxonomy and fine phylogeny."
 classification: [Dinosauria, Ornithischia, Neornithischia]

@@ -10,7 +10,7 @@ age_note: late Campanian-early Maastrichtian, roughly 73-69 million years ago
 length_m: 4
 mass_kg: null
 diet: Herbivore
-found_in: [Canada]
+found_in: [Canada, USA]
 fossil_record: 2
 fossil_record_note: "High for nodosaurid identity; moderate for complete armour pattern and hypodigm."
 classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Nodosauridae]

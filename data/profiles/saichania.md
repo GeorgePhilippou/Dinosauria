@@ -29,12 +29,7 @@ sites:
     lat: 43.4
     lon: 101
     note: Specific Baruungoyot locality within the Nemegt Basin associated with Saichania specimens.
-  - name: Huiquanpu Formation
-    region: Shanxi, China
-    lat: 38.5
-    lon: 112
-    note: Possible Chinese occurrences of Saichania or close relatives, extending the genus's geographic range.
-formations: "Baruungoyot Formation, Omnogov, Mongolia; Khulsan locality, Omnogov, Mongolia; Huiquanpu Formation, Shanxi, China"
+formations: "Baruungoyot Formation, Omnogov, Mongolia; Khulsan locality, Omnogov, Mongolia"
 sources:
   - cite: Carpenter et al. (2011), redescription and taxonomic evaluation of Saichania material
     doi: 10.1127/pala/294/2011/1

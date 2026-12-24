@@ -63,12 +63,7 @@ sites:
     lat: 43.5
     lon: 5.5
     note: Additional referred titanosaur material from this southern French formation is attributed to Ampelosaurus.
-  - name: Villalba de la Sierra Formation
-    region: Castilla-La Mancha, Spain
-    lat: 40.2
-    lon: -2.3
-    note: Spanish occurrences extend the range of Ampelosaurus into the Iberian Peninsula during the latest Cretaceous.
-formations: "Marnes Rouges Inférieures Formation, Languedoc-Roussillon, France; Grès à Reptiles Formation, Provence-Alpes-Côte d'Azur, France; Villalba de la Sierra Formation, Castilla-La Mancha, Spain"
+formations: "Marnes Rouges Inférieures Formation, Languedoc-Roussillon, France; Grès à Reptiles Formation, Provence-Alpes-Côte d'Azur, France"
 sources:
   - cite: Le Loeuff (1995), Ampelosaurus atacis, a new titanosaur from the Upper Aude Valley
     url: "https://naturalhistory.si.edu/sites/default/files/media/translated_publications/LeLoeuff_95.pdf"
@@ -82,7 +77,7 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=65139"
   - cite: "NHM: Ampelosaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/ampelosaurus.html"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and Naming"

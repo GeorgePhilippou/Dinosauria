@@ -9,7 +9,7 @@ age_ma: [70, 66]
 age_note: Maastrichtian, about 70-66 million years ago
 length_m: 1
 mass_kg: null
-diet: Uncertain · insectivory proposed
+diet: Uncertain
 found_in: [China, Mongolia]
 fossil_record: 2
 fossil_record_note: Head, teeth, diet and exact adult size remain uncertain.

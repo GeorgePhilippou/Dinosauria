@@ -28,17 +28,7 @@ sites:
     lat: 51.9
     lon: -1.5
     note: Bajocian-age formation that has produced Cetiosaurus vertebrae and limb elements.
-  - name: El Mers Formation
-    region: Boulemane Province, Morocco
-    lat: 33.4
-    lon: -4.5
-    note: Middle Jurassic beds in Morocco where Cetiosaurus-attributed material has been reported, though referral is uncertain.
-  - name: Champagne-Ardenne outcrops
-    region: Champagne-Ardenne, France
-    lat: 48.9
-    lon: 4.4
-    note: French Middle Jurassic deposits that have yielded sauropod material tentatively referred to Cetiosaurus.
-formations: "Rutland Formation / Great Oolite Group, England, UK; Chipping Norton Limestone, Oxfordshire, England, UK; El Mers Formation, Boulemane Province, Morocco; Champagne-Ardenne outcrops, Champagne-Ardenne, France"
+formations: "Rutland Formation / Great Oolite Group, England, UK; Chipping Norton Limestone, Oxfordshire, England, UK"
 sources:
   - cite: "Upchurch & Martin (2003), The anatomy and taxonomy of Cetiosaurus"
     doi: 10.1111/1475-4983.00275

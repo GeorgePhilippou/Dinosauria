@@ -12,7 +12,7 @@ mass_kg: null
 diet: Herbivore
 found_in: [Romania]
 fossil_record: 3
-fossil_record_note: Do not combine species measurements or claim a single exact adult size.
+fossil_record_note: "Two species with different measurements are combined here, so no exact adult size is given."
 classification: [Dinosauria, Ornithischia, Ornithopoda, Rhabdodontidae]
 summary: Zalmoxes was a rhabdodontid from Romania represented by two named species and many disarticulated skull and postcranial bones.
 image:

@@ -13,7 +13,7 @@ diet: Carnivore
 posture: on 2 legs
 found_in: [China]
 fossil_record: 4
-fossil_record_note: Do not generalise one specimen's colour or stomach contents to all individuals, or present one family assignment as settled.
+fossil_record_note: "Colour and stomach contents are known from particular specimens, and the family placement is debated."
 classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria]
 summary: Sinosauropteryx was a small compsognathid-like coelurosaur from the Yixian Formation, known from multiple articulated skeletons with filamentous integument and some gut contents.
 image:
@@ -37,7 +37,7 @@ sources:
     doi: 10.1093/nsr/nwaf068
   - cite: "NHM: Sinosauropteryx profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/sinosauropteryx.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 

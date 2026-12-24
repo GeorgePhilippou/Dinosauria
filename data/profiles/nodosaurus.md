@@ -25,12 +25,7 @@ sites:
     lat: 41.5
     lon: -107.5
     note: Cenomanian marine and marginal-marine deposits of Wyoming where Nodosaurus holotype material was found by Marsh.
-  - name: Dinosaur Park Formation
-    region: Alberta, Canada
-    lat: 51
-    lon: -112
-    note: Campanian-age deposits where PBDB records possible nodosaurid material sometimes associated with this genus.
-formations: "Frontier Formation, Wyoming, USA; Dinosaur Park Formation, Alberta, Canada"
+formations: "Frontier Formation, Wyoming, USA"
 sources:
   - cite: Marsh (1889), original description of Nodosaurus textilis
     url: "https://www.biodiversitylibrary.org/page/16045349"

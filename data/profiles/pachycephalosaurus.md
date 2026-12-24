@@ -10,7 +10,7 @@ age_note: latest Maastrichtian, about 69-66 million years ago
 length_m: 5
 mass_kg: 450
 size_note: "about 4.5 m · estimate"
-diet: Herbivore or omnivore
+diet: Uncertain
 posture: on 2 legs
 found_in: [Canada, USA]
 fossil_record: 2
@@ -61,7 +61,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Holotype_of_Pachycephalosaurus_wyomingensis.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38786"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and the dome"

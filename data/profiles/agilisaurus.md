@@ -8,7 +8,7 @@ period: Mid Jurassic
 age_ma: [168, 163]
 length_m: 1.5
 mass_kg: null
-diet: Herbivore or omnivore (uncertain)
+diet: Uncertain
 posture: on 2 legs
 found_in: [China]
 fossil_record: 3

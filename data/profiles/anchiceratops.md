@@ -22,12 +22,12 @@ sites:
     region: Alberta, Canada
     lat: 51.5
     lon: -112.8
-    note: PBDB-listed source units for Anchiceratops records.
+    note: Source units for Anchiceratops records.
   - name: St. Mary River Formation
     region: Alberta, Canada
     lat: 49.5
     lon: -113
-    note: Additional PBDB-listed formation in the regional record.
+    note: Additional formation in the regional record.
 sources:
   - cite: Mallon et al. (2011), Variation and sexual dimorphism in the chasmosaurine ceratopsid Anchiceratops
     doi: 10.1080/02724634.2011.601484
@@ -37,7 +37,7 @@ sources:
     url: "https://en.wikipedia.org/wiki/Anchiceratops"
   - cite: "PBDB: Anchiceratops"
     url: "https://paleobiodb.org/navigator/?taxon_id=38852"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 
@@ -45,7 +45,7 @@ tier: basic
 
 Anchiceratops was a chasmosaurine ceratopsid from Alberta, Canada, living near the end of the Cretaceous. It had the familiar chasmosaurine plan of long brow horns and a large frill, with a rectangular frill margin ornamented by coarse triangular projections.
 
-About a dozen skulls have been attributed to the genus, making it better represented than many other ceratopsids. PBDB lists records from the Horseshoe Canyon / Edmonton and St. Mary River formations, spanning late Campanian to early Maastrichtian time.
+About a dozen skulls have been attributed to the genus, making it better represented than many other ceratopsids. They come from the Horseshoe Canyon and St. Mary River formations.
 
 ## Anatomy & life
 

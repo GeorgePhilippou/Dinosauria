@@ -29,17 +29,7 @@ sites:
     lat: 43.5
     lon: 100.5
     note: Maastrichtian formation yielding the larger S. junior specimens alongside diverse mega-fauna.
-  - name: Bayan Mandahu Formation
-    region: Nei Mongol, China
-    lat: 41.5
-    lon: 107
-    note: Chinese Late Cretaceous formation with troodontid material referred to Saurornithoides.
-  - name: Khodzhakul Formation
-    region: Navoi, Uzbekistan
-    lat: 42
-    lon: 63
-    note: Central Asian Cenomanian deposits yielding early troodontid occurrences tentatively attributed to Saurornithoides.
-formations: "Djadokhta Formation, Omnogov, Mongolia; Nemegt Formation, Omnogov, Mongolia; Bayan Mandahu Formation, Nei Mongol, China; Khodzhakul Formation, Navoi, Uzbekistan"
+formations: "Djadokhta Formation, Omnogov, Mongolia; Nemegt Formation, Omnogov, Mongolia"
 sources:
   - cite: Norell et al. (2009), review of Saurornithoides and naming of Zanabazar
     doi: 10.1206/648.1

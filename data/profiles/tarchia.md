@@ -12,7 +12,7 @@ mass_kg: null
 diet: Herbivore
 found_in: [Mongolia]
 fossil_record: 2
-fossil_record_note: Do not merge all referred skulls into one animal or one species.
+fossil_record_note: "The many skulls once referred to it belong to more than one animal and possibly more than one species."
 classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Ankylosauridae]
 summary: Tarchia kielanae was an ankylosaurid from the Baruungoyot Formation, founded on a skull and limited postcranial material. Numerous specimens historically called Tarchia have been redistributed among species and genera.
 image:

@@ -1,6 +1,6 @@
 ---
 name: Cryolophosaurus
-species: Cryolophosaurus elliotti
+species: Cryolophosaurus ellioti
 meaning: frozen crested lizard
 pronunciation: cry-o-loaf-oh-sore-us
 status: valid

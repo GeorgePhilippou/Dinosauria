@@ -23,12 +23,12 @@ sites:
     region: Inner Mongolia, China
     lat: 43.6
     lon: 111.7
-    note: One of several PBDB-listed formations for Alectrosaurus-like tyrannosauroid material.
+    note: One of several formations for Alectrosaurus-like tyrannosauroid material.
   - name: Bissekty and Khodzhakul formations
     region: Uzbekistan
     lat: 42
     lon: 62
-    note: Central Asian records contributing to the broad PBDB range for the taxon.
+    note: Central Asian records contributing to the broad range for the taxon.
 sources:
   - cite: "Mader & Bradley (1989), A redescription and revised diagnosis of Alectrosaurus olseni"
     doi: 10.1080/02724634.1989.10011737
@@ -40,13 +40,13 @@ sources:
     url: "https://en.wikipedia.org/wiki/Alectrosaurus"
   - cite: "PBDB: Alectrosaurus"
     url: "https://paleobiodb.org/navigator/?taxon_id=38610"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 
 ## Overview
 
-Alectrosaurus was a mid-sized tyrannosauroid from Late Cretaceous Asia. PBDB records a broad Central Asian distribution including Inner Mongolia, Kazakhstan, Uzbekistan and Tajikistan, with formations such as Iren Dabasu, Bissekty, Khodzhakul and Bostobe.
+Alectrosaurus was a mid-sized tyrannosauroid from Late Cretaceous Asia. It was named from the Iren Dabasu Formation of Inner Mongolia. Material from elsewhere in Central Asia has also been referred to it.
 
 Its importance lies in the pre-Tyrannosaurus phase of tyrannosauroid history: Alectrosaurus documents a more gracile, geographically widespread Asian predator before the deepest-skulled tyrannosaurids dominated latest Cretaceous ecosystems.
 
@@ -54,7 +54,7 @@ Its importance lies in the pre-Tyrannosaurus phase of tyrannosauroid history: Al
 
 Alectrosaurus helps bridge the gap between early tyrannosauroids and the later giant tyrannosaurids of Asia and North America.
 
-The PBDB occurrence spread is broad, so some referred material may need taxonomic review rather than being treated as equally secure.
+The referred material is widely spread and may not all belong to one animal.
 
 ## Fossil record
 

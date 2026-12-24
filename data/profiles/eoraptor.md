@@ -10,7 +10,7 @@ age_note: late Carnian, approximately 231-229 million years ago
 length_m: 1.7
 mass_kg: 10
 size_note: "about 1–1.2 m · holotype"
-diet: "Uncertain · possibly omnivore"
+diet: Uncertain
 posture: on 2 legs
 found_in: [Argentina]
 fossil_record: 4
@@ -61,7 +61,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/eoraptor.html"
   - cite: "Known-material skeletal diagram — Source page, creator details and reuse licence for the skeletal reconstruction."
     url: "https://commons.wikimedia.org/wiki/File:Eoraptor_skeletal.png"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and shifting classification"
@@ -120,7 +120,7 @@ Radiometric dates constrain the fossil-bearing Ischigualasto interval near 231-2
 
 ## Classification
 
-Eoraptor is an early saurischian whose exact position is contested. The 2013 monograph and most later analyses place it at the base of Sauropodomorpha, but some studies recover it as a basal theropod or as a saurischian outside both groups, so the catalogue marks the sauropodomorph placement with a query.
+Eoraptor is an early saurischian whose exact position is contested. The 2013 monograph and most later analyses place it at the base of Sauropodomorpha, but some studies recover it as a basal theropod or as a saurischian outside both groups, so its placement among sauropodomorphs is marked here with a query.
 
 ## Open questions
 

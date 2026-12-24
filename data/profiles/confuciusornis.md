@@ -8,7 +8,7 @@ period: Early Cretaceous
 age_ma: [125, 120]
 length_m: 0.25
 mass_kg: null
-diet: "diet varied or uncertain; evidence supports both plant and animal foods"
+diet: Uncertain
 found_in: [China]
 fossil_record: 4
 fossil_record_note: "Anatomy and plumage are exceptional; species boundaries, sex assignment, colour and flight performance remain uncertain."
@@ -32,7 +32,7 @@ sites:
     region: Inner Mongolia, China
     lat: 42
     lon: 118
-    note: Additional PBDB-documented occurrences of Confuciusornis from Inner Mongolia's Jehol-age deposits.
+    note: Additional occurrences of Confuciusornis from Inner Mongolia's Jehol-age deposits.
 formations: "Yixian Formation / Jehol Group, Liaoning Province, China; Jiufotang Formation / Jehol Group, Liaoning Province, China; Nei Mongol outcrops, Inner Mongolia, China"
 sources:
   - cite: Wang Min et al. (2019), Taxonomic revision of Confuciusornis

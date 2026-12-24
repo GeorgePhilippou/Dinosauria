@@ -36,13 +36,13 @@ sources:
     url: "https://en.wikipedia.org/wiki/Nedoceratops"
   - cite: "PBDB: Nedoceratops"
     url: "https://paleobiodb.org/navigator/?taxon_id=139255"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 
 ## Overview
 
-Nedoceratops is one of the most controversial ceratopsid names in the wiki. It is based on a single skull from the Lance Formation of Wyoming and has been interpreted either as a distinct chasmosaurine genus or as an unusual individual of Triceratops.
+Nedoceratops is one of the most controversial ceratopsid names. It is based on a single skull from the Lance Formation of Wyoming and has been interpreted either as a distinct chasmosaurine genus or as an unusual individual of Triceratops.
 
 That uncertainty is the point of the profile: Nedoceratops is less a well-sampled animal than a case study in how palaeontologists decide whether differences in horns, frills and skull openings represent species, growth stage, injury or individual variation.
 
@@ -64,7 +64,7 @@ The Lance Formation specimen is latest Maastrichtian, immediately before the end
 
 ## Classification
 
-Treat Nedoceratops as provisionally distinct in the catalogue, but read its profile as a taxonomic problem rather than a stable, well-sampled dinosaur.
+Nedoceratops is treated here as provisionally distinct. It is better seen as an open question of classification than as a well-sampled dinosaur.
 
 ## Open questions
 

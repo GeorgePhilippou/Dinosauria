@@ -9,7 +9,7 @@ age_ma: [75, 72]
 age_note: late Campanian, about 75-72 million years ago
 length_m: 2.5
 mass_kg: null
-diet: Herbivore or omnivore (uncertain)
+diet: Uncertain
 found_in: [Mongolia]
 fossil_record: 2
 fossil_record_note: Population variation and exact diet cannot be established.

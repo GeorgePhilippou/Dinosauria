@@ -23,17 +23,7 @@ sites:
     lat: -38
     lon: -68.5
     note: Multiple Antarctosaurus specimens have been found here in the Neuquén Basin, one of the most productive regions for South American titanosaurs.
-  - name: Adamantina Formation (Bauru Group)
-    region: São Paulo, Brazil
-    lat: -21.5
-    lon: -50.5
-    note: Referred titanosaur material tentatively assigned to Antarctosaurus has been reported from this Brazilian formation.
-  - name: Lameta Formation
-    region: Maharashtra / Madhya Pradesh, India
-    lat: 22
-    lon: 77.5
-    note: Fragmentary material from India has been assigned to Antarctosaurus, though its referral to this genus has been questioned by some researchers.
-formations: "Anacleto Formation (Neuquén Group), Neuquén, Argentina; Adamantina Formation (Bauru Group), São Paulo, Brazil; Lameta Formation, Maharashtra / Madhya Pradesh, India"
+formations: "Anacleto Formation (Neuquén Group), Neuquén, Argentina"
 sources:
   - cite: "Gallina & Apesteguia (2011), Cranial anatomy and phylogenetic position of Bonitasaura, with comments on Antarctosaurus"
     doi: 10.4202/app.2010.0011

@@ -10,7 +10,7 @@ age_note: Kimmeridgian-Tithonian, about 157-145 million years ago
 length_m: 6
 mass_kg: null
 diet: Herbivore
-found_in: [England, France, Portugal, United Kingdom]
+found_in: [England, France, Portugal, Spain, United Kingdom]
 fossil_record: 2
 fossil_record_note: "Moderate: diagnostic but assembled from multiple incomplete individuals."
 classification: [Dinosauria, Ornithischia, Thyreophora, Stegosauria, Stegosauridae, Dacentrurinae]

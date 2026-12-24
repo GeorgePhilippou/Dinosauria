@@ -10,7 +10,7 @@ age_note: early Maastrichtian, roughly 70-68 million years ago
 length_m: 6
 mass_kg: 490
 size_note: "about 6 m · roughly 400–500 kg"
-diet: "Unresolved · likely omnivore"
+diet: Uncertain
 posture: on 2 legs
 found_in: [Mongolia]
 fossil_record: 4
@@ -61,7 +61,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/gallimimus.html"
   - cite: "Holotype skeleton photograph — Source page, photographer and reuse licence for the mounted skeleton image."
     url: "https://commons.wikimedia.org/wiki/File:Gallimimus_bullatus_holotype.jpg"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and description"

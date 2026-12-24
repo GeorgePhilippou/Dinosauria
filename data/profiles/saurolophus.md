@@ -13,7 +13,7 @@ diet: Herbivore
 posture: on 2 or 4 legs
 found_in: [Canada, Mongolia]
 fossil_record: 4
-fossil_record_note: Do not merge the two species or add speculative inflatable crest sacs.
+fossil_record_note: "Two species are known. Inflatable sacs on the crest are speculation."
 classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauridae, Saurolophinae, Saurolophini]
 summary: Saurolophus comprises the North American S. osborni and Asian S. angustirostris, both known from skulls and skeletons. They share a solid backswept cranial crest but differ in anatomy and abundance.
 image:
@@ -38,7 +38,7 @@ sources:
     doi: 10.1111/j.1096-3642.2009.00617.x
   - cite: "NHM: Saurolophus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/saurolophus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 

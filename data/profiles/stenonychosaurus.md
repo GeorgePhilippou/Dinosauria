@@ -15,7 +15,7 @@ found_in: [Canada]
 fossil_record: 2
 fossil_record_note: Anatomy of the referred troodontid is better supported than the currently disputed genus-level name.
 classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, Paraves, Troodontidae]
-summary: Stenonychosaurus inequalis is the name applied since 2017 to troodontid skeletal material from the Dinosaur Park Formation of Alberta. A 2025 paper instead argued that it is a junior synonym of Troodon formosus and proposed a neotype for Troodon. Because that neotype requires formal ICZN action, the wiki presents both treatments rather than declaring either settled.
+summary: Stenonychosaurus inequalis is the name applied since 2017 to troodontid skeletal material from the Dinosaur Park Formation of Alberta. A 2025 paper instead argued that it is a junior synonym of Troodon formosus and proposed a neotype for Troodon. Because that neotype requires formal ICZN action, both treatments are given here rather than declaring either settled.
 image:
   file: Stenonychosaurus skeleton.jpg
   credit: "Scott Hartman [2] · CC BY 2.5"

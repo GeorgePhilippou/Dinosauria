@@ -27,7 +27,7 @@ sites:
     region: New Mexico, USA
     lat: 36.5
     lon: -108
-    note: PBDB-documented additional occurrence of Chindesaurus from New Mexico Chinle exposures.
+    note: Additional occurrence of Chindesaurus from New Mexico Chinle exposures.
 formations: "Chinle Formation, Arizona, USA; Chinle Formation (New Mexico outcrops), New Mexico, USA"
 sources:
   - cite: Marsh et al. (2019), A re-evaluation of Chindesaurus bryansmalli and early dinosaur evolution

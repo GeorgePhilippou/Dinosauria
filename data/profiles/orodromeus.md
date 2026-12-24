@@ -13,7 +13,7 @@ diet: Herbivore
 posture: on 2 legs
 found_in: [USA]
 fossil_record: 2
-fossil_record_note: Do not cite the famous Egg Mountain eggs as Orodromeus eggs under current identifications.
+fossil_record_note: "Skulls and partial skeletons are known. The Egg Mountain eggs once linked to it belong to another animal."
 classification: [Dinosauria, Ornithischia, Ornithopoda, Thescelosauridae]
 summary: Orodromeus makelai was a small thescelosaurid ornithopod from the Two Medicine Formation of Montana, known from skulls and partial skeletons of several growth stages.
 image:
@@ -29,7 +29,7 @@ sites:
     region: Montana, USA
     lat: 47.5
     lon: -109
-    note: Campanian-age formation in Montana from which PBDB records additional Orodromeus occurrences.
+    note: Campanian-age formation in Montana which has yielded additional Orodromeus occurrences.
   - name: Hell Creek Formation
     region: Montana, USA
     lat: 47

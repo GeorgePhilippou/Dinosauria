@@ -9,7 +9,7 @@ age_ma: [75, 71]
 age_note: Campanian, about 75-71 million years ago
 length_m: 0.6
 mass_kg: null
-diet: Omnivore
+diet: Uncertain
 found_in: [Mongolia]
 fossil_record: 3
 fossil_record_note: "The specialised forelimbs are directly known; feathering, diet and activity pattern are partly inferred."

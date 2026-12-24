@@ -11,7 +11,7 @@ length_m: 9.1
 mass_kg: 4000
 diet: Herbivore
 posture: on 2 or 4 legs
-found_in: [Canada]
+found_in: [Canada, USA]
 fossil_record: 3
 fossil_record_note: "High for anatomy, age and herbivory; moderate for crest function and genus relationships."
 classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauroidea, Hadrosauridae, Lambeosaurinae]
@@ -40,7 +40,7 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=56405"
   - cite: "NHM: Hypacrosaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/hypacrosaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 

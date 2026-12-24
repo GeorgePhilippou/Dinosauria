@@ -10,7 +10,7 @@ age_note: Campanian, about 77-74 million years ago for the currently argued spec
 length_m: null
 mass_kg: null
 size_note: "about 2–3 m · from referred skeletons"
-diet: Probably omnivore
+diet: Omnivore
 posture: on 2 legs
 found_in: [Canada, USA]
 fossil_record: 1
@@ -68,7 +68,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Troodon_formosus_holotype_tooth.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure and not a verdict on the name."
     url: "https://paleobiodb.org/navigator/?taxon_id=38572"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Intelligence and senses"

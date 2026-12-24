@@ -10,7 +10,7 @@ age_note: Maastrichtian, about 70-66 million years ago
 length_m: 10
 mass_kg: null
 size_note: "claws up to about 50 cm · body length extrapolated"
-diet: "Probable herbivore · inferred from relatives"
+diet: Herbivore
 posture: on 2 legs
 found_in: [Mongolia]
 fossil_record: 1
@@ -63,7 +63,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Therizinosaurus_ungual_morphology.png"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38553"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and initial misidentification"
@@ -135,4 +135,4 @@ Biomechanical modelling favours hooking and pulling vegetation, but display, def
 
 ### How big was it really?
 
-Length and mass estimates scale the arms and hindlimb against smaller therizinosaurids; the catalogue carries no mass figure because none can be measured directly.
+Length and mass estimates scale the arms and hindlimb against smaller therizinosaurids; no mass figure is given here because none can be measured directly.

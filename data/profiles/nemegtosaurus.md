@@ -24,12 +24,7 @@ sites:
     lat: 43.5
     lon: 100.5
     note: Maastrichtian fluvial deposits of the Gobi Desert that produced the holotype skull and mandible of Nemegtosaurus.
-  - name: Subashi Formation
-    region: Xinjiang, China
-    lat: 41.8
-    lon: 85
-    note: Campanian-age deposits in western China from which possible nemegtosaurid occurrences have been reported.
-formations: "Nemegt Formation, Omnogovi, Mongolia; Subashi Formation, Xinjiang, China"
+formations: "Nemegt Formation, Omnogovi, Mongolia"
 sources:
   - cite: Currie et al. (2018), rediscovery of the Nemegtosaurus and Opisthocoelicaudia type localities
     doi: 10.1016/j.palaeo.2017.10.035

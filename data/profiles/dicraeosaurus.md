@@ -24,12 +24,7 @@ sites:
     lat: -10
     lon: 39
     note: "Principal fossil site; extensive German expeditions between 1909 and 1913 recovered multiple partial skeletons."
-  - name: Kadzi Formation
-    region: Mashonaland North, Zimbabwe
-    lat: -16.5
-    lon: 30
-    note: Referred dicraeosaurid material from Zimbabwe suggests a wider Late Jurassic African distribution for the group.
-formations: "Tendaguru Formation, Lindi, Tanzania; Kadzi Formation, Mashonaland North, Zimbabwe"
+formations: "Tendaguru Formation, Lindi, Tanzania"
 sources:
   - cite: "Bussert et al. (2009), The Tendaguru Formation: geology and depositional environments"
     doi: 10.5194/fr-12-141-2009

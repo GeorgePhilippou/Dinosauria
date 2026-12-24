@@ -1,6 +1,6 @@
 ---
 name: Sauropelta
-species: Sauropelta edwardsi
+species: Sauropelta edwardsorum
 meaning: shield lizard
 pronunciation: sore-oh-PEL-tah
 status: valid
@@ -31,7 +31,7 @@ sources:
     url: "https://www.biodiversitylibrary.org/page/52128534"
   - cite: "Natural History Museum Dino Directory: sauropelta"
     url: "https://www.nhm.ac.uk/discover/dino-directory/sauropelta.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: basic
 ---
 

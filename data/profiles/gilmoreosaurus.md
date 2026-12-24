@@ -24,17 +24,7 @@ sites:
     lat: 43.6
     lon: 112
     note: The primary type locality for Gilmoreosaurus mongoliensis, yielding postcranial and dental material dating to the Campanian stage.
-  - name: Khodzhakul Formation
-    region: Karakalpakstan, Uzbekistan
-    lat: 42.5
-    lon: 61
-    note: "Fragmentary material tentatively assigned to G. atavus; classification considered dubious due to poor preservation."
-  - name: Bissekty Formation
-    region: Kyzylkum Desert, Uzbekistan
-    lat: 41
-    lon: 63.5
-    note: Yielded material sometimes referred to G. arkhangelskyi and G. kysylkumense, though relationships to the type species remain uncertain.
-formations: "Iren Dabasu Formation, Inner Mongolia, China; Khodzhakul Formation, Karakalpakstan, Uzbekistan; Bissekty Formation, Kyzylkum Desert, Uzbekistan"
+formations: "Iren Dabasu Formation, Inner Mongolia, China"
 sources:
   - cite: "Prieto-Marquez & Norell (2010), Anatomy and relationships of Gilmoreosaurus mongoliensis"
     doi: 10.1206/3694.2

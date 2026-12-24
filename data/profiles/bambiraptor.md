@@ -28,7 +28,7 @@ sites:
     region: Montana, USA
     lat: 47
     lon: -110
-    note: Additional PBDB-recorded occurrences from Montana's Late Cretaceous deposits.
+    note: Additional occurrences from Montana's Late Cretaceous deposits.
 formations: "Two Medicine Formation, Montana, USA; Montana (general Cretaceous beds), Montana, USA"
 sources:
   - cite: "Senter (2006), comparison of forelimb function between Deinonychus and Bambiraptor"

@@ -11,7 +11,7 @@ mass_kg: 2700
 size_note: "about 8.5 m typical · larger individuals up to about 10 m"
 diet: Carnivore
 posture: on 2 legs
-found_in: [USA]
+found_in: [USA, Portugal]
 fossil_record: 4
 fossil_record_note: Every skeletal region is known from multiple individuals, including articulated skulls, complete limbs and a growth series from juveniles to large adults.
 classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Allosauroidea, Allosauridae]
@@ -78,7 +78,7 @@ sources:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC5463971/"
   - cite: "Museum of the Rockies: Big Al display context"
     url: "https://museumoftherockies.org/exhibitions/siebel-dinosaur-complex"
-reviewed: 2026-09-19
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery"

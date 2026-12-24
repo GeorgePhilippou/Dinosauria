@@ -10,7 +10,7 @@ age_note: late Campanian, about 77-75 million years ago
 length_m: 4.3
 mass_kg: 150
 size_note: "about 4 m · estimated"
-diet: Uncertain, herbivore or omnivore
+diet: Uncertain
 posture: on 2 legs
 found_in: [Canada]
 fossil_record: 3
@@ -59,7 +59,7 @@ sources:
     url: "https://commons.wikimedia.org/wiki/File:Struthiomimus_skeleton_jconway.jpg"
   - cite: "Paleobiology Database — Independent occurrence, locality and stratigraphic context; not a skeletal-completeness measure."
     url: "https://paleobiodb.org/navigator/?taxon_id=38545"
-reviewed: 2026-09-20
+reviewed: 2026-12-24
 tier: polished
 parked:
   - from: "article: Discovery and naming"

@@ -9,7 +9,7 @@ age_ma: [72, 66]
 age_note: Maastrichtian
 length_m: 3.5
 mass_kg: null
-diet: Omnivore or herbivore
+diet: Uncertain
 posture: Bipedal
 found_in: [Mongolia]
 fossil_record: 2
@@ -48,7 +48,7 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=66671"
   - cite: "Natural History Museum Dino Directory: Anserimimus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/anserimimus.html"
-reviewed: 2026-09-22
+reviewed: 2026-12-24
 tier: revised
 ---
 
