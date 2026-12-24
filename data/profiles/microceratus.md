@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Ceratopsia, Neoceratopsia]
 summary: Microceratus gobiensis is the replacement name for the preoccupied Microceratops gobiensis. Its Mongolian type material is fragmentary and historically mixed with fossils later named Graciliceratops.
 image:
   file: Microceratops.jpg
+  credit: "ABelov2014 · CC BY 3.0"
 sites:
   - name: Djadochta Formation
     region: Inner Mongolia, China
@@ -41,7 +42,7 @@ tier: drafted
 
 ## Overview
 
-Microceratus was a very small basal ceratopsian dinosaur that lived during the Late Cretaceous (Cenomanian to Turonian), approximately 92–89 million years ago, in what is now Inner Mongolia and Gansu Province, China. It is known only from juvenile specimens, making its adult size uncertain, though the genus is thought to have been small and agile. The type species is Microceratus gobiensis, originally named Microceratops gobiensis.
+Microceratus was a very small basal ceratopsian dinosaur that lived during the Late Cretaceous (probably the Campanian stage), in what is now Inner Mongolia and Gansu Province, China. It is known only from juvenile specimens, making its adult size uncertain, though the genus is thought to have been small and agile. The type species is Microceratus gobiensis, originally named Microceratops gobiensis.
 
 The name Microceratus was coined in 2008 when researchers realised that the original name Microceratops had been preoccupied by a species of parasitoid wasp, necessitating a replacement name. Its small size and agility suggest it may have relied on speed to escape predators. As a basal neoceratopsian, Microceratus provides information about early ceratopsian evolution in Asia, though the juvenile-only material means important anatomical details about its adult form remain unknown.
 
@@ -67,7 +68,7 @@ Fragmentary type material; much historically referred material belongs to other 
 
 Juvenile specimens of Microceratus gobiensis were recovered from Late Cretaceous aeolian and fluvial deposits in this famous Central Asian formation.
 
-Only a broad Campanian age can be defended for the relevant Gobi material; the former 86-66 Ma range is excessive.
+Only a broad Campanian age can be defended for the relevant Gobi material.
 
 ## Open questions
 

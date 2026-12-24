@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: "Dromaeosaurus albertensis was a medium-sized predatory dromaeosaurid from the Dinosaur Park Formation of Alberta. It is based on a partial skull and lower jaw; isolated teeth and fragmentary bones enlarge the record but do not amount to a complete skeleton."
 image:
   file: Dromaeosaurus in Canadian Museum of Nature.jpg
+  credit: "shankar s. · CC BY 2.0"
 sites:
   - name: Dinosaur Park Formation
     region: Alberta, Canada

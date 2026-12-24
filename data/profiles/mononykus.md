@@ -9,6 +9,7 @@ age_ma: [70, 66]
 age_note: Maastrichtian, about 70-66 million years ago
 length_m: 1
 mass_kg: null
+diet: Uncertain · insectivory proposed
 found_in: [China, Mongolia]
 fossil_record: 2
 fossil_record_note: Head, teeth, diet and exact adult size remain uncertain.
@@ -16,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Alvarezsauria
 summary: Mononykus olecranus was a small alvarezsaurid from the Nemegt Formation of Mongolia, known from an incomplete skeleton lacking a skull.
 image:
   file: Mononykus AMNH.jpg
+  credit: "Jonathan Chen · CC BY-SA 4.0"
 sites:
   - name: Nemegt Formation
     region: Omnogovi, Mongolia
@@ -41,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Mononykus (meaning 'single claw') was a small alvarezsaurid theropod that lived during the Late Cretaceous, approximately 83–66 million years ago, in what is now Mongolia. It is known from partial skeletal material recovered from the Nemegt and Djadokhta Formations of the Omnogovi region. Estimated at roughly 1 metre in length, it was a lightly built, ground-dwelling carnivore that walked on two legs.
+Mononykus (meaning 'single claw') was a small alvarezsaurid theropod that lived during the Late Cretaceous, in what is now Mongolia. It is known from partial skeletal material recovered from the Nemegt and Djadokhta Formations of the Omnogovi region. Estimated at roughly 1 metre in length, it was a lightly built, ground-dwelling carnivore that walked on two legs.
 
 Named by Perle, Norell, Chiappe and Clark in 1993, Mononykus is among the best-studied alvarezsaurids and has been central to debates about the relationship between birds and non-avian theropods. Its most distinctive feature is the extreme reduction of the forelimb to a single robust functional claw, thought to have been used for digging into insect nests. Its placement within Parvicursorinae makes it a key taxon for understanding the evolution of this unusual clade.
 

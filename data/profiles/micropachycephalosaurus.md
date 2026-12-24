@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda incertae sedis]
 summary: Micropachycephalosaurus hongtuyanensis is a very fragmentary small ornithischian from the Wangshi Group of Shandong, China. Redescription found it diagnosable but found no character demonstrating that it was a pachycephalosaur.
 image:
   file: Micropachycephalosaurus.jpg
+  credit: "IJReid · CC BY-SA 3.0"
 sites:
   - name: Jiangjunding Formation
     region: Shandong Province, China
@@ -61,7 +62,7 @@ Extremely fragmentary postcranial holotype; reported skull-roof elements unavail
 
 The holotype fragmentary material of Micropachycephalosaurus hongtuyanensis was recovered from Late Cretaceous deposits in Shandong Province.
 
-The reviewed age follows the Campanian assignment of the Wangshi material; a narrower numerical range is not justified.
+The Wangshi material is assigned to the Campanian, but cannot be dated more narrowly.
 
 ## Classification
 

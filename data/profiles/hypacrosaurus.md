@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauroidea, Hadrosau
 summary: "Hypacrosaurus altispinus was a tall-spined lambeosaurine hadrosaurid from the Horseshoe Canyon Formation of Alberta. Several skulls and skeletons document a hollow-crested herbivore; famous nests, eggs and embryos belong to the distinct species H. stebingeri and must not be attributed automatically to H. altispinus."
 image:
   file: Hypacrosaurus altispinus.jpg
+  credit: "ABelov2014 · CC BY 3.0"
 sites:
   - name: Two Medicine Formation
     region: Montana, USA
@@ -71,7 +72,7 @@ Embryonic skulls inside eggs preserve the earliest crest development stages; ski
 
 Late Cretaceous floodplain environments of Alberta, Canada.
 
-Corrected to early Maastrichtian for H. altispinus; the profile must not use the older Two Medicine age of H. stebingeri.
+The age given is early Maastrichtian, for H. altispinus; the profile must not use the older Two Medicine age of H. stebingeri.
 
 ## Open questions
 

@@ -3830,6 +3830,12 @@
   }
   }
 
+  @media (max-width: 700px) {
+    #timeline-view .view-instr-top { flex-wrap: wrap; gap: 8px; }
+    #timeline-view .view-instr-top > :first-child { flex: 1 1 100%; }
+    #timeline-view .tl-stat-strip { margin-left: 0; justify-content: flex-start; }
+  }
+
   .tl-outer {
     flex: 1; overflow: auto;
     scrollbar-width: thin; scrollbar-color: var(--surface-3) transparent;
@@ -9674,10 +9680,16 @@ function periodFromAge(mya) {
   return best?.id || null;
 }
 
+// England and Wales appear in the source records alongside "United Kingdom";
+// count and filter them as one country everywhere.
+function unitedKingdomOnce(found) {
+  return [...new Set((found || []).map(c => ({ England: 'United Kingdom', Wales: 'United Kingdom', Scotland: 'United Kingdom', UK: 'United Kingdom' }[c] || c)))];
+}
+
 const DINOS = [
   ...(window.EXISTING_DINOSAUR_RECORDS || []),
   ...(window.NHM_IMPORTED_DINOSAUR_RECORDS || [])
-].map(record => dino(...applyReviewedRecordOverride(record))).sort((a, b) => a.name.localeCompare(b.name));
+].map(record => dino(...applyReviewedRecordOverride(record))).map(d => ({ ...d, found: unitedKingdomOnce(d.found) })).sort((a, b) => a.name.localeCompare(b.name));
 
 const state = {
   period: 'all',
@@ -11360,10 +11372,10 @@ function majorGroup(d) {
 
 function dietCategory(value) {
   const diet = String(value || '').toLowerCase();
-  if (/uncertain|varied|mixed|possible|plausible/.test(diet)) return 'Mixed / uncertain';
+  if (/uncertain|unresolved|varied|mixed|possible|plausible/.test(diet)) return 'Mixed / uncertain';
   if (/omniv/.test(diet)) return 'Omnivore';
   if (/herbiv|plant/.test(diet)) return 'Herbivore';
-  if (/carniv|meat|predat|pisciv/.test(diet)) return 'Carnivore';
+  if (/carniv|meat|predat|pisciv|fish/.test(diet)) return 'Carnivore';
   return value || 'Unknown';
 }
 

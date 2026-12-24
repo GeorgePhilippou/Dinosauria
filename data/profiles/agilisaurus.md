@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Neornithischia]
 summary: Agilisaurus louderbacki was a small neornithischian from the lower Shaximiao Formation of Sichuan, China. Its holotype is a largely complete articulated skeleton with a skull, although parts of the forelimbs and other elements are incomplete.
 image:
   file: Zigong Dinosaur Museum Agilisaurus louderbacki.jpg
+  credit: "Zhangzhugang · CC BY 4.0"
 sites:
   - name: Lower Shaximiao Formation
     region: Sichuan, China
@@ -42,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Agilisaurus louderbacki was a small ornithischian dinosaur from the Middle to Late Jurassic of China, estimated to have lived approximately 170–155 million years ago. It was a lightly built biped approximately 1.5 metres long, discovered in Sichuan Province. The genus is known from a nearly complete skull and skeleton recovered from the Lower Shaximiao Formation, making it one of the better-preserved early ornithischians from Asia.
+Agilisaurus louderbacki was a small ornithischian dinosaur from the Middle to Late Jurassic of China. It was a lightly built biped approximately 1.5 metres long, discovered in Sichuan Province. The genus is known from a nearly complete skull and skeleton recovered from the Lower Shaximiao Formation, making it one of the better-preserved early ornithischians from Asia.
 
 Agilisaurus is classified within Neornithischia and is noteworthy as one of the earliest and most completely known small ornithopods from the Jurassic of Asia. Named by Peng in 1990, it provides important evidence for the early diversification of ornithischian dinosaurs in East Asia. Its relatively complete skeleton has helped researchers understand the ancestral body plan shared by a wide range of later herbivorous dinosaurs.
 

@@ -68,7 +68,7 @@ sources:
   - cite: "Longrich & Field (2012), Torosaurus is not Triceratops"
     doi: 10.1371/journal.pone.0032623
   - cite: "Hatcher, Marsh & Lull (1907), The Ceratopsia"
-    doi: 10.5962/bhl.title.61748
+    doi: 10.5962/bhl.title.60500
   - cite: "Holotype skull figure — Source page and reuse terms for the 1907 figure of YPM 1820."
     url: "https://commons.wikimedia.org/wiki/File:Triceratops_holotype.jpg"
   - cite: "Paleobiology Database — Independent occurrence and stratigraphic context; not a skeletal-completeness measure."

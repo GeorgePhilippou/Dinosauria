@@ -25,6 +25,7 @@ classification:
 summary: Euhelopus zdanskyi was a long-necked quadrupedal herbivorous titanosauriform from the Mengyin Formation of Shandong, China. Two associated partial skeletons, including a well-preserved skull, make it important, but the age of the Mengyin Formation has a long history of conflicting assignments.
 image:
   file: Euhelopus in Japan.jpg
+  credit: "★Kumiko★ · CC BY-SA 2.0"
 sites:
   - name: Mengyin Formation
     region: Shandong, China
@@ -59,7 +60,7 @@ tier: drafted
 
 ## Overview
 
-Euhelopus (meaning 'good marsh foot') was a long-necked sauropod dinosaur from China, living during the Late Jurassic to Early Cretaceous, approximately 154–100 million years ago. Estimated at around 10 metres in length, it is known from a skull and partial postcranial skeletons from Shandong Province, representing one of the few Asian sauropods known from cranial material. Its placement within Euhelopodidae groups it with other distinctively long-necked Asian sauropods, and its anatomy contributes to understanding of early titanosauriform evolution in Asia.
+Euhelopus (meaning 'good marsh foot') was a long-necked sauropod dinosaur from China, living during the Late Jurassic to Early Cretaceous. Estimated at around 10 metres in length, it is known from a skull and partial postcranial skeletons from Shandong Province, representing one of the few Asian sauropods known from cranial material. Its placement within Euhelopodidae groups it with other distinctively long-necked Asian sauropods, and its anatomy contributes to understanding of early titanosauriform evolution in Asia.
 
 Euhelopus zdanskyi was originally named Helopus by Friedrich von Huene in 1929, before being renamed Euhelopus by Alfred Sherwood Romer in 1956 because Helopus was preoccupied. The specimen was collected from the Mengyin Formation of Shandong by Otto Zdansky, a Swedish palaeontologist working in China in the 1920s. Euhelopus holds a special place in sauropod studies as it was one of the first Asian sauropods to be scientifically described based on reasonably complete material.
 

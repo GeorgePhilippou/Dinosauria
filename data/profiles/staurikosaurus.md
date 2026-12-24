@@ -23,6 +23,7 @@ related:
 summary: One of the oldest known dinosaurs, a lightly built two-legged predator about 2 m long from the Santa Maria Formation of southern Brazil.
 image:
   file: Staurikosaurus pricei.jpg
+  credit: "Kabacchi · CC BY 2.0"
 specimens:
   - id: MCZ 1669
     label: holotype

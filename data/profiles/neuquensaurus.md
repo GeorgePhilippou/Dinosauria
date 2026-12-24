@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauri
 summary: Neuquensaurus australis was a small-bodied saltasaurine titanosaur from the Neuquen Basin of Argentina. It is represented by abundant, mostly disarticulated bones from multiple individuals, not by one complete skeleton.
 image:
   file: Neuquensaurus australis, Museo paleontológico Egidio Feruglio.jpg
+  credit: "Jl FilpoC · CC BY-SA 4.0"
 sites:
   - name: Anacleto / Neuquén Formation
     region: Neuquén, Argentina

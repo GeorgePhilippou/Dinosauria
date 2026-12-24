@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Gravisauria
 summary: Vulcanodon karibaensis was an early sauropod from the uppermost Forest Sandstone Formation of Zimbabwe, known from one partial skeleton lacking skull and most of the neck.
 image:
   file: Vulcanodon skeleton.png
+  credit: "IJReid · CC BY 4.0"
 sites:
   - name: Forest Sandstone Formation
     region: Mashonaland West, Zimbabwe
@@ -42,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Vulcanodon ('volcano tooth') was an early sauropod dinosaur from the Early Jurassic of what is now Zimbabwe, living approximately 205–202 million years ago. Reaching about 6.5 metres in length, it was a quadrupedal herbivore and represents one of the most primitive sauropods known, occupying a key position near the base of the sauropod family tree. The type and only species, Vulcanodon karibaensis, was discovered in 1969 in the uppermost Forest Sandstone Formation near Lake Kariba.
+Vulcanodon ('volcano tooth') was an early sauropod dinosaur from the Early Jurassic of what is now Zimbabwe. Reaching about 6.5 metres in length, it was a quadrupedal herbivore and represents one of the most primitive sauropods known, occupying a key position near the base of the sauropod family tree. The type and only species, Vulcanodon karibaensis, was discovered in 1969 in the uppermost Forest Sandstone Formation near Lake Kariba.
 
 Named by Michael Raath in 1972, Vulcanodon was for many years considered the earliest known true sauropod and remains one of the most basal members of the group. Its discovery helped illuminate the transition from the more slender sauropodomorph body plan to the massive, column-limbed sauropod design. It gives its name to the family Vulcanodontidae, though this grouping is now considered by many researchers to be a grade of basal sauropods rather than a natural clade.
 

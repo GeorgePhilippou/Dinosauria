@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ceratopsia, Neoceratopsia, 
 summary: Bagaceratops rozhdestvenskyi was a small neoceratopsian from the Campanian Barun Goyot Formation of Mongolia. Numerous skulls and some postcranial skeletons document its short face, small frill and incipient nasal ornament.
 image:
   file: Bagaceratops Skeleton Reconstruction.png
+  credit: "PaleoNeolitic · CC BY 4.0"
 sites:
   - name: Baruungoyot Formation
     region: Ömnögovi, Mongolia
@@ -51,7 +52,7 @@ tier: drafted
 
 ## Overview
 
-Bagaceratops rozhdestvenskyi was a small protoceratopsid ceratopsian dinosaur from the Late Cretaceous of Mongolia and Inner Mongolia, China, living approximately 80–66 million years ago during the Campanian to Maastrichtian stages. Estimated at about 1 metre in length, it was a ground-dwelling herbivore with a small bony frill at the back of its skull and a small nasal horn. It is known from numerous specimens including adults and juveniles recovered from the Baruungoyot Formation and Djadokhta Formation.
+Bagaceratops rozhdestvenskyi was a small protoceratopsid ceratopsian dinosaur from the Late Cretaceous of Mongolia and Inner Mongolia, China. Estimated at about 1 metre in length, it was a ground-dwelling herbivore with a small bony frill at the back of its skull and a small nasal horn. It is known from numerous specimens including adults and juveniles recovered from the Baruungoyot Formation and Djadokhta Formation.
 
 Named by Maryanska and Osmólska in 1975, Bagaceratops is classified within Protoceratopsidae and is one of the most abundantly known small ceratopsians from the Late Cretaceous of Asia. The rich fossil record of this genus, spanning multiple individuals and growth stages, has made it valuable for studying ontogenetic changes in ceratopsian skull morphology. Its name means 'small-horned face'.
 

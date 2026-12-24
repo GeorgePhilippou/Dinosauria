@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Stegosauria, Stegosaurid
 summary: "Chungkingosaurus jiangbeiensis was a small stegosaur from the upper Shaximiao Formation of Chongqing, China. Its holotype is a partial skull and incomplete skeleton with plates and spikes; extensive restoration in the mount means exact armour arrangement requires caution."
 image:
   file: Chungkingosaurus jiangbeiensis.jpg
+  credit: "laikayiu · CC BY-SA 3.0"
 sites:
   - name: Shaximiao Formation / Chongqing area
     region: Sichuan Province, China
@@ -44,7 +45,7 @@ tier: drafted
 
 ## Overview
 
-Chungkingosaurus was a small stegosaurid dinosaur from the Late Jurassic of Sichuan Province, China, approximately 168–162 million years ago (Bathonian to Callovian), found in the Shaximiao Formation. Reaching about 4 metres in length, it was a quadrupedal herbivore bearing pairs of dorsal plates and tail spikes typical of stegosaurs. Its name means 'Chongqing lizard', after the major city (formerly spelled Chungking) near its discovery site.
+Chungkingosaurus was a small stegosaurid dinosaur from the Late Jurassic of Sichuan Province, China, found in the Shaximiao Formation. Reaching about 4 metres in length, it was a quadrupedal herbivore bearing pairs of dorsal plates and tail spikes typical of stegosaurs. Its name means 'Chongqing lizard', after the major city (formerly spelled Chungking) near its discovery site.
 
 Named by Dong Zhiming, Zhou Shiwu, and Zhang Yihong in 1983, Chungkingosaurus jiangbeiensis is placed within Stegosauridae, subfamily Stegosaurinae. Known from a partial skull and partial skeleton, it is one of several stegosaurs from the Middle to Late Jurassic of Sichuan, a region remarkable for its diverse stegosaur fauna that also includes Tuojiangosaurus and Huayangosaurus. Its discovery contributed to the understanding of early stegosaur diversity in Asia.
 

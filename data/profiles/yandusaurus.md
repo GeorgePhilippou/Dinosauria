@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Neornithischia]
 summary: Yandusaurus hongheensis was a small neornithischian from the Shaximiao Formation near Honghe Dam, known from a partial skeleton with skull.
 image:
   file: Yandusaurus reconstruction.png
+  credit: "Raingerr · CC BY-SA 4.0"
 sites:
   - name: Lower Shaximiao Formation
     region: Sichuan, China
@@ -42,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Yandusaurus ('Yandu lizard') was a basal neornithischian or small ornithopod dinosaur from the Middle Jurassic of Sichuan Province, China, living approximately 169–159 million years ago. The type species, Yandusaurus hongheensis, was described in 1979 from the Lower Shaximiao Formation and reached about 3 metres in length. It was a lightly built, bipedal herbivore, one of a suite of small dinosaurs known from the richly productive Jurassic beds of the Sichuan Basin.
+Yandusaurus ('Yandu lizard') was a basal neornithischian or small ornithopod dinosaur from the Middle Jurassic of Sichuan Province, China. The type species, Yandusaurus hongheensis, was described in 1979 from the Lower Shaximiao Formation and reached about 3 metres in length. It was a lightly built, bipedal herbivore, one of a suite of small dinosaurs known from the richly productive Jurassic beds of the Sichuan Basin.
 
 Yandusaurus contributes to the picture of neornithischian diversity during the Middle Jurassic of China, a period and region that is increasingly recognised as important for understanding early ornithischian evolution. Its precise phylogenetic placement — whether it is a basal ornithopod or a more stemward neornithischian — has been debated, and it has at times been compared with Agilisaurus from the same formation, though these two are now generally treated as distinct genera.
 

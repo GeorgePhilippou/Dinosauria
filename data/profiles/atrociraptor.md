@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: "Atrociraptor marshalli was a small dromaeosaurid from the lower Horseshoe Canyon Formation of Alberta. The holotype consists of a partial snout, jaws and teeth; isolated teeth referred later do not provide a complete skeleton."
 image:
   file: Atrociraptor TMP 95.166.1.jpg
+  credit: "IJReid · CC BY-SA 4.0"
 sites:
   - name: Horseshoe Canyon Formation (Edmonton Group)
     region: Alberta, Canada

@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Eusauropoda
 summary: Patagosaurus fariasi was a basal eusauropod from the Canon Asfalto Formation of Patagonia. Its holotype is a partial postcranial skeleton, while additional disarticulated material represents several individuals.
 image:
   file: Patagosaurus (1).jpg
+  credit: "ESPEJOS PROYECTO · CC BY-SA 2.0"
 sites:
   - name: Cañadón Asfalto Formation
     region: Chubut, Argentina
@@ -63,7 +64,7 @@ As one of the best-documented Middle Jurassic sauropods from South America, Pata
 
 Middle Jurassic fluvial and lacustrine deposits of Chubut Province, Patagonia, yielding multiple Patagosaurus specimens including articulated material.
 
-Modern geochronology places relevant Canon Asfalto strata near the Early-Middle Jurassic transition, older than the former 164-159 Ma label.
+Modern geochronology places relevant Canon Asfalto strata near the Early-Middle Jurassic transition.
 
 ## Open questions
 

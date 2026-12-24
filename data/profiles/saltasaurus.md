@@ -120,7 +120,7 @@ Bony armour plates embedded in skin are preserved — the first confirmed armour
 
 Late Cretaceous of northwestern Argentina, in floodplain environments with titanosaur nesting colonies.
 
-The Lecho Formation sample crosses late Campanian-early Maastrichtian estimates; a single 70 Ma date is too precise.
+Estimates for the age of the Lecho Formation span the late Campanian to early Maastrichtian.
 
 ## Classification
 

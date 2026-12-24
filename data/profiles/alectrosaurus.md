@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Tyrannosauroi
 summary: "Alectrosaurus olseni was a medium-sized tyrannosauroid from the Iren Dabasu Formation of Inner Mongolia. The name is anchored by an associated hind limb; much cranial and forelimb material once assigned to it belongs to other theropods."
 image:
   file: Alectrosaurus Skeleton Reconstruction.jpg
+  credit: "PaleoNeolitic · CC BY-SA 4.0"
 sites:
   - name: Iren Dabasu Formation
     region: Inner Mongolia, China

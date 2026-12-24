@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Oviraptorosau
 summary: Protarchaeopteryx robusta was an early oviraptorosaur from the Yixian Formation of Liaoning, represented by feathered partial skeletons.
 image:
   file: Protarchaeopteryx-Geological Museum of China.jpg
+  credit: "Jonathan Chen · CC BY-SA 4.0"
 sites:
   - name: Yixian Formation
     region: Liaoning, China

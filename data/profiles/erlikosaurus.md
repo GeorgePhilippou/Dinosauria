@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Erlikosaurus andrewsi was a therizinosaurid from the Bayan Shireh Formation of Mongolia. Its holotype preserves a nearly complete skull and an incomplete postcranial skeleton, making the head unusually well known for the group while leaving much of its body reconstructed from relatives.
 image:
   file: Erlikosaurus Skeleton Reconstruction.jpg
+  credit: "PaleoNeolitic · CC BY 4.0"
 sites:
   - name: Baynshire Formation
     region: Omnogov, Mongolia
@@ -41,7 +42,7 @@ tier: drafted
 
 ## Overview
 
-Erlikosaurus (named after Erlik, a demon-king in Mongolian mythology) was a therizinosaurian theropod from the Late Cretaceous of Mongolia, living approximately 93–84 million years ago during the Turonian to Santonian. Estimated at around 3.4 metres in length, it is known from a skull and partial skeleton, making it one of the better-understood members of Therizinosauria. Unlike most theropods, therizinosaurs were herbivorous or omnivorous, with leaf-shaped teeth, a broad pelvis, and long curved claws used for pulling down vegetation rather than catching prey.
+Erlikosaurus (named after Erlik, a demon-king in Mongolian mythology) was a therizinosaurian theropod from the Late Cretaceous of Mongolia. Estimated at around 3.4 metres in length, it is known from a skull and partial skeleton, making it one of the better-understood members of Therizinosauria. Unlike most theropods, therizinosaurs were herbivorous or omnivorous, with leaf-shaped teeth, a broad pelvis, and long curved claws used for pulling down vegetation rather than catching prey.
 
 Erlikosaurus andrewsi was described by Barsbold and Perle in 1980 from the Baynshire Formation of Mongolia. Its well-preserved skull provided important information about therizinosaurian cranial anatomy, including the structure of the elongated snout and the nature of its dentition. The genus is placed within Therizinosauria, sometimes called segnosaurs, a group of coelurosaurs that evolved a fundamentally herbivorous lifestyle convergently with sauropods and ornithischians.
 

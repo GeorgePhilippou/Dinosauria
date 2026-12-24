@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Ceratosauria, "Abelisauridae
 summary: Indosuchus raptorius is a name based on fragmentary skull bones from the Lameta Formation of India. The material has generally been interpreted as abelisaurid, but it is incomplete, was collected without a tightly documented association and may not be diagnosable against other Indian abelisaurids.
 image:
   file: Indosuchus premaxilla.png
+  credit: "Fernando Novas, Federico Agnolin, Saswati Bandyopadhyay · CC BY 3.0"
 sites:
   - name: Lameta Formation
     region: Madhya Pradesh, India

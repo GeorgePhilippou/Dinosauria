@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: "Alvarezsaurus calvoi was a small alvarezsaurian theropod from the Bajo de la Carpa Formation of Patagonia. It is known from one incomplete, mostly postcranial skeleton; better-known anatomy of later alvarezsaurids should not be copied directly onto it."
 image:
   file: Alvarezsaurus.jpg
+  credit: "FunkMonk · CC BY 3.0"
 sites:
   - name: Bajo de la Carpa Formation (Neuquén Group)
     region: Neuquén, Argentina

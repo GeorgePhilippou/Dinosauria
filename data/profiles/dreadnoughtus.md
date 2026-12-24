@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauri
 summary: Dreadnoughtus schrani was a giant titanosaur from the Cerro Fortaleza Formation of Patagonia. Two individuals are known, including one associated partial skeleton preserving much of the limbs, girdles and tail but no complete skull, neck or articulated trunk.
 image:
   file: Dreadnoughtus NT small.jpg
+  credit: "Nobu Tamura · CC BY-SA 4.0"
 sites:
   - name: Cerro Fortaleza Formation
     region: Santa Cruz Province, Patagonia, Argentina

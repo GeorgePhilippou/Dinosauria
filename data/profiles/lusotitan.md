@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Neosauropod
 summary: "Lusotitan atalaiensis was a large brachiosaurid sauropod from the Lourinha Formation of Portugal. Its name is based on a substantial but incomplete postcranial skeleton originally described as Brachiosaurus atalaiensis; no diagnostic complete skull is known."
 image:
   file: Lusotitan humerus.png
+  credit: "Philip D. Mannion, Paul Upchurch, Rosie N. Barnes, Octávio Mateus · CC BY 4.0"
 sites:
   - name: Lourinhã Formation
     region: Lourinhã, Estremadura, Portugal

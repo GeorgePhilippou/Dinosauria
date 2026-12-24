@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Tyrannosauroi
 summary: Yutyrannus huali was a large feathered tyrannosauroid from the Yixian Formation, known from three articulated individuals of different sizes.
 image:
   file: Yutyrannus huali.png
+  credit: "Tomopteryx · CC BY-SA 4.0"
 sites:
   - name: Yixian Formation
     region: Liaoning Province, China

@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Ornithomimosa
 summary: Nqwebasaurus thwazi was a small early ornithomimosaur from the Kirkwood Formation of South Africa, known from one incomplete but associated skeleton.
 image:
   file: Nqwebasaurus.png
+  credit: "J-H. Jang · CC BY-SA 4.0"
 sites:
   - name: Kirkwood Formation
     region: Eastern Cape, South Africa
@@ -63,7 +64,7 @@ Nqwebasaurus is the earliest well-documented coelurosaur known from Africa and r
 
 Early Cretaceous fluvial deposits of the Uitenhage Group, Eastern Cape, yielding the only known Nqwebasaurus specimen.
 
-The Kirkwood type horizon is Early Cretaceous; the former Mid Jurassic label and 159-132 Ma range are erroneous.
+The Kirkwood type horizon is Early Cretaceous.
 
 ## Open questions
 

@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora]
 summary: "Emausaurus ernsti was an early armoured ornithischian from the Ciechocinek Formation of northern Germany. It is known from one incomplete, probably immature skeleton with a partial skull and scattered osteoderms; most of the limbs and tail are missing."
 image:
   file: Emausaurus TD.png
+  credit: "TotalDino · CC BY 4.0"
 sites:
   - name: Lehmhagen Member
     region: Mecklenburg-Vorpommern, Germany
@@ -43,7 +44,7 @@ tier: basic
 
 Emausaurus was a small early armoured dinosaur from northern Germany, known from Toarcian rocks of the Early Jurassic. It sits close to the base of Thyreophora, the lineage that later produced stegosaurs and ankylosaurs, so even fragmentary material is useful for understanding how dinosaur body armour first evolved.
 
-The fossil record is limited, but the animal is important because it is the only formally named dinosaur from its local Toarcian zone and one of the few early Jurassic thyreophorans from Europe. PBDB records it from Mecklenburg-Vorpommern, while Wikipedia notes the Lehmhagen Member as the source unit.
+The fossil record is limited, but the animal is important because it is the only formally named dinosaur from its local Toarcian zone and one of the few early Jurassic thyreophorans from Europe. It comes from Mecklenburg-Vorpommern.
 
 ## Anatomy & life
 
@@ -61,7 +62,7 @@ One incomplete juvenile or subadult partial skeleton with skull fragments and os
 
 ## Where it lived
 
-Corrected to early Toarcian, near 182 Ma, based on ammonite-constrained marine strata.
+The age is early Toarcian, near 182 million years, based on ammonite-constrained marine strata.
 
 ## Open questions
 

@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Coelurosauria, Me
 summary: "Fukuiraptor kitadaniensis was a medium-sized bipedal predatory megaraptoran from the Kitadani Formation of Japan. It is represented by a partial type skeleton and additional fragmentary individuals, including juveniles; early allosauroid interpretations are outdated."
 image:
   file: Fukuiraptor Odaiba 2.jpg
+  credit: "Eight heads serpent · CC0"
 sites:
   - name: Kitadani Formation
     region: Fukui Prefecture, Japan
@@ -48,7 +49,7 @@ tier: drafted
 
 ## Overview
 
-Fukuiraptor (meaning 'Fukui plunderer') was a medium-sized carnivorous theropod from the Early Cretaceous of Japan, living approximately 127–113 million years ago. Estimated at around 4.2 metres in length, it is known from the Kitadani Formation of Fukui Prefecture and possibly the Sebayashi Formation. Fukuiraptor kitadaniensis holds the distinction of being the first carnivorous dinosaur described from Japan, and its discovery significantly advanced understanding of Cretaceous Asian theropod diversity.
+Fukuiraptor (meaning 'Fukui plunderer') was a medium-sized carnivorous theropod from the Early Cretaceous of Japan. Estimated at around 4.2 metres in length, it is known from the Kitadani Formation of Fukui Prefecture and possibly the Sebayashi Formation. Fukuiraptor kitadaniensis holds the distinction of being the first carnivorous dinosaur described from Japan, and its discovery significantly advanced understanding of Cretaceous Asian theropod diversity.
 
 Described by Azuma and Currie in 2000, Fukuiraptor was initially interpreted as a dromaeosaurid, but subsequent analyses place it within Megaraptora (Neovenatoridae) or as closely related to Australovenator of Australia. This placement suggests Fukuiraptor belonged to a group of medium-to-large theropods that achieved a wide distribution across Asia and Gondwana during the Cretaceous, making it important for understanding megaraptoran biogeography.
 
@@ -76,7 +77,7 @@ Restricted to the Aptian Kitadani Formation; referrals outside it are not used t
 
 ## Classification
 
-Early descriptions placed Fukuiraptor as a large dromaeosaurid because its large hand claws superficially resembled those of raptor dinosaurs. However, more thorough analysis of postcranial anatomy — particularly limb proportions and vertebral features — indicates Fukuiraptor belongs within Megaraptora, a clade of medium-to-large theropods. The Wikipedia entry notes it may be one of the basalmost megaraptorans or a sister to Australovenator.
+Early descriptions placed Fukuiraptor as a large dromaeosaurid because its large hand claws superficially resembled those of raptor dinosaurs. However, more thorough analysis of postcranial anatomy — particularly limb proportions and vertebral features — indicates Fukuiraptor belongs within Megaraptora, a clade of medium-to-large theropods. It may be one of the earliest-diverging megaraptorans or a close relative of Australovenator.
 
 ## Open questions
 

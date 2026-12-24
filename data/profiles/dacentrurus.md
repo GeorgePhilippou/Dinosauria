@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Stegosauria, Stegosaurid
 summary: "Dacentrurus armatus was a large quadrupedal stegosaur from the Late Jurassic of western Europe. The English type is incomplete, while additional Portuguese and Spanish skeletons expand knowledge of the genus; referrals outside the type must be assessed specimen by specimen."
 image:
   file: DacentrurusBlázquez.jpg
+  credit: "A. Blázquez · CC BY 4.0"
 sites:
   - name: Lourinhã Formation
     region: Centro, Portugal

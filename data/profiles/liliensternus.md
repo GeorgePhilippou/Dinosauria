@@ -19,6 +19,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Neotheropoda]
 summary: "Liliensternus liliensterni was a medium-sized early theropod from late Norian Knollenmergel beds in Thuringia, equivalent to the Trossingen Formation succession elsewhere in Germany. Its principal material comprises disarticulated partial skeletons representing at least two individuals, with only fragmentary cranial remains; a second species once assigned to it is now Lophostropheus."
 image:
   file: Liliensternus NT.jpg
+  credit: "Nobu Tamura · CC BY-SA 3.0"
 sites:
   - name: Löwenstein Formation
     region: Baden-Württemberg, Germany

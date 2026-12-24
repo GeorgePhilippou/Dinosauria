@@ -42,7 +42,7 @@ tier: drafted
 
 ## Overview
 
-Chinshakiangosaurus was an early sauropod dinosaur from the Early Jurassic of Yunnan Province, China, approximately 201–199 million years ago (Hettangian), found in the Fengjiahe Formation. Estimated at 11 to perhaps 13 metres in length, it is one of the earliest large sauropods from China. Its name means 'Chinshakiang lizard', after the local name for the Jinsha River (Chinsha River) in Yunnan.
+Chinshakiangosaurus was an early sauropod dinosaur from the Early Jurassic of Yunnan Province, China, found in the Fengjiahe Formation. Estimated at 11 to perhaps 13 metres in length, it is one of the earliest large sauropods from China. Its name means 'Chinshakiang lizard', after the local name for the Jinsha River (Chinsha River) in Yunnan.
 
 Described by Yeh in 1975, Chinshakiangosaurus zhongheensis is known only from fragmentary skeletal material, making its phylogenetic placement uncertain—it is currently placed as a basal sauropod with no family assignment. The fragmentary nature of the specimen means its relationships within early Sauropoda remain unresolved, but its Early Jurassic age makes it relevant to understanding the initial diversification of sauropods from sauropodomorph ancestors.
 

@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Eusauropoda
 summary: Shunosaurus lii was a basal eusauropod from the Lower Shaximiao Formation of Sichuan, known from numerous skeletons including skulls and articulated tails.
 image:
   file: Shunosaurus - Finnish Museum of Natural History.jpg
+  credit: "Daderot · CC0"
 sites:
   - name: Lower Shaximiao Formation
     region: Sichuan Province, China
@@ -45,7 +46,7 @@ tier: drafted
 
 ## Overview
 
-Shunosaurus (meaning 'Shu lizard', after the ancient name for Sichuan) was a medium-sized sauropod dinosaur from the Middle to Late Jurassic of Sichuan Province, China, living approximately 170–157 million years ago. It reached about 10 metres in length and is one of the best-known early sauropods, represented by dozens of specimens including several nearly complete skeletons. Shunosaurus was a eusauropod, an evolutionary grade that forms the base of the more derived Neosauropoda.
+Shunosaurus (meaning 'Shu lizard', after the ancient name for Sichuan) was a medium-sized sauropod dinosaur from the Middle to Late Jurassic of Sichuan Province, China. It reached about 10 metres in length and is one of the best-known early sauropods, represented by dozens of specimens including several nearly complete skeletons. Shunosaurus was a eusauropod, an evolutionary grade that forms the base of the more derived Neosauropoda.
 
 Named by Dong, Zhou, and Zhang in 1983, Shunosaurus lii is particularly significant for possessing a bony tail club — a feature previously known only in the derived ankylosaurs and recently confirmed in Shunosaurus by articulated tail material. This convergent evolution of a defensive tail weapon in an early sauropod has attracted considerable attention. Shunosaurus shared its habitat with other Chinese Jurassic sauropods such as Omeisaurus and Datousaurus, as well as stegosaurs like Huayangosaurus.
 

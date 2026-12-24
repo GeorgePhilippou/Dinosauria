@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ornithopoda, Ankylopollexia
 summary: Camptosaurus dispar was a medium-sized ankylopollexian ornithopod from the Morrison Formation of western North America. Several partial skeletons and skulls document its anatomy, but many species and specimens historically assigned to Camptosaurus have been moved to other genera.
 image:
   file: Camptosaurus.jpg
+  credit: "FunkMonk · CC BY-SA 3.0"
 sites:
   - name: "Morrison Formation — Dinosaur National Monument"
     region: Utah, USA

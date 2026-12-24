@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria]
 summary: Spicomellus afer was an early ankylosaur from the El Mers Group of Morocco and is the oldest named ankylosaur currently known. The genus was initially based on a rib bearing fused spikes, but a much more complete specimen described in 2025 confirmed its ankylosaur identity and revealed exceptionally elaborate armour and a tail weapon.
 image:
   file: Spicomellus Skeletal.svg
+  credit: "SlvrHwk · CC BY-SA 4.0"
 sites:
   - name: El Mers III Formation
     region: Middle Atlas Mountains, Morocco

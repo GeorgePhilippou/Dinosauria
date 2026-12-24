@@ -16,6 +16,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ceratopsia, Ceratopsidae, C
 summary: "Arrhinoceratops brachyops was a chasmosaurine ceratopsid from the Horseshoe Canyon Formation of Alberta. It is known chiefly from a large, nearly complete but crushed skull; postcranial anatomy is poorly established."
 image:
   file: Arrhinoceratops brachyops skull, Near Drumheller, Alberta, Late Cretaceous - Royal Ontario Museum - DSC00076.JPG
+  credit: "Daderot · CC0"
 sites:
   - name: Horseshoe Canyon Formation (Edmonton Group)
     region: Alberta, Canada

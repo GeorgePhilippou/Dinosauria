@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Neotheropoda incertae sedis]
 summary: Procompsognathus triassicus is based on a small, incomplete skeleton from the Lowenstein Formation of Germany. The specimen is poorly preserved, and parts of the skull may belong to a non-dinosaurian archosaur.
 image:
   file: Procompsognathus triassicus.JPG
+  credit: "Ghedoghedo · CC BY-SA 3.0"
 sites:
   - name: Löwenstein Formation
     region: Baden-Württemberg, Germany
@@ -69,7 +70,7 @@ Poorly preserved incomplete skeleton with possibly misassociated cranial pieces.
 
 Late Triassic (Norian) continental redbeds of southwestern Germany yielding the only known Procompsognathus specimen.
 
-The type is Norian Late Triassic; the 221-210 Ma range is broader than its horizon supports.
+The type specimen is Norian (Late Triassic) in age.
 
 ## Open questions
 

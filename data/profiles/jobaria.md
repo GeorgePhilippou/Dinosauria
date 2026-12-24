@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Eusauropoda
 summary: Jobaria tiguidensis was a large quadrupedal herbivorous eusauropod from the Tiouraren Formation of Niger. Several individuals provide skull and postcranial material, but the assemblage is disarticulated and the formation was long misdated as Early Cretaceous.
 image:
   file: Jobaria in the Australian Museum.jpg
+  credit: "Hugh Llewelyn · CC BY-SA 2.0"
 sites:
   - name: Tiourarén / Irhazer Formation
     region: Agadez Region, Niger
@@ -39,7 +40,7 @@ tier: drafted
 
 ## Overview
 
-Jobaria (named after Jobar, a mythical animal from Tuareg folklore) was a large herbivorous sauropod from the Late Jurassic (or possibly earliest Cretaceous) of Niger, living approximately 161–143 million years ago. Known from a skull and multiple skeletons collected from the Tiourarén Formation of the Agadez region, it reached an estimated 21 metres in length. It was named by Paul Sereno and colleagues in 1999 following major expeditions to the Sahara.
+Jobaria (named after Jobar, a mythical animal from Tuareg folklore) was a large herbivorous sauropod from the Late Jurassic (or possibly earliest Cretaceous) of Niger. Known from a skull and multiple skeletons collected from the Tiourarén Formation of the Agadez region, it reached an estimated 21 metres in length. It was named by Paul Sereno and colleagues in 1999 following major expeditions to the Sahara.
 
 Jobaria is placed within Macronaria, but it sits in an uncertain position — some analyses have placed it as a basal macronarian or even a non-neosauropod eusauropod. Its skeleton is relatively complete, making it one of the best-known African sauropods. Notably, evidence of healed wounds on the tail of one Jobaria individual suggests predator-prey interaction, possibly with the theropod Afrovenator, which is known from the same or similar formations. Jobaria's discovery greatly expanded knowledge of Jurassic dinosaurs in sub-Saharan Africa.
 
@@ -65,7 +66,7 @@ Multi-individual cranial and postcranial assemblage with much of the skeleton re
 
 Desert outcrops in the Ténéré region of Niger where Sereno's expeditions recovered skull and skeletal material of Jobaria in the 1990s.
 
-Corrected from Early Cretaceous to the late Middle Jurassic interpretation of the Tiouraren Formation; no direct radiometric date is available.
+The Tiouraren Formation is interpreted as late Middle Jurassic, but has no direct radiometric date.
 
 ## Open questions
 

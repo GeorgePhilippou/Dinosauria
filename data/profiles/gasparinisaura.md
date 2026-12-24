@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Neornithischia, Ornithopoda, Elasmari
 summary: Gasparinisaura cincosaltensis was a small bipedal ornithopod from the Anacleto Formation of Patagonia. Several partial skeletons, including juveniles and cranial material, document a lightly built southern neornithischian usually placed in Elasmaria.
 image:
   file: Gasparinisaura BW.jpg
+  credit: "Nobu Tamura · CC BY 3.0"
 sites:
   - name: Anacleto Formation
     region: Neuquén Province, Patagonia, Argentina
@@ -40,7 +41,7 @@ tier: basic
 
 ## Overview
 
-Gasparinisaura cincosaltensis was a small ornithopod from the Late Cretaceous of Neuquén Province, Argentina (~83–80 Ma), about 1.7 metres long. Named after palaeontologist Zulma Gasparini, it is one of the best-documented small ornithopods from South America and helps fill a gap in our understanding of Late Cretaceous South American herbivore diversity.
+Gasparinisaura cincosaltensis was a small ornithopod from the Late Cretaceous of Neuquén Province, Argentina, about 1.7 metres long. Named after palaeontologist Zulma Gasparini, it is one of the best-documented small ornithopods from South America and helps fill a gap in our understanding of Late Cretaceous South American herbivore diversity.
 
 A bonebed with multiple Gasparinisaura individuals has been found, providing bone histology data showing these animals were fast-growing and reached adult size within a few years — a growth strategy more similar to modern birds than to modern reptiles, consistent with the high metabolic rates now inferred for ornithischians generally.
 

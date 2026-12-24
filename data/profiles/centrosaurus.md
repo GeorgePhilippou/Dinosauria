@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ceratopsia, Ceratopsidae, C
 summary: Centrosaurus apertus was a centrosaurine ceratopsid from the Dinosaur Park Formation of Alberta. Thousands of bones from many individuals, including articulated skeletons, skulls and extensive bonebeds, make it among the best sampled non-avian dinosaurs.
 image:
   file: Centrosaurus BW.jpg
+  credit: "Nobu Tamura · CC BY 3.0"
 sites:
   - name: "Dinosaur Park Formation — Hilda Bone Bed"
     region: Alberta, Canada

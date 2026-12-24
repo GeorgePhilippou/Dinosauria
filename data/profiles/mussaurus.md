@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Massopoda]
 summary: Mussaurus patagonicus was a sauropodomorph from the Laguna Colorada Formation of Patagonia, known from eggs, hatchlings, juveniles and adults. The name was coined from tiny juveniles, but adults were much larger.
 image:
   file: Mussaurus patagonikus DSC 2904.jpg
+  credit: "Eva K. · GFDL 1.2"
 sites:
   - name: Laguna Colorada Formation
     region: Santa Cruz, Argentina
@@ -46,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Mussaurus (meaning 'mouse lizard') was a herbivorous sauropodomorph dinosaur that lived during the Early Jurassic (Sinemurian stage, approximately 199–193 million years ago) in what is now Santa Cruz Province, Patagonia, Argentina. Fossils come from the Laguna Colorada / El Tranquilo Formation. Adult individuals could reach roughly 3 metres in length, while the juveniles and hatchlings that were originally discovered were tiny enough to fit in a human hand — giving rise to the misleading name.
+Mussaurus (meaning 'mouse lizard') was a herbivorous sauropodomorph dinosaur that lived during the Early Jurassic in what is now Santa Cruz Province, Patagonia, Argentina. Fossils come from the Laguna Colorada / El Tranquilo Formation. Adult individuals could reach roughly 3 metres in length, while the juveniles and hatchlings that were originally discovered were tiny enough to fit in a human hand — giving rise to the misleading name.
 
 Named by Bonaparte and Vince in 1979 on the basis of juvenile material, Mussaurus became scientifically important when adult specimens were later found, showing the genus is a sauropodiform rather than a prosauropod in the narrow sense. PBDB places it within Sauropodiformes. The discovery of nests and eggs alongside skeletal material has shed light on early sauropodomorph reproductive biology and social behaviour.
 

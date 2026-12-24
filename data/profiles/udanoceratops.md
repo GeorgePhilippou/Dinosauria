@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ceratopsia, Leptoceratopsidae]
 summary: Udanoceratops tschizhovi was a large leptoceratopsid from the Djadokhta-equivalent deposits of Mongolia, founded on a large, incomplete skull with limited postcranial referrals.
 image:
   file: Udanoceratops Skeleton Reconstruction.png
+  credit: "PaleoNeolitic · CC BY 4.0"
 sites:
   - name: Djadochta Formation equivalents
     region: Ömnögovi, Mongolia

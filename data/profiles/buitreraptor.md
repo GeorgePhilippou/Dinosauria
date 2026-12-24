@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Buitreraptor gonzalezorum was a small long-snouted unenlagiine dromaeosaurid from the Cenomanian Candeleros Formation of Patagonia. The holotype is a near-complete skeleton with a skull, and additional individuals clarify much of its postcranial anatomy.
 image:
   file: BuitreraptorROM.JPG
+  credit: "Eduard Solà · CC BY-SA 3.0"
 sites:
   - name: Candeleros Formation / Neuquén Group
     region: Río Negro Province, Argentina

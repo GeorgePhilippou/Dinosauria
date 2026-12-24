@@ -84,7 +84,7 @@ parked:
 
 Ammosaurus major is a historical name for Early Jurassic sauropodomorph material from the Portland Formation of Connecticut. Detailed revision found its type and the other Manchester quarry skeletons to belong to Anchisaurus polyzelus, making Ammosaurus a junior subjective synonym rather than a separate accepted genus.
 
-Ammosaurus major was a basal sauropodomorph dinosaur that lived in what is now the northeastern United States and Canada during the Early Jurassic, approximately 200–199 million years ago. It was about 5 metres long and closely resembled its relative Anchisaurus, sharing a lightly built body plan suited to facultative bipedality. Fossils have been recovered from the McCoy Brook Formation of Nova Scotia and from Connecticut and Massachusetts.
+Ammosaurus major was a basal sauropodomorph dinosaur that lived in what is now the northeastern United States and Canada during the Early Jurassic. It was about 5 metres long and closely resembled its relative Anchisaurus, sharing a lightly built body plan suited to facultative bipedality. Fossils have been recovered from the McCoy Brook Formation of Nova Scotia and from Connecticut and Massachusetts.
 
 Described by Marsh in 1891, Ammosaurus belongs to the family Anchisauridae and is one of the early sauropodomorphs known from North America. Its exact relationship to Anchisaurus has been debated, with some researchers considering the two genera closely allied or even synonymous. It provides evidence that anchisaurid sauropodomorphs were geographically widespread across Laurasia in the earliest Jurassic.
 

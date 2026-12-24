@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Neornithischia]
 summary: "Lesothosaurus diagnosticus was a small bipedal herbivorous ornithischian from the upper Elliot Formation of Lesotho and South Africa. Numerous skulls and partial skeletons provide a strong anatomical record; the larger name Stormbergia is widely regarded as growth-stage variation within Lesothosaurus."
 image:
   file: Lesothosaurus sp skull 3894.jpg
+  credit: "Ghedo · CC BY-SA 4.0"
 sites:
   - name: Upper Elliot Formation
     region: Lesotho / Free State, South Africa

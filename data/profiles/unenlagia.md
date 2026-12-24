@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Dromaeosaurid
 summary: Unenlagia was a Gondwanan dromaeosaurid from the Portezuelo Formation of Argentina, represented by two named species based on incomplete postcranial skeletons.
 image:
   file: Unenlagia.jpg
+  credit: "Jaime A. Headden ( User:Qilong ) · CC BY 3.0"
 sites:
   - name: Portezuelo Formation
     region: Neuquén, Argentina

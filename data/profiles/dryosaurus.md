@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Neornithischia, Ornithopoda, Dryosaur
 summary: Dryosaurus altus was a small bipedal dryosaurid herbivore from the Morrison Formation of western North America. Multiple partial skeletons and growth stages document most of the postcranium, while skull material is less complete and historic species referrals have been revised.
 image:
   file: Dryosaurus NT.jpg
+  credit: "Nobu Tamura · CC BY-SA 4.0"
 sites:
   - name: "Morrison Formation — Dinosaur National Monument"
     region: Utah, USA

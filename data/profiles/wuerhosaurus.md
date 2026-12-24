@@ -24,6 +24,7 @@ related:
 summary: One of the last known stegosaurs, from Early Cretaceous rocks of the Junggar Basin in Xinjiang, China, long after the group's Jurassic heyday.
 image:
   file: Wuerhosaurus.jpg
+  credit: "Pavel Riha = user Pavel.Riha.CB ( e-mail ) · CC BY-SA 3.0"
 specimens:
   - id: IVPP V4006
     label: holotype of W. homheni

@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Marginocephalia, Ceratopsia, Ceratops
 summary: Torosaurus was a very large chasmosaurine ceratopsid from latest Cretaceous North America, diagnosed mainly from skulls with an elongated, fenestrated frill. A prominent hypothesis interprets Torosaurus as the fully mature form of Triceratops, but other analyses and Canadian material support retaining it as a distinct genus. The wiki presents this as an unresolved taxonomic debate.
 image:
   file: Torosaurus BW.jpg
+  credit: "Nobu Tamura · CC BY 3.0"
 sites:
   - name: Hell Creek Formation
     region: Montana, North Dakota, South Dakota, USA

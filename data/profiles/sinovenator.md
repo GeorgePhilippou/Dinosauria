@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Troodontidae]
 summary: Sinovenator changii was a small early troodontid from the Yixian Formation, known from several partial skeletons including skull material.
 image:
   file: Sinovenator-Tianjin Natural History Museum.jpg
+  credit: "Jonathan Chen · CC BY-SA 4.0"
 sites:
   - name: Yixian Formation (Lujiatun beds)
     region: Liaoning Province, China

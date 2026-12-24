@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Thescelosauridae]
 summary: Thescelosaurus was a robust small ornithopod from latest Maastrichtian North America, known from several partial and near-complete skeletons across multiple species.
 image:
   file: BigThescelosaurClean.png
+  credit: "Arv nm · CC BY-SA 4.0"
 sites:
   - name: Hell Creek Formation
     region: Montana / South Dakota / North Dakota, USA
@@ -47,7 +48,7 @@ tier: drafted
 
 ## Overview
 
-Thescelosaurus ('wonderful lizard') was a small to medium-sized ornithopod dinosaur from the very end of the Late Cretaceous of western North America, living approximately 76–66 million years ago right up to the end-Cretaceous mass extinction. Reaching about 3.5 metres in length, it was a bipedal herbivore with a robust build, relatively short arms, and a beak suited for cropping vegetation. Fossils are known from the Hell Creek, Lance, and Frenchman formations of Canada and the United States.
+Thescelosaurus ('wonderful lizard') was a small to medium-sized ornithopod dinosaur from the very end of the Late Cretaceous of western North America, living right up to the end-Cretaceous mass extinction. Reaching about 3.5 metres in length, it was a bipedal herbivore with a robust build, relatively short arms, and a beak suited for cropping vegetation. Fossils are known from the Hell Creek, Lance, and Frenchman formations of Canada and the United States.
 
 Thescelosaurus neglectus was named by Charles W. Gilmore in 1913, and the genus is the namesake of the family Thescelosauridae. It gained considerable public and scientific attention when a specimen nicknamed 'Willo' was reported in 2000 to preserve a fossilised heart — a claim that generated much debate about dinosaur physiology, though most subsequent analyses interpreted the structure as a concretion rather than soft tissue. The genus is noteworthy for surviving until the very last days of the Mesozoic.
 
@@ -70,7 +71,7 @@ Several partial to near-complete skeletons, including skulls, across multiple sp
 
 The richest source of Thescelosaurus material, including the 'Willo' specimen.
 
-Secure records are Hell Creek, Lance and equivalent latest Maastrichtian formations; 76 Ma is too old.
+Secure records are Hell Creek, Lance and equivalent latest Maastrichtian formations.
 
 ## Classification
 

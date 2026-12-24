@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Nanshiungosaurus brevispinus was a derived therizinosaur from the Nanxiong Basin of southern China, based on a skull-less partial axial and pelvic skeleton.
 image:
   file: Nanshiungosaurus.jpg
+  credit: "Jaime A. Headden ( User:Qilong ) · CC BY 3.0"
 sites:
   - name: Nanxiong Formation
     region: Guangdong, China
@@ -43,7 +44,7 @@ tier: drafted
 
 ## Overview
 
-Nanshiungosaurus (meaning 'Nanxiong lizard') was a therizinosaur — a member of the distinctive sickle-clawed, herbivorous theropod clade — that lived during the Late Cretaceous (approximately 84–66 million years ago) in what is now China. Specimens attributed to the genus come from the Zhonggou/Xinminbao group in Gansu Province and the Yuanpu/Nanxiong Formation in Guangdong Province. Estimated length is up to about 5.3 metres. Only vertebral column and pelvic material have been recovered, so skull reconstructions are necessarily speculative.
+Nanshiungosaurus (meaning 'Nanxiong lizard') was a therizinosaur — a member of the distinctive sickle-clawed, herbivorous theropod clade — that lived during the Late Cretaceous in what is now China. Specimens attributed to the genus come from the Zhonggou/Xinminbao group in Gansu Province and the Yuanpu/Nanxiong Formation in Guangdong Province. Estimated length is up to about 5.3 metres. Only vertebral column and pelvic material have been recovered, so skull reconstructions are necessarily speculative.
 
 Named by Dong Zhiming in 1979, Nanshiungosaurus is one of the earliest-named therizinosaurs from China and has been significant for establishing the Asian diversity of this clade. Its classification within Therizinosauridae places it among the most specialised theropod herbivores. The absence of skull material makes precise dietary inferences uncertain, though the broader family is well established as herbivorous based on better-known relatives.
 
@@ -69,7 +70,7 @@ The occurrence of therizinosaurs across both Central Asian and Chinese Late Cret
 
 Maastrichtian red-bed formation that has produced therizinosaur vertebral material assigned to Nanshiungosaurus.
 
-The type species is tied to Maastrichtian deposits of the Nanxiong Basin; the old 84-71 Ma range is too broad.
+The type species is tied to Maastrichtian deposits of the Nanxiong Basin.
 
 ## Open questions
 

@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, "Ceratosauria?"]
 summary: "Deltadromeus agilis was a large, gracile-limbed bipedal theropod from the Kem Kem Group of Morocco. The holotype is a partial skeleton without a skull; its placement has shifted among coelurosaurs, ceratosaurs and noasaurids, so detailed head, diet and life appearance claims are not secure."
 image:
   file: Deltadromeus agilis (2).jpg
+  credit: "Ryan Somma from Occoquan, USA · CC BY 2.0"
 sites:
   - name: Kem Kem Beds
     region: Drâa-Tafilalet, Morocco

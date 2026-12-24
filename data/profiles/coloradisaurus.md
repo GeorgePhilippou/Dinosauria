@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Massospondylidae]
 summary: Coloradisaurus brevis was a massospondylid sauropodomorph from the Los Colorados Formation of Argentina. Its holotype preserves a skull and much of the postcranial skeleton, providing strong evidence for a medium-sized bipedal early sauropodomorph.
 image:
   file: Coloradisaurus skull reconstruction.png
+  credit: "Wikimedia Commons contributor · CC BY-SA 4.0"
 sites:
   - name: Los Colorados Formation / Agua de la Peña Group
     region: La Rioja Province, Argentina

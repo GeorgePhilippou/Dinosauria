@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Neosauropod
 summary: Dicraeosaurus hansemanni was a short-necked, quadrupedal herbivorous dicraeosaurid from the Lower and Middle Dinosaur members of the Tendaguru Formation in Tanzania. Several partial skeletons and skull material make it comparatively informative, but the material is disarticulated and distributed among individuals.
 image:
   file: Dicraeosaurus Berlin.jpg
+  credit: "FunkMonk · CC BY-SA 3.0"
 sites:
   - name: Tendaguru Formation
     region: Lindi, Tanzania
@@ -46,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Dicraeosaurus (meaning 'forked lizard') was a medium-to-large sauropod dinosaur that lived during the Late Jurassic period, approximately 161–143 million years ago, in what is now Tanzania and possibly Zimbabwe. Estimated at up to 20 metres in length, it was a member of Dicraeosauridae, a family of diplodocoid sauropods characterised by bifurcated (forked) neural spines that formed a prominent ridge along the neck and back. Its fossils come primarily from the world-famous Tendaguru Formation.
+Dicraeosaurus (meaning 'forked lizard') was a medium-to-large sauropod dinosaur that lived during the Late Jurassic period, in what is now Tanzania and possibly Zimbabwe. Estimated at up to 20 metres in length, it was a member of Dicraeosauridae, a family of diplodocoid sauropods characterised by bifurcated (forked) neural spines that formed a prominent ridge along the neck and back. Its fossils come primarily from the world-famous Tendaguru Formation.
 
 Dicraeosaurus was described by Werner Janensch in 1914 following large-scale German excavations at Tendaguru in the early twentieth century. As one of the best-known dicraeosaurids, it provides important evidence for understanding the diversity of diplodocoid sauropods on Gondwana. The forked neural spines may have supported a fleshy dorsal crest or served as muscle attachment sites, though the exact function remains debated.
 
@@ -62,7 +63,6 @@ Multiple partial skeletons with skull, vertebral and appendicular material.
 
 - D. hansemanni occurs lower in the Tendaguru succession than D. sattleri and the two species should not be conflated.
 - Skulls, vertebral columns and limb elements document a relatively short neck and bifid neural spines.
-- The old 150-135 Ma range is too young and too broad for the type species.
 
 ## Where it lived
 
@@ -70,7 +70,7 @@ Dicraeosaurus shared the Tendaguru landscape with Brachiosaurus, Giraffatitan, a
 
 Principal fossil site; extensive German expeditions between 1909 and 1913 recovered multiple partial skeletons.
 
-Corrected from an erroneous Late Jurassic-Early Cretaceous range to the Kimmeridgian lower/middle Tendaguru record.
+The age follows the Kimmeridgian lower and middle Tendaguru record.
 
 ## Classification
 

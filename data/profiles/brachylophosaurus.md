@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ornithopoda, Hadrosauridae,
 summary: Brachylophosaurus canadensis was a flat-crested hadrosaurid from the Judith River Formation of Montana and Oldman Formation of Alberta. Numerous skulls and skeletons, including specimens with extensive skin impressions, make its anatomy and growth well documented.
 image:
   file: Brachylophosaurus NT.png
+  credit: "Nobu Tamura · CC BY-SA 4.0"
 sites:
   - name: Judith River Formation
     region: Blaine County, Montana, USA

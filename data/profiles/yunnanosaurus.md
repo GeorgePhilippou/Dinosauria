@@ -26,6 +26,7 @@ related:
 summary: A long-necked early relative of the sauropods from the Lufeng Formation of Yunnan, China, notable for spoon-shaped teeth that wore against each other like those of true sauropods.
 image:
   file: Yunnanosaurus-Tianjin Natural History Museum.jpg
+  credit: "Jonathan Chen · CC BY-SA 4.0"
 specimens:
   - id: Y. huangi type series
     label: holotype and referred skeletons

@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Ceratopsia, Neoceratopsia]
 summary: "Graciliceratops mongoliensis was a small neoceratopsian from the Bayan Shireh Formation of Mongolia. It is based on a fragmentary partial skeleton, probably from an immature individual; the skull is represented only by limited jaw and frill material."
 image:
   file: Graciliceratops Skeleton Reconstruction.jpg
+  credit: "PaleoNeolitic · CC BY-SA 4.0"
 sites:
   - name: Baynshire Formation
     region: Omnogov, Mongolia

@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Megalosauroidea, 
 summary: Piatnitzkysaurus floresi was a medium-sized basal megalosauroid theropod from the Canon Asfalto Formation of Patagonia, represented by two incomplete skeletons and isolated material.
 image:
   file: Piatnitzkysaurus mount japan.jpg
+  credit: "ケラトプスユウタ · CC BY-SA 4.0"
 sites:
   - name: Cañadón Asfalto Formation
     region: Chubut, Argentina
@@ -39,9 +40,9 @@ tier: drafted
 
 ## Overview
 
-Piatnitzkysaurus (meaning 'Piatnitzky's lizard', honouring Argentine geologist Augusto Piatnitzky) was a medium-sized predatory theropod from the Middle Jurassic (Toarcian, approximately 179–177 million years ago) of Chubut Province, Patagonia, Argentina. Fossils come from the Cañadón Asfalto Formation. At about 4–4.5 metres in length it was a moderately sized, lightly built, bipedal carnivore. It is placed within Piatnitzkysauridae.
+Piatnitzkysaurus (meaning 'Piatnitzky's lizard', honouring Argentine geologist Augusto Piatnitzky) was a medium-sized predatory theropod from the Middle Jurassic of Chubut Province, Patagonia, Argentina. Fossils come from the Cañadón Asfalto Formation. At about 4–4.5 metres in length it was a moderately sized, lightly built, bipedal carnivore. It is placed within Piatnitzkysauridae.
 
-Described by Bonaparte in 1979, Piatnitzkysaurus floresi is one of the best-known Middle Jurassic theropods from South America and has been significant for understanding tetanuran theropod evolution and early carnivore diversity in Gondwana. NHM notes it as a 'large theropod' within Megalosauridae (Eustreptospondylinae); PBDB assigns it to Piatnitzkysauridae. The Wikipedia extract confirms it is a tetanuran theropod, moderately large and lightly built.
+Described by Bonaparte in 1979, Piatnitzkysaurus floresi is one of the best-known Middle Jurassic theropods from South America and has been significant for understanding tetanuran theropod evolution and early carnivore diversity in Gondwana. NHM notes it as a 'large theropod' within Megalosauridae (Eustreptospondylinae); PBDB assigns it to Piatnitzkysauridae. It is a tetanuran theropod, moderately large and lightly built.
 
 ## Anatomy & life
 
@@ -63,7 +64,7 @@ Piatnitzkysaurus shared the Cañadón Asfalto Formation ecosystem with the sauro
 
 Middle Jurassic fluvial and lacustrine deposits of Chubut Province, Patagonia, yielding the holotype and referred material of Piatnitzkysaurus.
 
-The Canon Asfalto occurrences are older than the former Late Jurassic label and lie near the Early-Middle Jurassic transition.
+The Canon Asfalto occurrences lie near the Early-Middle Jurassic transition.
 
 ## Classification
 

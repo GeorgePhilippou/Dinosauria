@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Megalosauroidea, 
 summary: Dubreuillosaurus valesdunensis was a megalosaurid theropod from marine-influenced Bathonian deposits in Normandy, France. A single immature individual preserves a partial skull and much of the postcranium, but it is incomplete and was transported before burial.
 image:
   file: Dubreuillosaurus reconstructed skull.png
+  credit: "IJReid · Public domain"
 sites:
   - name: Calcaires de Caen Formation
     region: Basse-Normandie, France

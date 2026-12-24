@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Ornithomimosa
 summary: Harpymimus okladnikovi was an early-diverging ornithomimosaur from the Khuren Dukh Formation of Mongolia. A single partial skeleton includes a skull and lower-jaw teeth, showing an intermediate stage before the fully toothless jaws of later ornithomimids.
 image:
   file: Harpymimus holotype.jpg
+  credit: "★Kumiko★ from Tokyo, Japan · CC BY-SA 2.0"
 sites:
   - name: Khuren Dukh Formation
     region: Dornogov, Mongolia

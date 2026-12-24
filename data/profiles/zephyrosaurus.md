@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Thescelosauridae]
 summary: Zephyrosaurus schaffi was a small ornithopod from the Cloverly Formation of Montana, based on a partial skull and sparse postcranial material.
 image:
   file: Zephyrosaurus in Berlin.jpg
+  credit: "Damien Tournay · CC BY-SA 2.0"
 sites:
   - name: Cloverly Formation
     region: Carbon County, Montana, USA
@@ -41,7 +42,7 @@ tier: drafted
 
 ## Overview
 
-Zephyrosaurus ('west wind lizard') was a small orodromine ornithischian dinosaur from the Early Cretaceous of North America, living approximately 120–110 million years ago during the Aptian–Albian stages. It reached about 1.8 metres in length and was a lightly built, bipedal herbivore. The type and only species, Zephyrosaurus schaffi, is based on a partial skull and postcranial fragments discovered in the Cloverly Formation of Carbon County, Montana.
+Zephyrosaurus ('west wind lizard') was a small orodromine ornithischian dinosaur from the Early Cretaceous of North America. It reached about 1.8 metres in length and was a lightly built, bipedal herbivore. The type and only species, Zephyrosaurus schaffi, is based on a partial skull and postcranial fragments discovered in the Cloverly Formation of Carbon County, Montana.
 
 Named by Hans-Dieter Sues in 1980, Zephyrosaurus is placed within Orodrominae, a group of small to medium ornithischians within or close to the base of Ornithopoda. Its skull material, though fragmentary, shows features comparable to other small ornithopods of the Early Cretaceous, and tentatively referred tracks from Maryland and Virginia suggest a potentially wider range. The genus is named for the Greek god of the west wind, Zephyrus.
 
@@ -66,7 +67,7 @@ Partial skull and fragmentary postcranial bones.
 
 The type locality of Zephyrosaurus schaffi, an Aptian–Albian fluvial formation also known for Deinonychus and Tenontosaurus.
 
-The Cloverly type is Aptian-Albian; the old 120-110 Ma interval is approximate.
+The type specimen comes from the Aptian–Albian Cloverly Formation.
 
 ## Open questions
 

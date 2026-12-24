@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria]
 summary: Sinocalliopteryx gigas was a large compsognathid-like coelurosaur from the Yixian Formation, known from two articulated feathered skeletons with gut contents.
 image:
   file: Holotype of Sinocalliopteryx gigas.png
+  credit: "Lida Xing, Phil R. Bell, W. Scott Persons IV, Shuan Ji, Tetsuto Miyashita, Michael E. Burns, Qiang Ji, Philip J. Currie · CC BY 2.5"
 sites:
   - name: Yixian Formation (Jiufotang equivalent)
     region: Liaoning Province, China

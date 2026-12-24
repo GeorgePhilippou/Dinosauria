@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauroidea]
 summary: Probactrosaurus gobiensis was a non-hadrosaurid hadrosauroid from the Dashuigou Formation of Inner Mongolia, known from multiple partial skeletons including skull and jaws.
 image:
   file: Probactrosaurus at Giga Dinosaur Exhibition 2017.jpg
+  credit: "★Kumiko★ · CC BY-SA 2.0"
 sites:
   - name: Miaogou Formation
     region: Nei Monggol, China

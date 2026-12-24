@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Neosauropod
 summary: Giraffatitan brancai was a high-shouldered brachiosaurid sauropod from the Tendaguru Formation of Tanzania. Several individuals provide skull and skeletal material, but the famous Berlin mount is a composite assembled chiefly from two incomplete skeletons and reconstructed elements.
 image:
   file: Giraffatitan brancai.jpg
+  credit: "Dmitry Bogdanov · Public domain"
 sites:
   - name: Tendaguru Formation
     region: Lindi Region, Tanzania

@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauri
 summary: "Puertasaurus reuili was a giant titanosaur from southern Patagonia, based on only four vertebrae: one cervical, one dorsal and two caudals."
 image:
   file: Puertasaurus Skeletal V2.svg
+  credit: "Slate Weasel · CC0"
 sites:
   - name: Cerro Fortaleza Formation
     region: Santa Cruz, Argentina
@@ -43,7 +44,7 @@ tier: drafted
 
 ## Overview
 
-Puertasaurus was a gigantic titanosaurian sauropod from the Late Cretaceous of Patagonia, Argentina, living approximately 83–72 million years ago (Campanian). Named by Novas, Salgado, Calvo, and Agnolin in 2005, it is known from only four bones—one cervical vertebra, one dorsal vertebra, and two caudal vertebrae—recovered from the Cerro Fortaleza Formation of Santa Cruz Province in 2001. Despite this scant material, the enormous size of the bones suggests it was among the largest dinosaurs ever to have lived, with length estimates often placed at 26–40 metres.
+Puertasaurus was a gigantic titanosaurian sauropod from the Late Cretaceous of Patagonia, Argentina. Named by Novas, Salgado, Calvo, and Agnolin in 2005, it is known from only four bones—one cervical vertebra, one dorsal vertebra, and two caudal vertebrae—recovered from the Cerro Fortaleza Formation of Santa Cruz Province in 2001. Despite this scant material, the enormous size of the bones suggests it was among the largest dinosaurs ever to have lived, with length estimates often placed at 26–40 metres.
 
 Puertasaurus belongs to Titanosauria within the Colossosauria, a clade encompassing the largest known land animals. Its single cervical vertebra is exceptionally wide (about 1.18 m across), suggesting an extremely broad neck. The species name honours fossil hunters Pablo Puerta and Santiago Reuil who discovered and excavated the material. With only one known individual, precise size and ecological reconstructions remain highly speculative.
 

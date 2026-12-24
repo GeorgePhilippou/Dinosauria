@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Eusauropoda
 summary: "Bellusaurus sui was a small-bodied sauropod from the lower Shishugou Formation of Xinjiang, China. A bonebed preserves disarticulated remains of at least a dozen juveniles; adult anatomy and final body size are unknown."
 image:
   file: Bellusaurus-fig1-recon.jpg
+  credit: "Andrew J. Moore, Jinyou Mo, James M. Clark, Xing Xu · CC BY 4.0"
 sites:
   - name: Shishugou Formation
     region: Xinjiang, China
@@ -41,7 +42,7 @@ tier: drafted
 
 ## Overview
 
-Bellusaurus was a small-to-medium sauropod from the Middle to Late Jurassic of China, approximately 162–155 million years ago (Oxfordian), found in the Shishugou Formation of Xinjiang. Its name means 'fine lizard', and it reached an estimated 5 metres in length. Notably, the known specimens represent juvenile or subadult individuals, as indicated by the unfused bone joints in the recovered material.
+Bellusaurus was a small-to-medium sauropod from the Middle to Late Jurassic of China, found in the Shishugou Formation of Xinjiang. Its name means 'fine lizard', and it reached an estimated 5 metres in length. Notably, the known specimens represent juvenile or subadult individuals, as indicated by the unfused bone joints in the recovered material.
 
 Named in 1990 by Dong Zhiming, Bellusaurus is significant because it is represented by at least 17 partial skeletons, likely forming a juvenile assemblage that may reflect herd behaviour or a mass-death event. Its phylogenetic position has been debated; it has been placed within Mamenchisauridae or as a macronarian, though the juvenile nature of the material complicates analysis. The gregarious lifestyle implied by the bone bed is of considerable palaeoecological interest.
 

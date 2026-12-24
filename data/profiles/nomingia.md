@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Oviraptorosauria, Caenagnath
 summary: Nomingia gobiensis was named for a partial oviraptorosaur skeleton from the Nemegt Formation, notable for fused terminal tail vertebrae. A 2021 revision found it most likely to be the same taxon as Elmisaurus rarus.
 image:
   file: Nomingia gobiensis.jpg
+  credit: "Jaime A. Headden ( User:Qilong ) · CC BY 3.0"
 sites:
   - name: Nemegt Formation
     region: Omnogovi, Mongolia
@@ -68,7 +69,7 @@ Single partial postcranial skeleton including a fused terminal tail structure.
 
 Maastrichtian fluvial deposits of the Gobi Desert yielding the partial postcranial holotype of Nomingia.
 
-The specimen is from the Maastrichtian Nemegt Formation, not merely a generic 72-68 Ma range.
+The specimen is from the Maastrichtian Nemegt Formation.
 
 ## Classification
 

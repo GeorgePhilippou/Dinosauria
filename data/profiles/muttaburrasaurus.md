@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Rhabdodontomorpha]
 summary: Muttaburrasaurus langdoni was a large Australian ornithopod known from two partial skeletons and additional bones, including two skulls. Recent analyses place it among early-diverging iguanodontians, often close to Rhabdodontomorpha.
 image:
   file: Muttaburrasaurus NT.jpg
+  credit: "NobuTamura email: palaeocritti · CC BY-SA 3.0"
 sites:
   - name: Mackunda Formation
     region: Queensland, Australia
@@ -64,7 +65,7 @@ The inflated nasal region and unusual shearing teeth distinguish it from other o
 
 Early Cretaceous of eastern Australia, when a shallow inland sea covered much of the continent.
 
-Material comes from upper Albian to Cenomanian units; the old 112-99 Ma span is too broad.
+Material comes from upper Albian to Cenomanian units.
 
 ## Open questions
 

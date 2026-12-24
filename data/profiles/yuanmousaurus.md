@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Eusauropoda
 summary: Yuanmousaurus jiangyiensis was a Chinese eusauropod from the Zhanghe Formation, based on one incomplete postcranial skeleton. Later comparison questioned whether its proposed diagnostic characters are unique.
 image:
   file: Yuanmousaurus Scale.svg
+  credit: "Slate Weasel · Public domain"
 sites:
   - name: Zhanghe Formation
     region: Yunnan, China
@@ -40,13 +41,13 @@ tier: drafted
 
 ## Overview
 
-Yuanmousaurus ('Yuanmou lizard') was a large eusauropod dinosaur from the Middle Jurassic of Yunnan Province, China, living approximately 180–159 million years ago during the Toarcian to Callovian stages. It reached an estimated 17 metres in length, making it one of the largest Middle Jurassic sauropods known from Asia. The type and only species, Yuanmousaurus jiangyiensis, was described from an incomplete skeleton collected near Yuanmou County.
+Yuanmousaurus ('Yuanmou lizard') was a large eusauropod dinosaur from the Middle Jurassic of Yunnan Province, China. It appears to have been a large animal for a Middle Jurassic sauropod. The type and only species, Yuanmousaurus jiangyiensis, was described from an incomplete skeleton collected near Yuanmou County.
 
 Named by Lü and colleagues in 2006, Yuanmousaurus is placed within Eusauropoda, the vast majority of sauropods excluding the most primitive genera. Yunnan Province, where it was found, has long been recognised as a hotspot for Jurassic sauropod diversity, and Yuanmousaurus adds to the record of large Middle Jurassic sauropods from East Asia. Its size suggests that by the Middle Jurassic, Chinese sauropods had already achieved the enormous body dimensions characteristic of the group.
 
 ## Anatomy & life
 
-The available skeleton of Yuanmousaurus, while incomplete, indicates an animal of very large size for a Middle Jurassic taxon, with an estimated length of around 17 metres. Its vertebrae show the typical eusauropod features of well-developed pleurocoels (hollows) and complex articulating surfaces, adaptations for lightening the vertebral column while maintaining structural integrity in very large animals. The limb proportions are consistent with a graviportal quadruped.
+The available skeleton of Yuanmousaurus, while incomplete, indicates an animal of very large size for a Middle Jurassic taxon. Its vertebrae show the typical eusauropod features of well-developed pleurocoels (hollows) and complex articulating surfaces, adaptations for lightening the vertebral column while maintaining structural integrity in very large animals. The limb proportions are consistent with a graviportal quadruped.
 
 Yunnan Province has yielded a succession of sauropodomorphs spanning the Early to Middle Jurassic, including Lufengosaurus, Yimenosaurus, and various eusauropods. Yuanmousaurus fits into the broader pattern of sauropod gigantism developing through the Middle Jurassic in East Asia, a trend that would culminate in the enormous mamenchisaurids such as Mamenchisaurus and Omeisaurus known from the slightly later Upper Shaximiao Formation of Sichuan.
 
@@ -59,7 +60,7 @@ Yuanmousaurus jiangyiensis was described in 2006 by Lü Junchang, Li Tiangui, Ji
 One incomplete postcranial skeleton without skull and with little neck.
 
 - The skull is absent and the neck is very incomplete.
-- The catalogue 17 m length is cleared because the incomplete specimen and uncertain validity do not support that precision.
+- Body length is not estimated here because the specimen is incomplete and the name’s validity uncertain.
 
 ## Where it lived
 

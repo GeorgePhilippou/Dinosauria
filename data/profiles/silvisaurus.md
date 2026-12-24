@@ -24,6 +24,7 @@ related:
 summary: A small nodosaurid ankylosaur from the Dakota Formation of Kansas, known from one partial skeleton with a skull that still carries teeth at the front of the upper jaw.
 image:
   file: Silvisaurus skeleton.jpg
+  credit: "NGPezz · CC BY 4.0"
 specimens:
   - id: KUVP 10296
     label: holotype

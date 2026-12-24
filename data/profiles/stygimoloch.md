@@ -23,6 +23,7 @@ classification:
 summary: Stygimoloch spinifer is a historical name for spiky pachycephalosaur skull material from latest Cretaceous North America. Cranial growth and histology studies support interpreting this morphology as an immature stage of Pachycephalosaurus rather than a separate genus, although whether spinifer represents a distinct species within Pachycephalosaurus remains open.
 image:
   file: Stygimoloch spinifer.jpg
+  credit: "Haplochromis · CC BY-SA 3.0"
 sites:
   - name: Hell Creek Formation
     region: Montana, USA

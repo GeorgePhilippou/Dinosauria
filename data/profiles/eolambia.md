@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Iguanodontia, Hadrosauro
 summary: Eolambia caroljonesa was a large herbivorous hadrosauromorph from the Mussentuchit Member of Utahs Cedar Mountain Formation. Abundant remains from several localities include juveniles and adults, skulls and much of the postcranial skeleton.
 image:
   file: Eolambia.png
+  credit: "Lukas Panzarin and Andrew T. McDonald · CC BY 2.5"
 sites:
   - name: Cedar Mountain / Dakota Formation
     region: Utah, USA
@@ -65,7 +66,7 @@ Abundant cranial and postcranial remains from multiple individuals and growth st
 
 The only confirmed locality, producing multiple specimens of juveniles and adults that document ontogenetic variation in the species.
 
-High-resolution dating places the Mussentuchit record near 99-98 Ma, much narrower than a generic 99-94 Ma interval.
+High-resolution dating places the Mussentuchit record near 99–98 million years ago.
 
 ## Classification
 

@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Ornithomimosa
 summary: "Ornithomimus was an ostrich-like ornithomimid from western North America. The well-known species O. edmontonicus is represented by multiple skeletons, including specimens preserving feather impressions; the type species O. velox is far more fragmentary."
 image:
   file: Ornithomimus TD.png
+  credit: "TotalDino · CC BY-SA 4.0"
 sites:
   - name: Horseshoe Canyon Formation
     region: Alberta, Canada

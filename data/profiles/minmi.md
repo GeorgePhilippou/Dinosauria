@@ -19,6 +19,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria]
 summary: Minmi paravertebra was an Australian ankylosaur based on a partial skeleton from the Bungil Formation of Queensland. The much more complete skeleton formerly called Minmi sp. was renamed Kunbarrasaurus and must not supply Minmi anatomy.
 image:
   file: Minmi paravertebra dinosauria.png
+  credit: "Mariana Ruiz LadyofHats · Public domain"
 sites:
   - name: Bungil Formation
     region: Queensland, Australia
@@ -46,7 +47,7 @@ tier: basic
 
 ## Overview
 
-Minmi paravertebra was a small (~3 m) ankylosaur from the Early Cretaceous Bungil Formation of Queensland, Australia (~119–113 Ma), named for a locality near Roma and for the small extra bone plates (paravertebrae) found alongside the vertebrae — unique among ankylosaurs. It is the most completely known ankylosaur from the Southern Hemisphere.
+Minmi paravertebra was a small (~3 m) ankylosaur from the Early Cretaceous Bungil Formation of Queensland, Australia, named for a locality near Roma and for the small extra bone plates (paravertebrae) found alongside the vertebrae — unique among ankylosaurs. It is the most completely known ankylosaur from the Southern Hemisphere.
 
 A second Minmi specimen found in the Toolebuc Formation preserves extensive skin impressions and even stomach contents — plant fragments confirming its herbivorous diet. As one of the earliest-diverging ankylosaurs from Gondwana, Minmi provides important information about how the group diversified outside of the Northern Hemisphere.
 

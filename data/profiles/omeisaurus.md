@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Eusauropoda
 summary: Omeisaurus is a genus of Chinese eusauropods centred on the Middle Jurassic Shaximiao succession. Several species and many skeletons have been assigned to it, but genus limits and species referrals require modern revision.
 image:
   file: Zigong Dinosaur Museum Omeisaurus tianfuensis (cropped).jpg
+  credit: "Zhangzhugang · CC BY-SA 4.0"
 sites:
   - name: Lower Shaximiao Formation
     region: Sichuan, China
@@ -50,7 +51,7 @@ tier: drafted
 
 ## Overview
 
-Omeisaurus (meaning 'Omei lizard') was a large sauropod dinosaur from the Middle to Late Jurassic (approximately 175–143 million years ago) of Sichuan Province and adjacent regions of China. Fossils are known from the Shaximiao Formation and related deposits of Sichuan, Gansu and Chongqing. Multiple species have been named. Estimates of body length reach about 20 metres. It was a quadrupedal herbivore that moved in gregarious groups.
+Omeisaurus (meaning 'Omei lizard') was a large sauropod dinosaur from the Middle to Late Jurassic of Sichuan Province and adjacent regions of China. Fossils are known from the Shaximiao Formation and related deposits of Sichuan, Gansu and Chongqing. Multiple species have been named. Estimates of body length reach about 20 metres. It was a quadrupedal herbivore that moved in gregarious groups.
 
 Described by Young (C.C. Young) in 1939, Omeisaurus is placed in Mamenchisauridae, a family of East Asian sauropods characterised by very elongated necks. PBDB confirms its family placement as Mamenchisauridae. Omeisaurus is among the most abundant sauropods from the Chinese Jurassic fossil record and has been important for understanding East Asian sauropod diversity, with multiple well-preserved specimens from the Dashanpu quarry site near Zigong, Sichuan.
 

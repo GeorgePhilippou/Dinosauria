@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ceratopsia, Chaoyangsaurida
 summary: Chaoyangsaurus youngi was a small early ceratopsian from the Tuchengzi Formation of Liaoning, China. It is known from a single partial skull with associated postcranial fragments, making detailed body proportions and ecology uncertain.
 image:
   file: Chaoyangsaurus.png
+  credit: "Jaime A. Headden · CC BY 3.0"
 sites:
   - name: Tuchengzi Formation
     region: Liaoning Province, China

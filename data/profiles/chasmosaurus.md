@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ceratopsia, Ceratopsidae, C
 summary: Chasmosaurus was a long-frilled chasmosaurine ceratopsid from the Dinosaur Park Formation of Alberta. Numerous skulls and skeletons, including juveniles and skin impressions, document its anatomy, while species limits and the significance of frill variation remain debated.
 image:
   file: Chasmosaurus BW.jpg
+  credit: "Nobu Tamura · CC BY 3.0"
 sites:
   - name: Dinosaur Park Formation
     region: Alberta, Canada

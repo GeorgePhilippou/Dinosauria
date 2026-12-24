@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Stegosauria, Stegosaurid
 summary: "Yingshanosaurus jichuanensis is a stegosaur from the Upper Shaximiao Formation of Sichuan, China, based on a partial skeleton with an incomplete skull and armour. It is not a nomen nudum: Zhu Songlin published a formal description in 1994, contrary to older English-language summaries. Its validity and exact relationships still need modern revision."
 image:
   file: Yingshanosaurus Skeletal.svg
+  credit: "SlvrHwk · CC BY-SA 4.0"
 sites:
   - name: Upper Shaximiao Formation
     region: Sichuan, China
@@ -42,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Yingshanosaurus ('Mt. Ying lizard') was a stegosaurid dinosaur from the Late Jurassic of Sichuan Province, China, living approximately 159–142 million years ago during the Oxfordian–Tithonian stages. It is notable for possessing unusually large, broad shoulder spines that may have served as display or defensive structures, a feature that distinguishes it from many other stegosaurids. The type species, Yingshanosaurus jichuanensis, was described from the Upper Shaximiao Formation.
+Yingshanosaurus ('Mt. Ying lizard') was a stegosaurid dinosaur from the Late Jurassic of Sichuan Province, China. It is notable for possessing unusually large, broad shoulder spines that may have served as display or defensive structures, a feature that distinguishes it from many other stegosaurids. The type species, Yingshanosaurus jichuanensis, was described from the Upper Shaximiao Formation.
 
 Yingshanosaurus is considered a nomen nudum by some researchers because the original description was published in a Japanese popular dinosaur book in 1992 without the formal scientific rigour required for valid nomenclature under the International Code of Zoological Nomenclature. This ambiguous status means that its scientific validity and placement within Stegosauria are not fully accepted by all workers, though it continues to appear in the literature and databases.
 

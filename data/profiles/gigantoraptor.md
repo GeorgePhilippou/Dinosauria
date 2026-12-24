@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Oviraptorosau
 summary: Gigantoraptor erlianensis was a giant caenagnathid oviraptorosaur from the Iren Dabasu Formation of Inner Mongolia. One partial adult-sized skeleton preserves vertebrae, girdles and limbs but no skull, so its head and feeding apparatus are reconstructed from smaller relatives.
 image:
   file: Gigantoraptor - Baoding.jpg
+  credit: "Jonathan Chen · CC BY 4.0"
 sites:
   - name: Iren Dabasu Formation
     region: Nei Mongol (Inner Mongolia), China
@@ -42,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Gigantoraptor (meaning 'giant thief') was an oviraptorosaur theropod from the Late Cretaceous of Inner Mongolia, China, living approximately 83–72 million years ago during the Campanian. Estimated at around 8 metres in length and 2,000 kilograms, it is by far the largest known oviraptorosaur — roughly 35 times heavier than typical members of the group — and one of the largest feathered (or potentially feathered) dinosaurs known. Its discovery revealed that gigantism evolved in the oviraptorosaur lineage to a degree not previously suspected.
+Gigantoraptor (meaning 'giant thief') was an oviraptorosaur theropod from the Late Cretaceous of Inner Mongolia, China. Estimated at around 8 metres in length and 2,000 kilograms, it is by far the largest known oviraptorosaur — roughly 35 times heavier than typical members of the group — and one of the largest feathered (or potentially feathered) dinosaurs known. Its discovery revealed that gigantism evolved in the oviraptorosaur lineage to a degree not previously suspected.
 
 Gigantoraptor erlianensis was described by Xu Xing and colleagues in 2007 from a single specimen found in the Iren Dabasu Formation near Erlian (Erenhot). The species is named after the formation and the region. Only the lower jaw is known from cranial material, and scientists estimate the animal died at approximately 12 years of age based on bone histology, suggesting it had not yet reached its full adult size. Its discovery compelled a reassessment of size limits within Oviraptorosauria and raised questions about whether very large oviraptorosaurs might have had different diets from their smaller relatives.
 

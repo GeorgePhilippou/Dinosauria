@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Ornithomimosa
 summary: Deinocheirus mirificus was a giant, toothless, bipedal deinocheirid from the Nemegt Formation of Mongolia. Two later partial skeletons, together with the arm-dominated holotype, reveal a deep-bodied animal with a long duck-like snout, tall neural spines and broad feet.
 image:
   file: Deinocheirus mount.jpg
+  credit: "ケラトプスユウタ · CC BY-SA 4.0"
 sites:
   - name: Nemegt Formation
     region: Ömnögovi Province, southern Mongolia

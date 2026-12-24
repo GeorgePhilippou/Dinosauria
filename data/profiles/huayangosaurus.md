@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Stegosauria, Huayangosau
 summary: Huayangosaurus taibaii was an early stegosaur from the Lower Shaximiao Formation of Sichuan, China. Several partial skeletons, including skulls and armour, document a small-bodied quadrupedal herbivore, but no one specimen preserves every part of the animal.
 image:
   file: Huayangosaurus taibaii 20050707 07.jpg
+  credit: "giloun;  originally Giloun at en.wikipedia · CC BY-SA 3.0"
 sites:
   - name: Lower Shaximiao Formation
     region: Sichuan, China
@@ -49,7 +50,7 @@ Huayangosaurus is one of the most primitive stegosaurs known and pre-dates Stego
 
 Huayangosaurus retains premaxillary teeth, a feature lost in all later stegosaurs. Its forelimbs are relatively longer and more robust compared to the more gracile forelimbs of derived stegosaurs. The arrangement of plates and spines differs from Stegosaurus, with both spines and plates present rather than predominantly plates. These primitive features make it the most basal well-known stegosaur.
 
-As the most primitive well-preserved stegosaur, Huayangosaurus is a critical reference point for understanding the evolutionary history of Stegosauria. Its Middle Jurassic age and Chinese provenance support Asia as the geographic origin of stegosaurs. The Wikipedia entry notes it predates Stegosaurus by some 20 million years, providing important temporal and morphological context for the group's evolution.
+As the most primitive well-preserved stegosaur, Huayangosaurus is a critical reference point for understanding the evolutionary history of Stegosauria. Its Middle Jurassic age and Chinese provenance support Asia as the geographic origin of stegosaurs.
 
 ## Fossil record
 

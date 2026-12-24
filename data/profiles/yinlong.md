@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ceratopsia]
 summary: Yinlong downsi was an early ceratopsian from the Shishugou Formation of Xinjiang, known from multiple skeletons including skulls.
 image:
   file: "昌吉恐龙馆 当氏隐龙（Yinlong downsi）.jpg"
+  credit: "HaziiDozen · CC BY-SA 4.0"
 sites:
   - name: Shishugou Formation
     region: Xinjiang, China
@@ -40,13 +41,13 @@ tier: drafted
 
 ## Overview
 
-Yinlong ('hidden dragon') was a small, basal ceratopsian dinosaur from the Middle to Late Jurassic of Xinjiang, China, living approximately 159–154 million years ago during the Oxfordian stage. Reaching about 1.2 metres in length, it was a bipedal or semi-quadrupedal herbivore with a relatively large head compared to its body. The type and only species, Yinlong downsi, was described in 2006 from the Shishugou Formation of Xinjiang and is recognised as the earliest known unambiguous ceratopsian dinosaur.
+Yinlong ('hidden dragon') was a small, basal ceratopsian dinosaur from the Middle to Late Jurassic of Xinjiang, China. Reaching about 1.2 metres in length, it was a bipedal or semi-quadrupedal herbivore with a relatively large head compared to its body. The type and only species, Yinlong downsi, was described in 2006 from the Shishugou Formation of Xinjiang and is recognised as the earliest known unambiguous ceratopsian dinosaur.
 
 Named by Xu Xing, Forster, Clark, and Mo in 2006, Yinlong is scientifically extraordinary because it documents the origin of Ceratopsia at a time and place previously unknown to yield this group. Its anatomy shows a mosaic of features linking ceratopsians, pachycephalosaurs, and heterodontosaurids, and it is placed at or near the base of the ceratopsian family tree, making it crucial for understanding the origins of one of the most spectacularly diverse dinosaur groups of the Cretaceous.
 
 ## Anatomy & life
 
-At approximately 159–154 million years old, Yinlong is the earliest well-documented ceratopsian dinosaur, pushing back the origins of the group into the Late Jurassic. Prior to its discovery, the ceratopsian record was largely Cretaceous. Its existence implies that the Marginocephalia — the group uniting ceratopsians and pachycephalosaurs — had already diverged from other ornithischians by the Jurassic, consistent with molecular-clock estimates but previously lacking fossil evidence.
+Yinlong is the earliest well-documented ceratopsian dinosaur, pushing back the origins of the group into the Late Jurassic. Prior to its discovery, the ceratopsian record was largely Cretaceous. Its existence implies that the Marginocephalia — the group uniting ceratopsians and pachycephalosaurs — had already diverged from other ornithischians by the Jurassic, consistent with molecular-clock estimates but previously lacking fossil evidence.
 
 Yinlong combines features seen in ceratopsians (a rostral bone forming the tip of the upper beak, key ceratopsian synapomorphies) with characters reminiscent of pachycephalosaurs (thickened skull roof) and heterodontosaurids (fang-like teeth in the lower jaw). This mosaic anatomy confirms the phylogenetic hypothesis that Marginocephalia is sister to Ornithopoda within Neornithischia and helps illuminate the ancestral body plan of the ceratopsian lineage.
 
@@ -65,7 +66,7 @@ Several partial to articulated skeletons with skulls.
 
 The Oxfordian-age formation from which Yinlong downsi was recovered, also yielding the giant theropod Guanlong wucaii.
 
-The upper Shishugou type horizon is Oxfordian near 160 Ma, making the old Mid Jurassic label incorrect.
+The upper Shishugou type horizon is Oxfordian near 160 Ma.
 
 ## Open questions
 

@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Eusauropoda
 summary: "Lapparentosaurus madagascariensis was an early eusauropod from the Isalo III deposits of Madagascar. It is known from disarticulated postcranial material from several mostly immature individuals; no diagnostic skull and no complete skeleton are known."
 image:
   file: Lapparentosaurus femur.png
+  credit: "Miky Lova Tantely Raveloson, Neil D. L. Clark and Armand H. Rasoamiaramana · CC BY 4.0"
 sites:
   - name: Isalo III beds (Bathonian)
     region: Mahajanga Basin, Madagascar

@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Nodosaurid
 summary: Polacanthus foxii was an armoured dinosaur from the Wessex Formation of the Isle of Wight, based on an incomplete, disarticulated postcranial skeleton with extensive armour but no skull.
 image:
   file: Polacanthus foxii.jpg
+  credit: "FunkMonk; hip armour drawing by Franz Nopcsa · CC BY-SA 3.0"
 sites:
   - name: Wessex Formation
     region: Isle of Wight, England, UK

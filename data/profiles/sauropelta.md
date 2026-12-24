@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Nodosaurid
 summary: Sauropelta edwardsorum was a nodosaurid from the Cloverly Formation of Wyoming and Montana, represented by a partial skeleton and additional specimens with extensive armour.
 image:
   file: Sauropelta reconstruction.png
+  credit: "Emily Willoughby · CC BY-SA 3.0"
 sites:
   - name: Cloverly Formation
     region: Montana and Wyoming, USA
@@ -36,7 +37,7 @@ tier: basic
 
 ## Overview
 
-Sauropelta edwardsorum was a large nodosaurid ankylosaur from the Early Cretaceous Cloverly Formation of Montana and Wyoming (~108–110 Ma), reaching about five metres and protected by rows of keeled bony scutes and large spines projecting from the sides of the neck and shoulders. Unlike ankylosaurids, nodosaurids like Sauropelta lacked a tail club and relied entirely on passive armour for protection.
+Sauropelta edwardsorum was a large nodosaurid ankylosaur from the Early Cretaceous Cloverly Formation of Montana and Wyoming, reaching about five metres and protected by rows of keeled bony scutes and large spines projecting from the sides of the neck and shoulders. Unlike ankylosaurids, nodosaurids like Sauropelta lacked a tail club and relied entirely on passive armour for protection.
 
 Sauropelta is among the most completely known nodosaurids, allowing detailed reconstruction of its armour arrangement. The prominent lateral neck spines — projecting outward from the sides of the neck — would have been hazardous for any predator attempting to bite the neck from the side, the most vulnerable region for a heavily armoured quadruped.
 
@@ -61,7 +62,7 @@ Armour plates and long shoulder spines define this nodosaurid ankylosaur.
 
 Early Cretaceous North American terrestrial deposits.
 
-The Cloverly sample is Aptian-Albian and not a genus lifespan to 100 Ma.
+The Cloverly sample is Aptian-Albian.
 
 ## Open questions
 

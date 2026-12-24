@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Pachycephalosauria, Pachycephalosauri
 summary: Stegoceras validum was a small pachycephalosaurid from the Belly River Group, known from many domes, skulls and partial skeletons.
 image:
   file: Royal Tyrrell Museum Stegoceras.jpg
+  credit: "Cherrysweetdeal · CC BY 2.0"
 sites:
   - name: Dinosaur Park Formation
     region: Alberta, Canada

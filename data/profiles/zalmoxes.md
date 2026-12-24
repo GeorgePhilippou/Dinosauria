@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Rhabdodontidae]
 summary: Zalmoxes was a rhabdodontid from Romania represented by two named species and many disarticulated skull and postcranial bones.
 image:
   file: Zalmoxes robustus dentary.jpg
+  credit: "Ł. Czepiński & D. Madzia · CC BY 4.0"
 sites:
   - name: Sânpetru Formation
     region: Hunedoara, Romania
@@ -70,7 +71,7 @@ Many disarticulated cranial and postcranial elements across two species.
 
 The primary Maastrichtian deposit of the Hateg Basin from which most Zalmoxes material has been recovered.
 
-Both species are Maastrichtian Hateg Basin; the single 69 Ma date is overprecise.
+Both species are Maastrichtian Hateg Basin.
 
 ## Classification
 

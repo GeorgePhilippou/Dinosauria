@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Neornithischia]
 summary: Othnielia rex is a historical Morrison Formation name founded on a nondiagnostic isolated femur. It is a nomen dubium, and the type cannot be linked securely to the more complete small-bodied Morrison ornithischian skeletons once referred to Othnielia.
 image:
   file: Nanosaurus skeleton in Copenhagen.jpg
+  credit: "FunkMonk · CC BY-SA 3.0"
 sites:
   - name: Morrison Formation
     region: Wyoming, USA
@@ -45,7 +46,7 @@ tier: drafted
 
 ## Overview
 
-Othnielia was a small ornithischian dinosaur from the Late Jurassic (Kimmeridgian-Tithonian, approximately 155–143 million years ago) of the Morrison Formation in Wyoming and Colorado, USA. The type species is Othnielia rex, and at around 1.4 metres in length it was a lightly built, bipedal herbivore. It was described by Peter Galton in 1977, honouring the palaeontologist Othniel Charles Marsh.
+Othnielia was a small ornithischian dinosaur from the Late Jurassic (Kimmeridgian-Tithonian) of the Morrison Formation in Wyoming and Colorado, USA. The type species is Othnielia rex, and at around 1.4 metres in length it was a lightly built, bipedal herbivore. It was described by Peter Galton in 1977, honouring the palaeontologist Othniel Charles Marsh.
 
 Othnielia has a complicated taxonomic history and its validity as a distinct genus is uncertain: the NHM notes that 'scientists no longer consider this a valid dinosaur', reflecting ongoing debate about whether the material is diagnosable. PBDB places it within Ornithopoda without a family assignment. Much of the material that was formerly attributed to Othnielia has been reassigned to Othnielosaurus or considered undiagnosable, making this one of the more problematic ornithopod taxa from the Morrison Formation.
 
@@ -69,7 +70,7 @@ Nondiagnostic isolated femur; historically referred skeletons cannot be attached
 
 Late Jurassic semi-arid floodplain deposits of Wyoming where material attributed to Othnielia has been collected.
 
-The historical material is Late Jurassic Morrison Formation; the former range extended too young.
+The historical material is Late Jurassic Morrison Formation.
 
 ## Classification
 

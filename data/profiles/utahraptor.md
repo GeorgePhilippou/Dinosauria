@@ -48,7 +48,7 @@ sites:
     region: Grand County, Utah, USA
     lat: 38.9
     lon: -109.7
-    note: Early Cretaceous (Barremian) continental deposits with the Utahraptor type specimen and isolated material.
+    note: Early Cretaceous continental deposits with the Utahraptor type specimen and isolated material.
   - name: "Cedar Mountain Formation — Doelling's Bowl"
     region: Emery County, Utah, USA
     lat: 38.8
@@ -81,7 +81,7 @@ parked:
 
 Utahraptor ostrommaysorum was a giant dromaeosaurid from the Yellow Cat Member of the Cedar Mountain Formation, known from several incomplete individuals and a difficult multi-individual block.
 
-Utahraptor ostrommaysorum was the largest dromaeosaurid theropod known, reaching 5–7 metres and weighing an estimated 300–500 kg. From the early Early Cretaceous Cedar Mountain Formation of Utah (~126 Ma), its discovery in 1991 — announced just as Jurassic Park was in production — provided real-world justification for the large "Velociraptors" depicted in the film.
+Utahraptor ostrommaysorum was the largest dromaeosaurid theropod known, reaching 5–7 metres and weighing an estimated 300–500 kg. From the early Early Cretaceous Cedar Mountain Formation of Utah (about 135 million years old), its discovery in 1991 — announced just as Jurassic Park was in production — provided real-world justification for the large "Velociraptors" depicted in the film.
 
 A remarkable Utahraptor bonebed in the Doelling's Bowl area of Utah preserves multiple individuals, including young, trapped in a quicksand-like deposit together. Whether this represents pack behaviour — the animals dying while hunting together — or independent individuals drawn to a prey carcass and individually becoming mired is debated, but the multi-individual deposit is one of the most significant large theropod bonebeds from the Early Cretaceous.
 
@@ -114,7 +114,7 @@ Most of what is written about the shape of Utahraptor comes from scaling these p
 The enormous sickle claw and dromaeosaurid proportions at large size directly support its identity as the largest known dromaeosaurid.
 
 - Large sickle claws and robust limb elements are directly known.
-- New dating places the Stikes Quarry near 135.1 Ma, in the Valanginian rather than the Barremian; the 280 kg point mass is cleared as too precise.
+- New dating places the Stikes Quarry near 135.1 Ma, in the Valanginian rather than the Barremian.
 
 ## Where it lived
 

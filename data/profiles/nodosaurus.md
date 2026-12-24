@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Nodosaurid
 summary: Nodosaurus textilis is an early named nodosaurid ankylosaur from the Frontier Formation of Wyoming, based on a partial postcranial skeleton with armour but no skull.
 image:
   file: The American journal of science (1921) (17529968373).jpg
+  credit: "Internet Archive Book Images · No restrictions"
 sites:
   - name: Frontier Formation
     region: Wyoming, USA
@@ -53,7 +54,7 @@ Described by Othniel Charles Marsh in 1889, Nodosaurus is the type genus of Nodo
 
 Nodosaurids are distinguished from ankylosaurids by lacking a bony tail club and by often possessing prominent shoulder spines. The patterned nodular osteoderms of Nodosaurus, from which the genus takes its name, were arranged in rows across the back and flanks, providing passive defence against the large theropods that shared its Cenomanian ecosystem.
 
-The Frontier Formation in which Nodosaurus was found represents marginal marine and coastal plain environments in the Western Interior Seaway region. Nodosaurus was among the herbivorous dinosaurs of this Cenomanian landscape, which also hosted early hadrosaurs and various sauropods, alongside large marine reptiles offshore.
+The type specimen comes from Cenomanian rocks of the Frontier Formation. Nodosaurus was among the herbivorous dinosaurs of this Cenomanian landscape, which also hosted early hadrosaurs and various sauropods, alongside large marine reptiles offshore.
 
 ## Fossil record
 

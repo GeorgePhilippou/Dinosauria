@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Pyroraptor olympius was a small dromaeosaurid from Provence, France, based on a handful of disarticulated bones including a curved second-toe claw, teeth and limb elements.
 image:
   file: PyroScaleSilhouetWiki.png
+  credit: "Mette Aumala · CC BY-SA 4.0"
 sites:
   - name: La Posa / Tremp Formation
     region: Cataluña, Spain
@@ -48,7 +49,7 @@ tier: drafted
 
 ## Overview
 
-Pyroraptor (meaning 'fire thief') was a small dromaeosaurid theropod from the Late Cretaceous of southern France and Spain, living approximately 84–66 million years ago. Named by Allain and Taquet in 2000, its discovery was precipitated by a forest fire in Provence that exposed the fossiliferous rocks. Only a handful of bones and teeth are known—including a distinctive large sickle-shaped pedal claw, arm and foot elements—making size estimates uncertain but probably comparable to Velociraptor.
+Pyroraptor (meaning 'fire thief') was a small dromaeosaurid theropod from the Late Cretaceous of southern France and Spain. Named by Allain and Taquet in 2000, its discovery was precipitated by a forest fire in Provence that exposed the fossiliferous rocks. Only a handful of bones and teeth are known—including a distinctive large sickle-shaped pedal claw, arm and foot elements—making size estimates uncertain but probably comparable to Velociraptor.
 
 Pyroraptor is classified within Dromaeosauridae and represents one of the very few dromaeosaurids known from Late Cretaceous Europe, where the group was rare. Its fragmentary nature means many of its anatomical details and its exact relationships within Dromaeosauridae cannot be determined with confidence. It is thought to have been a fleet-footed predator but gained wider cultural recognition through a fictionalised swimming depiction in the 2022 film Jurassic World: Dominion.
 

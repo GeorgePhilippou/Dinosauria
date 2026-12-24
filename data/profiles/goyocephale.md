@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Pachycephalosauria, Pachycephalosauri
 summary: Goyocephale lattimorei was a flat-headed pachycephalosaurid from the Baruungoyot Formation of Mongolia. One partial skull and associated incomplete skeleton preserve much of the jaw, skull roof, vertebral column and limbs, but the specimen is not complete.
 image:
   file: Goyocephalebcn1.JPG
+  credit: "Eduard Solà · CC BY-SA 3.0"
 sites:
   - name: Mongolian Late Cretaceous deposits
     region: Omnogov, Mongolia

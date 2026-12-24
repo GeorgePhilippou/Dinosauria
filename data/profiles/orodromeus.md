@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Thescelosauridae]
 summary: Orodromeus makelai was a small thescelosaurid ornithopod from the Two Medicine Formation of Montana, known from skulls and partial skeletons of several growth stages.
 image:
   file: Orodromeus (pencil 2013).png
+  credit: "Tomopteryx · CC BY-SA 3.0"
 sites:
   - name: Two Medicine Formation
     region: Montana, USA

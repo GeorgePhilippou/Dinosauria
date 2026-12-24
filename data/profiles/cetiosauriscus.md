@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Eusauropoda
 summary: "Cetiosauriscus stewarti was a sauropod from the Callovian Oxford Clay Formation of England. Its only confident skeleton preserves the rear trunk, pelvis, much of the tail and limbs but no skull or neck; its exact relationships remain unresolved."
 image:
   file: Cetiosauriscus composite.jpg
+  credit: "Unknown (photographs taken in BMNH), collage by J.J. Liston · Public domain"
 sites:
   - name: Oxford Clay Formation / Ancholme Group
     region: England, UK

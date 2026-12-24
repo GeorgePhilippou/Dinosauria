@@ -113,7 +113,7 @@ Long jaws, conical teeth and large claw support spinosaurid fish-eating adaptati
 
 Early Cretaceous African river and floodplain settings.
 
-The Elrhaz Formation is generally correlated to about 115-112 Ma around the Aptian-Albian transition; a 125 Ma lower bound is too old.
+The Elrhaz Formation is generally correlated to about 115-112 Ma around the Aptian-Albian transition.
 
 ## Classification
 

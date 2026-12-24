@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Pachycephalosauria, Pachycephalosauri
 summary: "Homalocephale calathocercos was a flat-headed pachycephalosaurid from the Nemegt Formation of Mongolia. It is based on one incomplete, probably immature skeleton with a partial skull; its distinctness from Prenocephale has been questioned but is not conclusively rejected."
 image:
   file: Homalocephale lateral.jpg
+  credit: "J. Spencer · CC BY 4.0"
 sites:
   - name: Nemegt Formation
     region: Omnogov, Mongolia

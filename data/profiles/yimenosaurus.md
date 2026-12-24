@@ -15,8 +15,6 @@ specialist_review: pending
 fossil_record_note: "Reported abundance does not substitute for a modern illustrated specimen-by-specimen redescription; maturity, exact size and numerical age remain uncertain."
 classification: [Dinosauria, Saurischia, Sauropodomorpha, Massopoda]
 summary: Yimenosaurus youngi was a basal sauropodomorph from the Fengjiahe Formation of Yunnan, reported from more than ten partial skeletons including substantial cranial material.
-image:
-  file: "玉溪市博物館-侏羅紀早期-易門縣十街鄉腳家店-易門龍 Yimenosaurus 1.jpg"
 sites:
   - name: Fengjiahe Formation
     region: Yunnan, China
@@ -42,7 +40,7 @@ tier: drafted
 
 ## Overview
 
-Yimenosaurus ('Yimen lizard') was a large sauropodomorph dinosaur from the Early Jurassic of Yunnan Province, China, living approximately 195–190 million years ago during the Toarcian stage. It reached about 9 metres in length, making it one of the largest sauropodomorphs of its time in Asia, and is known from approximately 10 partial skeletons and at least one skull collected near Yimen County. The type species, Yimenosaurus youngi, was named in 1990 in honour of the eminent Chinese palaeontologist C.C. Young.
+Yimenosaurus ('Yimen lizard') was a large sauropodomorph dinosaur from the Early Jurassic of Yunnan Province, China. It reached about 9 metres in length, making it one of the largest sauropodomorphs of its time in Asia, and is known from approximately 10 partial skeletons and at least one skull collected near Yimen County. The type species, Yimenosaurus youngi, was named in 1990 in honour of the eminent Chinese palaeontologist C.C. Young.
 
 Yimenosaurus is placed within basal Sauropodomorpha (informally 'prosauropods'), though it occupies a relatively advanced position closer to true sauropods than many earlier members of the group. Its relatively complete material makes it one of the better-known Early Jurassic sauropodomorphs from China and provides valuable data on the morphological transition between prosauropods and true sauropods in Asia during the Jurassic.
 

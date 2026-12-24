@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Ceratopsia, Ceratopsidae, Chasmosauri
 summary: Nedoceratops hatcheri is founded on a single chasmosaurine skull from the Lance Formation of Wyoming. Its lack of a nasal horn and small frill openings have produced an unresolved debate over whether it is distinct or an unusual Triceratops.
 image:
   file: Nedoceratops.png
+  credit: "Andrew A. Farke · CC BY 2.5"
 sites:
   - name: Lance Formation
     region: Wyoming, USA

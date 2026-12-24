@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora]
 summary: Scutellosaurus lawleri was a small, lightly built early thyreophoran from the Kayenta Formation of Arizona, known from many partial skeletons and hundreds of small osteoderms.
 image:
   file: Scutellosaurus display.png
+  credit: "A Cynical Idealist · CC BY 4.0"
 sites:
   - name: Kayenta Formation
     region: Arizona, USA

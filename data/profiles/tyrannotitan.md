@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Carcharodontosaur
 summary: Tyrannotitan chubutensis was a giant carcharodontosaurid from the Cerro Barcino Formation of Patagonia, known from two incomplete individuals with cranial and postcranial material.
 image:
   file: Tyrannotitan in Queensland Museum.jpg
+  credit: "Luke McKernan · CC BY-SA 2.0"
 sites:
   - name: Cerro Barcino Formation
     region: Chubut, Argentina
@@ -60,13 +61,13 @@ Tyrannotitan chubutensis was described in 2005 by Fernando Novas, Silvina de Val
 Two incomplete individuals with skull, vertebral, girdle and limb elements.
 
 - The holotype and paratype together document much of the axial and appendicular skeleton but no complete individual.
-- The catalogue seven-tonne mass is cleared because published estimates depend on scaling incomplete specimens.
+- Body mass is not given here because published estimates depend on scaling incomplete specimens.
 
 ## Where it lived
 
 The formation from which Tyrannotitan chubutensis was recovered in Patagonian Argentina.
 
-Published descriptions have called the Cerro Castaño Member Aptian or Albian; the single 101 Ma catalogue date is therefore overprecise.
+Published descriptions have called the Cerro Castaño Member Aptian or Albian; it has no single precise date.
 
 ## Classification
 

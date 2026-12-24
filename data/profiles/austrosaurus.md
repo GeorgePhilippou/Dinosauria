@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Neosauropod
 summary: "Austrosaurus mckillopi was a somphospondylan sauropod from the upper Albian Allaru Mudstone of Queensland, Australia. The type is a short series of vertebrae with ribs; many later referrals cannot be assumed to belong to it."
 image:
   file: Austrosaurus vertebrae.jpg
+  credit: "Stephen F. Poropat, Phil R. Bell, Lachlan J. Hart, Steven W. Salisbury, & Benjamin P. Kear · CC BY-SA 4.0"
 sites:
   - name: Allaru Mudstone (Rolling Downs Group)
     region: Queensland, Australia

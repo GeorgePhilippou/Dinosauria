@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Spinosauridae, Sp
 summary: "Irritator challengeri was a spinosaurid theropod from the Romualdo Formation of northeastern Brazil. It is known principally from one nearly complete but artificially altered skull; no associated postcranial skeleton is known, so body shape and locomotion must be inferred from other spinosaurs."
 image:
   file: Irritator challengeri mount 01.jpg
+  credit: "Kabacchi · CC BY 2.0"
 sites:
   - name: "Santana Formation — Romualdo Member"
     region: Ceará, Brazil

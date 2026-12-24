@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Neosauropod
 summary: "Chubutisaurus insignis was a large somphospondylan sauropod from the Cerro Barcino Formation of Patagonia. Its quarry produced a fragmentary postcranial skeleton including vertebrae and limb bones but no skull; older, very narrow age claims are not secure."
 image:
   file: Chubutisaurus insignis.jpg
+  credit: "Ghedoghedo · CC BY-SA 4.0"
 sites:
   - name: Cerro Barcino Formation / Chubut Group
     region: Chubut Province, Argentina
@@ -46,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Chubutisaurus was a very large titanosauriform sauropod from the Early to mid-Cretaceous of Argentina, approximately 120–110 million years ago (Aptian to Albian), found in the Cerro Barcino Formation of Chubut Province. Size estimates range from about 18 metres (Paul, 2010) to 23 metres (Holtz, 2012), placing it among the larger sauropods of the Early Cretaceous. Its name means 'Chubut Province lizard', reflecting the Patagonian province where it was discovered.
+Chubutisaurus was a very large titanosauriform sauropod from the Early to mid-Cretaceous of Argentina, found in the Cerro Barcino Formation of Chubut Province. Size estimates range from about 18 metres (Paul, 2010) to 23 metres (Holtz, 2012), placing it among the larger sauropods of the Early Cretaceous. Its name means 'Chubut Province lizard', reflecting the Patagonian province where it was discovered.
 
 Described by del Corro in 1974 and formally published in 1975, Chubutisaurus insignis is placed within Somphospondyli (the clade of titanosauriforms that includes titanosaurs and closely related groups). It had a more robust radius than its relative Venenosaurus, suggesting postcranial differences among titanosauriforms. As an Early Cretaceous Gondwanan titanosauriform, it contributes to understanding the early evolution of the lineage that would later include the largest terrestrial animals known.
 

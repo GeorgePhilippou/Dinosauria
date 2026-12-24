@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Neotheropoda, Coelophysoidea
 summary: Segisaurus halli was a small coelophysoid theropod from the Kayenta Formation of Arizona, based on one incomplete, poorly preserved skeleton without a skull.
 image:
   file: Segisaurus halli.jpg
+  credit: "Camp, C. L. · Public domain"
 sites:
   - name: Navajo Formation (Segi Canyon locality)
     region: Apache County, Arizona, USA
@@ -65,7 +66,7 @@ The Navajo Formation was deposited in a vast erg (sand-sea) environment during t
 
 The holotype partial skeleton was recovered from early Jurassic aeolian sandstones of the Navajo Formation in Tsegi Canyon.
 
-The Kayenta Formation makes the old Mid Jurassic label incorrect.
+The Kayenta Formation places it in the Early Jurassic.
 
 ## Open questions
 

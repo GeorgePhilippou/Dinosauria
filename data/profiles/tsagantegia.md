@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Ankylosaur
 summary: Tsagantegia longicranialis was an ankylosaurid from the Bayan Shireh Formation, based almost entirely on one complete skull.
 image:
   file: Tsagantegia Skull.png
+  credit: "PaleoNeolitic · CC BY-SA 4.0"
 sites:
   - name: Bayan Shireh Formation (Tsagan Teg)
     region: Ömnögovi, Mongolia

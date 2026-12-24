@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauridae, Lambeosau
 summary: Tsintaosaurus spinorhinus was a lambeosaurine hadrosaurid from the Wangshi Group of Shandong, known from multiple skull and skeletal specimens.
 image:
   file: Tsintaosaurus2.jpg
+  credit: "Leví Bernardo Martínez · CC BY-SA 3.0"
 sites:
   - name: Wangshi Formation
     region: Shandong Province, China

@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Ceratopsia, Neoceratopsia, Ceratopsid
 summary: Einiosaurus procurvicornis was a centrosaurine ceratopsid from the upper Two Medicine Formation of Montana. Two large bonebeds preserve skull and postcranial material from many individuals and growth stages, documenting a forward-curving nasal horn and a distinctive frill.
 image:
   file: Einiosaurus BW.jpg
+  credit: "Nobu Tamura · CC BY 3.0"
 sites:
   - name: Two Medicine Formation
     region: Pondera County, Montana, USA

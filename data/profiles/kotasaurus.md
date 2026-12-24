@@ -23,6 +23,7 @@ related:
 summary: One of the earliest sauropods, known from a bonebed of at least a dozen individuals in the Kota Formation of central India; the body is well sampled but the head is almost unknown.
 image:
   file: 160-million-year-old mounted dinosaur skeleton.jpg
+  credit: "Adbh266 · CC BY-SA 4.0"
 specimens:
   - id: 21/SR/PAL
     label: holotype

@@ -10,6 +10,8 @@ on:
   push:
     paths:
       - 'data/genera/**'
+      - 'data/profiles/**'
+      - 'tools/check-profiles.py'
       - 'tools/build-genera-index.mjs'
       - 'tools/validate-genera.mjs'
   workflow_dispatch:

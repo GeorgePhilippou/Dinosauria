@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae]
 summary: Becklespinax altispinax is a historical name based on three tall-spined dorsal vertebrae from the Hastings Beds Group of England. The bones are too limited for a secure genus-level diagnosis or full-body reconstruction, and modern reviews generally regard the name as dubious.
 image:
   file: Becklespinax.jpg
+  credit: "Joseph Dinkel · Public domain"
 sites:
   - name: Hastings Beds / Wealden
     region: East Sussex, England, UK

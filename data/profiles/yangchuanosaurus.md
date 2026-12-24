@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Allosauroidea, Me
 summary: Yangchuanosaurus was a metriacanthosaurid from the Upper Shaximiao Formation, represented by substantial skulls and partial skeletons assigned to Y. shangyouensis and the possibly synonymous Y. magnus.
 image:
   file: Yangchuanosaurus.jpg
+  credit: "Ryanz720 · Public domain"
 sites:
   - name: Shangshaximiao Formation
     region: Chongqing Municipality, China

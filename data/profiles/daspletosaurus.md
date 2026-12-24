@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Tyrannosauroi
 summary: Daspletosaurus was a large tyrannosaurine predator from Campanian rocks of western North America. D. torosus is known from multiple skulls and partial skeletons, while newer named species and proposed anagenetic succession remain actively debated.
 image:
   file: Daspletosaurus torosus.jpg
+  credit: "WehaveaTrex · CC BY-SA 4.0"
 sites:
   - name: Dinosaur Park Formation
     region: Alberta, Canada

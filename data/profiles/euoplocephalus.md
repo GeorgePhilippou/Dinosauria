@@ -121,7 +121,7 @@ Armour plates, tail clubs and skull anatomy are documented in detail; CT scans o
 
 Late Cretaceous coastal plain of western Canada.
 
-Restricted mainly to the Dinosaur Park Formation, about 76.5-74.4 Ma, rather than an 80-66 Ma composite range.
+Secure records come mainly from the Dinosaur Park Formation.
 
 ## Classification
 

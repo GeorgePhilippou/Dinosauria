@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauri
 summary: Paralititan stromeri was a giant titanosaur from the Bahariya Formation of Egypt, based on an incomplete, partly associated skeleton dominated by girdle and limb material.
 image:
   file: Paralititan stromeri by Hatem Moushir 9.JPG
+  credit: "Hatem Moushir · CC BY-SA 3.0"
 sites:
   - name: Baharîye Formation
     region: Al Jizah, Egypt

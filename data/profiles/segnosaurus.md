@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Segnosaurus galbinensis was a large therizinosaurid from the Bayanshiree Formation of Mongolia. It is known from several partial individuals, including distinctive lower jaws and postcranial bones. Its jaws and specialised teeth support herbivory or plant-dominated omnivory, so the former catalogue label of carnivore was misleading.
 image:
   file: Segnosaurus skeletal.png
+  credit: "IJReid · CC BY 4.0"
 sites:
   - name: Bayan Shireh Formation (Galbin area)
     region: Ömnögovi Province, Mongolia

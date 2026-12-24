@@ -24,6 +24,7 @@ related:
 summary: A small, lightly built theropod from the Connecticut River valley of Massachusetts, named in 1911 by Mignon Talbot; its only skeleton was lost in a fire in 1917.
 image:
   file: Podokesaurus YPM.jpg
+  credit: "Skye McDavid · CC BY 4.0"
 specimens:
   - id: Holotype (lost)
     label: destroyed 1917

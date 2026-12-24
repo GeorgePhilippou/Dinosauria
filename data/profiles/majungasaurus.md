@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Ceratosauria, Abelisauridae,
 summary: Majungasaurus crenatissimus was an abelisaurid from the Maevarano Formation of Madagascar, represented by numerous skulls and postcranial remains from multiple individuals.
 image:
   file: Majungasaurus BW.jpg
+  credit: "Nobu Tamura · CC BY 2.5"
 sites:
   - name: Maevarano Formation
     region: Mahajanga Basin, Madagascar

@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Tyrannosauroi
 summary: Dryptosaurus aquilunguis was a large bipedal predatory tyrannosauroid from the New Egypt Formation of New Jersey. It is known chiefly from one incomplete skeleton without a skull, so its body form and exact position within Tyrannosauroidea remain less certain than popular reconstructions imply.
 image:
   file: NJSM Dryptosaurus.jpg
+  credit: "Skye McDavid · CC BY 4.0"
 sites:
   - name: Marshalltown / Matawan Formation
     region: New Jersey, USA
@@ -51,7 +52,7 @@ tier: drafted
 
 ## Overview
 
-Dryptosaurus (meaning 'tearing lizard') was a large carnivorous theropod from the Late Cretaceous of eastern North America, living approximately 84–66 million years ago. Known primarily from a partial skeleton found in New Jersey, it is estimated at about 6.4 metres in length. Dryptosaurus is historically significant as one of the earliest large theropods discovered in North America, originally unearthed in 1866, and it may represent an eastern branch of tyrannosauroid evolution largely separate from the better-known western taxa.
+Dryptosaurus (meaning 'tearing lizard') was a large carnivorous theropod from the Late Cretaceous of eastern North America. Known primarily from a partial skeleton found in New Jersey, it is estimated at about 6.4 metres in length. Dryptosaurus is historically significant as one of the earliest large theropods discovered in North America, originally unearthed in 1866, and it may represent an eastern branch of tyrannosauroid evolution largely separate from the better-known western taxa.
 
 Dryptosaurus aquilunguis was originally named Laelaps by Edward Drinker Cope in 1866, but this name was already occupied by a mite genus. Othniel Charles Marsh renamed it Dryptosaurus in 1877, making it part of the famous Cope–Marsh 'Bone Wars'. PBDB data places it within Tyrannosauroidea, and its long forelimbs and large hand claws distinguish it from the short-armed tyrannosaurs of the western interior, hinting at the ecological diversity of eastern Laramidia or Appalachia.
 
@@ -77,7 +78,7 @@ One fragmentary but diagnostic postcranial skeleton.
 
 Principal locality; the holotype partial skeleton was recovered from Late Cretaceous marine and coastal deposits of what is now New Jersey.
 
-The secure type occurrence is Maastrichtian; a broader 84-66 Ma range conflates uncertain referrals.
+The secure type occurrence is Maastrichtian; other referrals are uncertain.
 
 ## Open questions
 

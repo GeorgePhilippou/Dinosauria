@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Stegosauria, Stegosaurid
 summary: Tuojiangosaurus multispinus was a stegosaur from the Upper Shaximiao Formation, known from a partial skeleton including skull fragments, plates and tail spikes.
 image:
   file: Tuojiangosaurus multispinus.jpg
+  credit: "Bruce McAdam · CC BY-SA 2.0"
 sites:
   - name: Shangshaximiao Formation
     region: Zigong, Sichuan Province, China

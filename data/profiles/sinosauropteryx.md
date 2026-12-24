@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria]
 summary: Sinosauropteryx was a small compsognathid-like coelurosaur from the Yixian Formation, known from multiple articulated skeletons with filamentous integument and some gut contents.
 image:
   file: Sinosauropteryx NT.jpg
+  credit: "Nobu Tamura · CC BY-SA 3.0"
 sites:
   - name: Yixian Formation
     region: Liaoning Province, China

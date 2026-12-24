@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Massospondylidae]
 summary: Lufengosaurus huenei was a medium-to-large herbivorous sauropodomorph from the Lower Lufeng Formation of Yunnan, China. Numerous skeletons, skulls and embryonic material document its anatomy and growth, although some historically referred specimens and a second named species require careful taxonomic separation.
 image:
   file: Lufengosaurus huenei Holotype IVPP.jpg
+  credit: "Jonathan Chen · CC BY-SA 4.0"
 sites:
   - name: Lower Lufeng Formation (Dark Red Beds)
     region: Yunnan Province, China
@@ -46,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Lufengosaurus was a large herbivorous massospondylid sauropodomorph dinosaur that lived during the Early Jurassic, approximately 200–190 million years ago, in the Lufeng Basin of Yunnan Province, southwestern China. Estimated at around 6 metres in length, it was one of the largest dinosaurs of its time in Asia and was primarily bipedal, though it may also have moved on all fours while feeding. The type species is Lufengosaurus huenei.
+Lufengosaurus was a large herbivorous massospondylid sauropodomorph dinosaur that lived during the Early Jurassic, in the Lufeng Basin of Yunnan Province, southwestern China. Estimated at around 6 metres in length, it was one of the largest dinosaurs of its time in Asia and was primarily bipedal, though it may also have moved on all fours while feeding. The type species is Lufengosaurus huenei.
 
 Lufengosaurus holds the distinction of being the first dinosaur to be mounted and displayed in China, making it an icon of Chinese palaeontology. It is known from multiple specimens, providing a relatively good understanding of its skeletal anatomy. A 2017 study reported the oldest fossilised collagen and blood vessel remnants from a Lufengosaurus rib, offering a rare glimpse into dinosaur soft tissue preservation.
 

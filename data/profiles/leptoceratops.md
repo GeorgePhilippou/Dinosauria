@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ceratopsia, Neoceratopsia, Leptocerat
 summary: Leptoceratops gracilis was a small, robust neoceratopsian from latest Cretaceous rocks of western North America. Several skulls and partial skeletons document a beaked herbivore with powerful jaws and a short frill but no large horns.
 image:
   file: Leptoceratopsidae - Leptoceratops.JPG
+  credit: "Hectonichus · CC BY-SA 3.0"
 sites:
   - name: Scollard Formation
     region: Alberta, Canada

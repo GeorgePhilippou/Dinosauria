@@ -15,8 +15,6 @@ fossil_record: 3
 fossil_record_note: "High for preserved juvenile anatomy and integument patches; low-to-moderate for adult form and fine phylogeny."
 classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria]
 summary: Juravenator starki was a very small juvenile coelurosaur from the Painten Formation of Germany. One nearly complete articulated skeleton preserves skin impressions and filament-like integument in different body regions, but juvenile status and mosaic soft tissues complicate comparison with adult relatives.
-image:
-  file: Juravenator starkei.JPG
 sites:
   - name: Painten / Weißjura Formation
     region: Bayern (Bavaria), Germany
@@ -65,7 +63,7 @@ The Solnhofen limestone environment of Late Jurassic Bavaria was a shallow tropi
 
 Part of the Solnhofen limestone complex that has produced Archaeopteryx and Compsognathus; the Juravenator specimen was recovered from Schamhaupten quarries.
 
-The Painten occurrence is late Kimmeridgian rather than a broad 155-145 Ma span.
+The specimen comes from late Kimmeridgian rocks at Painten.
 
 ## Open questions
 

@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Iguanodontia, Hadrosauro
 summary: Tanius sinensis was a basally branching hadrosauroid from the Upper Cretaceous Wangshi Group of Shandong, China. Modern postcranial revision supports the type species as diagnosable, while the other species historically assigned to Tanius are dubious or belong elsewhere.
 image:
   file: Tanius.jpg
+  credit: "FunkMonk · CC BY-SA 3.0"
 sites:
   - name: Wangshi Formation / Late Cretaceous beds
     region: Shandong Province, China
@@ -42,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Tanius was a large hadrosaurid dinosaur from the Late Cretaceous of Shandong Province, China, living approximately 89–66 million years ago. Both skull and postcranial material have been recovered, though the total length is uncertain. It is placed within Hadrosauridae, making it a member of the 'duck-billed' dinosaur family. Named by Wiman in 1929, Tanius sinensis was among the earliest hadrosaurs to be described from China and is named in honour of H. C. Tan, a Chinese geologist who contributed to its discovery.
+Tanius was a large hadrosaurid dinosaur from the Late Cretaceous of Shandong Province, China. Both skull and postcranial material have been recovered, though the total length is uncertain. It is placed within Hadrosauridae, making it a member of the 'duck-billed' dinosaur family. Named by Wiman in 1929, Tanius sinensis was among the earliest hadrosaurs to be described from China and is named in honour of H. C. Tan, a Chinese geologist who contributed to its discovery.
 
 Tanius remains one of the less well-known hadrosaurs from Asia due to the fragmentary nature of the material and the passage of time since its original description. Its classification as a hadrosaurid is secure, but finer-level placement — whether among flat-headed saurolophines or crested lambeosaurines — has been difficult to resolve. The genus is significant as an early record of hadrosaurs in eastern China, a region that would later yield even more spectacular hadrosaurid discoveries such as Shantungosaurus.
 
@@ -67,7 +68,7 @@ Associated partial skull and substantial axial and appendicular skeleton of the 
 
 The type material of Tanius sinensis was collected from Late Cretaceous continental deposits in Shandong, the same general region later famous for Shantungosaurus.
 
-The type species is from the Jiangjunding Formation of the Wangshi Group. A former 89-66 Ma genus-wide range incorrectly blended uncertain species and formations.
+The type species is from the Jiangjunding Formation of the Wangshi Group. The age given applies to the securely referred material, not to the doubtful species or formations once included in the genus.
 
 ## Classification
 

@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Iguanodontia, Styracoste
 summary: Ouranosaurus nigeriensis was a large iguanodontian from the Elrhaz Formation of Niger, known from two substantial skeletons including skull material.
 image:
   file: Ouranosaurus nigeriensis.png
+  credit: "Connor Ashbridge · CC BY 4.0"
 sites:
   - name: "Elrhaz Formation — Gadoufaoua"
     region: Agadez Region, Niger
@@ -64,7 +65,7 @@ Tall neural spines, skull and limb material document its sail-backed iguanodonti
 
 Early Cretaceous African river and floodplain deposits.
 
-The Elrhaz Formation is broadly Aptian-Albian; the single 112 Ma value is illustrative rather than a direct date.
+The Elrhaz Formation is broadly Aptian-Albian; it has not been dated directly.
 
 ## Open questions
 

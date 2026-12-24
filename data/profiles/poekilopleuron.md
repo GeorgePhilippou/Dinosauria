@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Megalosauroidea]
 summary: "Poekilopleuron bucklandii was a large theropod from the Calcaire de Caen of Normandy. Its partial skeleton was destroyed during the Second World War; casts, illustrations and a few separated elements preserve the evidence."
 image:
   file: Poekilopleuron bucklandi.JPG
+  credit: "Ghedoghedo · CC BY-SA 3.0"
 sites:
   - name: Calcaires de Caen Formation
     region: Basse-Normandie, France

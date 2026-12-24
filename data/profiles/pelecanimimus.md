@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Ornithomimosa
 summary: Pelecanimimus polyodon was a basal ornithomimosaur from the Las Hoyas Konservat-Lagerstatte of Spain, represented by one articulated front half of a skeleton with exceptional soft-tissue preservation.
 image:
   file: Pelecanimimus restoration.jpeg
+  credit: "El fosilmaníaco · CC BY-SA 4.0"
 sites:
   - name: La Huérguina Formation
     region: Castilla-La Mancha, Spain

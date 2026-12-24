@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia]
 summary: "Guaibasaurus candelariensis was a small bipedal saurischian from the Caturrita Formation of southern Brazil. Several partial skeletons provide much of the postcranium but no well-preserved skull; analyses disagree over whether it was an early theropod or a very basal sauropodomorph/saurischian."
 image:
   file: Guaibasaurus candelariensis.png
+  credit: "Maurissauro · CC BY-SA 4.0"
 sites:
   - name: Caturrita / Rosário do Sul Formation
     region: Rio Grande do Sul, Brazil

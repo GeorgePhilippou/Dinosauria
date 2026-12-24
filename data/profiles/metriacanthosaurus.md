@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Allosauroidea, Me
 summary: Metriacanthosaurus parkeri was a medium-large theropod from the Oxford Clay Formation of England, known from one incomplete postcranial skeleton without a skull.
 image:
   file: Metriacanthosaurus holotype.png
+  credit: "Oxford Museum of Natural History and GB3D Type Fossils Database · CC BY 3.0"
 sites:
   - name: Oxford Clay Formation
     region: Dorset, England

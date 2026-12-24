@@ -24,6 +24,7 @@ related:
 summary: A small, two-legged early relative of the giant sauropods, from ancient cave and fissure deposits around Bristol; the fourth dinosaur ever named.
 image:
   file: Thecodontosaurus antiquus skeleton.png
+  credit: "Jaime A. Headden ( User:Qilong ) · CC BY-SA 3.0"
 specimens:
   - id: YPM 2192
     label: lectotype

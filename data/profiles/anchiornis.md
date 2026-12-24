@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Anchiornis huxleyi was a small feathered paravian from the Oxfordian Tiaojishan Formation of northeastern China. Hundreds of articulated specimens preserve bones and extensive plumage, including long feathers on all four limbs.
 image:
   file: Anchiornis-Beijing Museum of Natural History.jpg
+  credit: "Jonathan Chen · CC BY-SA 4.0"
 sites:
   - name: Tiaojishan Formation
     region: Liaoning, China
@@ -40,7 +41,7 @@ tier: drafted
 
 ## Overview
 
-Anchiornis huxleyi was a small, feathered paravian dinosaur from the Late Jurassic of China, living approximately 165–153 million years ago. About 34 centimetres tall and 60 centimetres long with a wingspan comparable to a modern crow, it was covered in elaborate plumage including long pennaceous feathers on all four limbs. Fossils are known almost exclusively from the Tiaojishan Formation of Liaoning Province.
+Anchiornis huxleyi was a small, feathered paravian dinosaur from the Late Jurassic of China. About 34 centimetres tall and 60 centimetres long with a wingspan comparable to a modern crow, it was covered in elaborate plumage including long pennaceous feathers on all four limbs. Fossils are known almost exclusively from the Tiaojishan Formation of Liaoning Province.
 
 Named by Xu and colleagues in 2009, Anchiornis is one of the most scientifically influential Jurassic dinosaurs ever discovered, sitting close to the origin of birds within Paraves. Melanosomes preserved in its feathers have been used to reconstruct its colour pattern with considerable confidence, revealing black-and-white wing plumage and a russet-coloured crest. Its phylogenetic position has been contentiously debated — some analyses place it as a troodontid, others as a basal avialan.
 

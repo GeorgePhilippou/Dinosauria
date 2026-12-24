@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauroidea]
 summary: Telmatosaurus transsylvanicus was a small-bodied hadrosauroid from the Hateg Basin of Romania, known from several partial skulls and skeletons.
 image:
   file: Telmatosaurus.jpg
+  credit: "Franz Nopcsa · Public domain"
 sites:
   - name: Sânpetru Formation (Hateg Basin)
     region: Hunedoara County, Romania
@@ -47,7 +48,7 @@ tier: drafted
 
 ## Overview
 
-Telmatosaurus (meaning 'swamp lizard') was a hadrosaurid dinosaur from the Late Cretaceous of Europe, living approximately 84–66 million years ago. It reached about 5 metres in length and is known from fragmentary remains collected across France, Romania, and Spain. Named by Nopcsa in 1900, Telmatosaurus transsylvanicus is notable as one of the best-represented hadrosaurs from Europe and has been interpreted as a dwarf form, reduced in size compared to its North American and Asian relatives due to the island conditions that characterised Late Cretaceous Europe.
+Telmatosaurus (meaning 'swamp lizard') was a hadrosaurid dinosaur from the Late Cretaceous of Europe. It reached about 5 metres in length and is known from fragmentary remains collected across France, Romania, and Spain. Named by Nopcsa in 1900, Telmatosaurus transsylvanicus is notable as one of the best-represented hadrosaurs from Europe and has been interpreted as a dwarf form, reduced in size compared to its North American and Asian relatives due to the island conditions that characterised Late Cretaceous Europe.
 
 Telmatosaurus is significant because it is regarded by some researchers as a relatively primitive (basal) hadrosaurid, retaining features that more derived hadrosaurs lost. Its European distribution, combined with its potentially basal phylogenetic position, has contributed to hypotheses about hadrosaur migration routes from Asia or North America into Europe via island-hopping during the Late Cretaceous. It is also notable for evidence of a tumour (a benign multilobular osteochondroma) found on a jaw fragment — one of the earliest cancer-like conditions reported in a dinosaur.
 
@@ -70,7 +71,7 @@ A jaw fragment attributed to Telmatosaurus has been identified as bearing a mult
 
 The most complete Telmatosaurus material comes from the Maastrichtian Hateg Basin of Romania, famous for its community of island-dwelling dwarf dinosaurs.
 
-Secure material is Maastrichtian Hateg Basin, not the full 84-66 Ma span.
+Secure material comes from the Maastrichtian of the Hateg Basin.
 
 ## Classification
 

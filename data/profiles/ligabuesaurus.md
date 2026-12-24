@@ -25,6 +25,7 @@ classification:
 summary: "Ligabuesaurus leanzai was a quadrupedal herbivorous titanosauriform from the Lohan Cura Formation of Argentina. The holotype and a referred specimen provide an incomplete skeleton; modern redescription places it outside or near the base of Titanosauria rather than securely within a narrow titanosaur family."
 image:
   file: Ligabuesaurus leanzai.jpg
+  credit: "Ademar Pereira do Nascimento · CC BY-SA 4.0"
 sites:
   - name: La Amarga Formation
     region: Neuquén Province, Argentina
@@ -50,7 +51,7 @@ tier: drafted
 
 ## Overview
 
-Ligabuesaurus was a large herbivorous sauropod dinosaur that lived during the Early Cretaceous, approximately 130–120 million years ago, in what is now Neuquén Province, Argentina. It is known from fragmentary remains including jaw elements, vertebrae, and limb bones, making precise size estimates uncertain, though it appears to have been a sizeable titanosauriform sauropod. The type species is Ligabuesaurus leanzai.
+Ligabuesaurus was a large herbivorous sauropod dinosaur that lived during the Early Cretaceous, in what is now Neuquén Province, Argentina. It is known from fragmentary remains including jaw elements, vertebrae, and limb bones, making precise size estimates uncertain, though it appears to have been a sizeable titanosauriform sauropod. The type species is Ligabuesaurus leanzai.
 
 Named in 2006 by José Bonaparte, González Riga, and Apesteguía, Ligabuesaurus is named in honour of Giancarlo Ligabue, an Italian ethnologist and explorer who contributed to palaeontological research in Patagonia. Its fragmentary nature limits what can be said about its anatomy and ecology, but it contributes to the documented diversity of Early Cretaceous sauropods in South America, a time period when titanosaurian sauropods were rapidly diversifying across Gondwana.
 

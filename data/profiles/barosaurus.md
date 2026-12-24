@@ -26,6 +26,7 @@ related:
 summary: A diplodocid sauropod from the Morrison Formation of the western USA, with one of the longest necks of its time and a shorter tail than its close relative Diplodocus.
 image:
   file: Barosaurus lentus.jpg
+  credit: "Marsh · Public domain"
 specimens:
   - id: YPM 429
     label: holotype

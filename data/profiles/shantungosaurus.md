@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauridae, Sauroloph
 summary: Shantungosaurus giganteus was a very large saurolophine hadrosaurid from the Wangshi Group of Shandong, represented by numerous disarticulated skulls and skeletons from large bonebeds.
 image:
   file: Laika ac Dino Kingdom 2012 (7882291466).jpg
+  credit: "Laika ac from USA · CC BY-SA 2.0"
 sites:
   - name: Xingezhuang Formation, Wangshi Group
     region: Shandong Province, China

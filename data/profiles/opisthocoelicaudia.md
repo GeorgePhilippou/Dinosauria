@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauri
 summary: Opisthocoelicaudia skarzynskii was a titanosaur from the Nemegt Formation of Mongolia, represented by one well-preserved, largely articulated postcranial skeleton lacking the neck and skull.
 image:
   file: Opisthocoelicaudia Museum of Evolution in Warsaw 02.JPG
+  credit: "Adrian Grycuk · CC BY-SA 3.0 pl"
 sites:
   - name: Nemegt Formation
     region: Omnogovi, Mongolia

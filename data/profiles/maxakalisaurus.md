@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauri
 summary: "Maxakalisaurus topai was a titanosaur from the Adamantina Formation of Brazil. The holotype is a disarticulated partial skeleton with limited cranial material and osteoderms; additional jaw and tooth material has been referred from the type locality."
 image:
   file: MaxakalisaurusTopai Rec.jpg
+  credit: "GeoPotinga · CC BY-SA 3.0"
 sites:
   - name: Adamantina Formation
     region: Minas Gerais, Brazil
@@ -66,7 +67,7 @@ Disarticulated partial skeleton plus referred dentary and teeth.
 
 The partial skeleton of Maxakalisaurus topai was recovered from Late Cretaceous continental redbeds in the Triângulo Mineiro region of Minas Gerais.
 
-The Adamantina Formation is not uniformly dated to a single 80 Ma point; a broad Late Cretaceous interval is more defensible.
+The Adamantina Formation is not precisely dated, so only a broad Late Cretaceous age is given.
 
 ## Open questions
 

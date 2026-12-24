@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Conchoraptor gracilis was a small, crestless oviraptorid from the Campanian Barun Goyot Formation of Mongolia. Multiple skulls and partial skeletons document its toothless beak and light build, but its name does not constitute evidence that it ate shellfish.
 image:
   file: Conchoraptor in nest.jpg
+  credit: "Kabacchi · CC BY 2.0"
 sites:
   - name: Baruungoyot Formation
     region: Ömnögovi Province, Mongolia

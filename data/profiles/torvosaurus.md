@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Megalosauroidea, 
 summary: Torvosaurus was a large megalosaurid represented by T. tanneri in the Morrison Formation and T. gurneyi in Portugal, both known from incomplete but diagnostic material.
 image:
   file: Torvosaurus Museum of Ancient Life 2.jpg
+  credit: "Etemenanki3 · CC BY-SA 4.0"
 sites:
   - name: Morrison Formation (Dry Mesa Quarry)
     region: Colorado, USA
@@ -45,7 +46,7 @@ tier: drafted
 
 ## Overview
 
-Torvosaurus ('savage lizard') was one of the largest carnivorous dinosaurs of the Jurassic Period, reaching approximately 10 metres in length and belonging to the family Megalosauridae. It lived during the Late Jurassic, approximately 165–148 million years ago, with remains found in the Morrison Formation of North America and the Lourinhã Formation of Portugal, with possible records from Africa and South America. It was a powerful bipedal predator with large, robust arms — markedly different from the reduced forelimbs of later large theropods.
+Torvosaurus ('savage lizard') was one of the largest carnivorous dinosaurs of the Jurassic Period, reaching approximately 10 metres in length and belonging to the family Megalosauridae. It lived during the Late Jurassic, with remains found in the Morrison Formation of North America and the Lourinhã Formation of Portugal, with possible records from Africa and South America. It was a powerful bipedal predator with large, robust arms — markedly different from the reduced forelimbs of later large theropods.
 
 Two species are formally recognised: the type species T. tanneri from the USA, named by Galton and Jensen in 1979, and T. gurneyi from Portugal, named in 2014. Torvosaurus is a crucial taxon in understanding the global distribution and diversity of megalosaurid theropods during the Jurassic, and its close relationship to Megalosaurus — the first formally named dinosaur — makes it important for tracing the evolution of large carnivorous dinosaurs.
 
@@ -70,7 +71,7 @@ Multiple fragmentary skull and postcranial specimens divided between two species
 
 The type locality of Torvosaurus tanneri; bones were discovered here in the late 1970s.
 
-Secure material from the accepted species is Kimmeridgian-Tithonian, approximately 155-148 Ma; a 165 Ma lower bound is too old.
+Secure material from the accepted species is Kimmeridgian-Tithonian, approximately 155-148 Ma.
 
 ## Open questions
 

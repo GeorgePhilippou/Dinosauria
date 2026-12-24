@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Avimimus portentosus was a small, long-legged oviraptorosaur from the Maastrichtian Nemegt Formation of Mongolia. It is represented by several partial skeletons, while a separate species, A. nemegtensis, is known from an older bonebed.
 image:
   file: Avimimus portentosus.jpg
+  credit: "Jaime A. Headden ( User:Qilong ) · CC BY 3.0"
 sites:
   - name: Nemegt Formation
     region: Ömnögovi Province, Mongolia

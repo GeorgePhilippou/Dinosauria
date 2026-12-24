@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Neosauropod
 summary: Aragosaurus ischiaticus was an early titanosauriform sauropod from the Villar del Arzobispo Formation of Spain, close to the Jurassic-Cretaceous boundary. Its holotype is an associated but incomplete postcranial skeleton, not an Early Cretaceous animal securely dated to 130-120 million years ago.
 image:
   file: Aragosaurus LM.png
+  credit: "Levi bernardo · CC BY-SA 3.0"
 sites:
   - name: Villar del Arzobispo Formation
     region: Aragón (Teruel), Spain
@@ -40,7 +41,7 @@ tier: drafted
 
 ## Overview
 
-Aragosaurus ischiadicus was a large sauropod dinosaur from the Early Cretaceous of Spain, living approximately 130–143 million years ago during the Kimmeridgian to Tithonian stages. Estimated at up to 18 metres in length, it is known from a partial skeleton found in the Villar del Arzobispo Formation near the town of Galve in the Teruel province of Aragón. It was one of the first significant sauropods described from Spain and gives its name to the autonomous region of Aragón.
+Aragosaurus ischiadicus was a large sauropod dinosaur from the Early Cretaceous of Spain. Estimated at up to 18 metres in length, it is known from a partial skeleton found in the Villar del Arzobispo Formation near the town of Galve in the Teruel province of Aragón. It was one of the first significant sauropods described from Spain and gives its name to the autonomous region of Aragón.
 
 Described by Sanz, Buscalioni, Casanovas, and Sanafé in 1987, Aragosaurus is classified as a macronarian eusauropod, placing it within the lineage that ultimately gave rise to the giant titanosaurs of the Cretaceous. Its assignment to Eusauropoda reflects its relatively plesiomorphic anatomy compared to more derived titanosauriforms, and its Spanish provenance makes it a key reference taxon for the European Jurassic–Cretaceous sauropod record.
 

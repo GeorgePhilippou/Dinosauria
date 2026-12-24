@@ -1,16 +1,20 @@
 # Genus content files
 
 One JSON file per genus, named by its catalogue id (`tyrannosaurus.json`).
-`index.html` fetches a file when its profile opens, so **editing a file here
-changes the live site on the next page load** — no build step for content.
-If you change a field inside `review.record` (period, age, description, facts,
-taxonomy…) the catalogue grid also needs `data/genera-index.js` rebuilt; the
-`genera-index` GitHub Action does that automatically on push.
 
-Edit on GitHub: open the file, click the pencil, change the text, commit.
-Keep the JSON valid — every string in double quotes, commas between items, no
-trailing comma after the last item. Run `npm run genera:validate` locally if
-you have Node, or watch the Action's result after pushing.
+**Profile pages are not rendered from these files.** The text, facts, image and
+sources a reader sees on a genus page come from
+[`data/profiles/<id>.md`](../profiles/README.md) — edit that to change a page.
+
+These JSON files still supply the catalogue card's period, age, description and
+facts (`review.record`), the review trail, and the evidence data used elsewhere
+on the site. Diet, size, mass and localities on the cards are taken from the
+profile file, which overrides the values here. A change of age or period must be
+made in both files.
+
+After editing `review.record`, `data/genera-index.js` needs rebuilding; the
+`genera-index` GitHub Action does that automatically on push. Keep the JSON
+valid, and run `npm run genera:validate` if you have Node.
 
 ## Structure
 

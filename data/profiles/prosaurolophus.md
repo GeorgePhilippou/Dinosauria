@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauridae, Sauroloph
 summary: Prosaurolophus maximus was a saurolophine hadrosaurid from the Dinosaur Park and Two Medicine formations, known from numerous articulated skulls and partial skeletons across a growth series.
 image:
   file: Prosaurolophus maximus, Red Deer River, Alberta, collected 1921 by Levi Sternberg - Royal Ontario Museum - DSC09845.JPG
+  credit: "Daderot · CC0"
 sites:
   - name: Dinosaur Park Formation
     region: Alberta, Canada
@@ -52,7 +53,7 @@ tier: drafted
 
 ## Overview
 
-Prosaurolophus (meaning 'before Saurolophus') was a large hadrosaurid dinosaur from the Late Cretaceous of North America, living approximately 83–75 million years ago. Named by Barnum Brown in 1916, it reached about 7.6 metres in length and is known from the Two Medicine, Dinosaur Park, and Belly River Formations of Montana and Alberta. It had a low, forwardly-directed nasal crest that is regarded as the precursor to the larger crest of the related genus Saurolophus.
+Prosaurolophus (meaning 'before Saurolophus') was a large hadrosaurid dinosaur from the Late Cretaceous of North America. Named by Barnum Brown in 1916, it reached about 7.6 metres in length and is known from the Two Medicine, Dinosaur Park, and Belly River Formations of Montana and Alberta. It had a low, forwardly-directed nasal crest that is regarded as the precursor to the larger crest of the related genus Saurolophus.
 
 Prosaurolophus is scientifically notable for being known from an exceptional number of individuals—24 to 29 specimens, some of them articulated—making it one of the better-sampled hadrosaurs of the Campanian. It belongs to the subfamily Hadrosaurinae (saurolophines) and its excellent fossil record has been used to study ontogeny, population biology, and the evolution of crests in duck-billed dinosaurs.
 

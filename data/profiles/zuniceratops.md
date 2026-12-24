@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ceratopsia, Ceratopsoidea]
 summary: Zuniceratops christopheri was an early horned ceratopsoid from the Moreno Hill Formation of New Mexico, represented by several partial skulls and limited postcranial material.
 image:
   file: ZuniceratopsArizona.jpg
+  credit: "MWAK · CC0"
 sites:
   - name: Moreno Hill Formation
     region: Catron County, New Mexico, USA
@@ -48,7 +49,7 @@ Named by Wolfe and Kirkland in 1998, Zuniceratops is placed within Neoceratopsia
 
 ## Anatomy & life
 
-The Moreno Hill Formation preserves one of the few windows into Turonian (approximately 94–89 million years ago) dinosaur faunas of North America, a poorly sampled interval between the well-known Cenomanian and Campanian faunas. Alongside Zuniceratops, the formation has yielded early hadrosaurs and other taxa, suggesting that the major North American dinosaur groups of the Late Cretaceous were already establishing themselves during the Turonian.
+The Moreno Hill Formation is Turonian. Alongside Zuniceratops, the formation has yielded early hadrosaurs and other taxa, suggesting that the major North American dinosaur groups of the Late Cretaceous were already establishing themselves during the Turonian.
 
 ## Fossil record
 

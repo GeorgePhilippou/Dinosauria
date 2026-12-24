@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Ankylosaur
 summary: "Gobisaurus domoculus was a large ankylosaur from the Ulansuhai Formation of Inner Mongolia. Its holotype is dominated by a well-preserved skull; associated postcranial remains have been mentioned but are incompletely described, so most body details come from relatives."
 image:
   file: Gobisaurus - Baoding.jpg
+  credit: "Jonathan Chen · CC BY 4.0"
 sites:
   - name: Miaogou Formation
     region: Inner Mongolia, China

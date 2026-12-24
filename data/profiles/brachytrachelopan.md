@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Neosauropod
 summary: Brachytrachelopan mesai was a short-necked dicraeosaurid from the Canadon Calcareo Formation of Patagonia. It is known from one incomplete, partly articulated postcranial skeleton that preserves much of the neck and trunk but no skull.
 image:
   file: Brachytrachelopan.jpg
+  credit: "Marco from Freialdenhoven, Deutschland · CC BY 2.0"
 sites:
   - name: Cañadón Calcáreo Formation
     region: Chubut Province, Argentina
@@ -42,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Brachytrachelopan was a dicraeosaurid sauropod from the Late Jurassic of Argentina, approximately 155–145 million years ago (Kimmeridgian to Tithonian), found in the Cañadón Calcáreo Formation of Chubut Province. Estimated at about 10 metres in length, it is remarkable for having the shortest neck, proportionally, of any known sauropod dinosaur. Its name, meaning 'short-necked Pan' (after the Greek shepherd deity), directly references this unusual feature.
+Brachytrachelopan was a dicraeosaurid sauropod from the Late Jurassic of Argentina, found in the Cañadón Calcáreo Formation of Chubut Province. Estimated at about 10 metres in length, it is remarkable for having the shortest neck, proportionally, of any known sauropod dinosaur. Its name, meaning 'short-necked Pan' (after the Greek shepherd deity), directly references this unusual feature.
 
 Named in 2005 by Rauhut, Remes, Fechner, Cladera, and Puerta, Brachytrachelopan is known from partial neck and dorsal vertebrae, ribs, a partial pelvis, and limb bones. As a dicraeosaurid, it belongs to a clade of diplodocoid sauropods characterised by forked neural spines and relatively short necks compared to diplodocids—but Brachytrachelopan takes this to an extreme, suggesting ecological specialisation for low browsing.
 

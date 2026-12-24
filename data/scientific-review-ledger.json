@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-07-16T21:39:02.572Z",
+  "generatedAt": "2026-12-24T21:11:02.583Z",
   "counts": {
     "profiles": 328,
     "reviewed": 299,
@@ -1069,7 +1069,7 @@
       "dataOrigin": "NHM Dino Directory",
       "status": "reviewed",
       "scientificDisposition": "reviewed",
-      "reviewedOn": "2026-07-16",
+      "reviewedOn": "2026-09-19",
       "sourceCount": 3,
       "consensusScope": [
         "accepted name and classification",
@@ -1134,7 +1134,7 @@
       "dataOrigin": "NHM Dino Directory",
       "status": "reviewed",
       "scientificDisposition": "reviewed",
-      "reviewedOn": "2026-07-16",
+      "reviewedOn": "2026-09-19",
       "sourceCount": 4,
       "consensusScope": [
         "accepted name and classification",
@@ -1202,7 +1202,7 @@
       "dataOrigin": "NHM Dino Directory",
       "status": "reviewed",
       "scientificDisposition": "reviewed",
-      "reviewedOn": "2026-07-16",
+      "reviewedOn": "2026-09-19",
       "sourceCount": 3,
       "consensusScope": [
         "name validity and synonymy",
@@ -1233,7 +1233,7 @@
       "dataOrigin": "NHM Dino Directory",
       "status": "reviewed",
       "scientificDisposition": "reviewed",
-      "reviewedOn": "2026-07-16",
+      "reviewedOn": "2026-09-19",
       "sourceCount": 3,
       "consensusScope": [
         "accepted name and classification",
@@ -1266,7 +1266,7 @@
       "dataOrigin": "NHM Dino Directory",
       "status": "reviewed",
       "scientificDisposition": "reviewed",
-      "reviewedOn": "2026-07-16",
+      "reviewedOn": "2026-09-19",
       "sourceCount": 3,
       "consensusScope": [
         "accepted name and classification",
@@ -4762,23 +4762,24 @@
       "name": "Spinosaurus",
       "latin": "Spinosaurus aegyptiacus",
       "period": "Late Cretaceous",
-      "age": "Cenomanian, about 100-94 million years ago",
+      "age": "Cenomanian, about 100–94 million years ago",
       "status": "reviewed",
       "scientificDisposition": "reviewed",
-      "reviewedOn": "2026-07-16",
-      "sourceCount": 4,
+      "reviewedOn": "2026-09-19",
+      "sourceCount": 5,
       "consensusScope": [
         "accepted name and taxonomic status",
-        "geological age and formation",
-        "known material and skeletal completeness",
-        "broad classification",
-        "diet and locomotion confidence",
-        "major scientific disagreement"
+        "geological age and formations",
+        "destroyed holotype and neotype",
+        "semiaquatic evidence and the locomotion dispute",
+        "body-size confidence",
+        "profile narrative and residual uncertainty"
       ],
       "residualUncertainty": [
         "The association and taxonomic identity of some Moroccan bones remain debated.",
         "Maximum length and mass estimates depend strongly on composite reconstruction.",
-        "The extent of diving and underwater propulsion remains an active scientific disagreement."
+        "The extent of diving and underwater propulsion remains an active scientific disagreement.",
+        "The soft-tissue form and function of the sail are unknown."
       ],
       "flags": [
         "profile/PBDB age difference",
@@ -4791,21 +4792,23 @@
       "name": "Stegosaurus",
       "latin": "Stegosaurus stenops",
       "period": "Late Jurassic",
-      "age": "Kimmeridgian-Tithonian, about 155-150 million years ago",
+      "age": "Kimmeridgian–Tithonian, about 155–150 million years ago",
       "status": "reviewed",
       "scientificDisposition": "reviewed",
-      "reviewedOn": "2026-07-16",
-      "sourceCount": 3,
+      "reviewedOn": "2026-09-19",
+      "sourceCount": 5,
       "consensusScope": [
-        "accepted name and taxonomic status",
+        "accepted name, type species and species limits",
         "geological age and formation",
-        "known material and skeletal completeness",
-        "broad classification",
-        "size, diet and locomotion confidence",
-        "major scientific uncertainty"
+        "name-bearing and principal referred specimens",
+        "plate and spike arrangement",
+        "profile narrative and residual uncertainty"
       ],
       "residualUncertainty": [
-        "Species taxonomy and plate function remain debated."
+        "Species taxonomy within the Morrison sample is debated.",
+        "Plate function remains unresolved.",
+        "The keratinous covering of the plates is inferred rather than preserved.",
+        "Feeding height and posture are interpretive."
       ],
       "flags": [
         "profile/PBDB age difference",
@@ -4927,21 +4930,23 @@
       "name": "Triceratops",
       "latin": "Triceratops horridus",
       "period": "Late Cretaceous",
-      "age": "latest Maastrichtian, about 68-66 million years ago",
+      "age": "latest Maastrichtian, about 68–66 million years ago",
       "status": "reviewed",
       "scientificDisposition": "reviewed",
-      "reviewedOn": "2026-07-16",
-      "sourceCount": 2,
+      "reviewedOn": "2026-09-19",
+      "sourceCount": 4,
       "consensusScope": [
-        "accepted name and taxonomic status",
-        "geological age and formation",
-        "known material and skeletal completeness",
-        "broad classification",
-        "size, diet and locomotion confidence",
-        "major scientific uncertainty"
+        "accepted name and species",
+        "geological age and formations",
+        "name-bearing and principal referred specimens",
+        "growth changes and the Torosaurus question",
+        "profile narrative and residual uncertainty"
       ],
       "residualUncertainty": [
-        "Species boundaries and Torosaurus relationship remain debated."
+        "Species boundaries within the Hell Creek sequence remain a matter of definition.",
+        "The relationship between Triceratops, Torosaurus and Nedoceratops is debated.",
+        "Complete articulated postcranial skeletons are rare compared with skulls.",
+        "Horn function is inferred from pathology and analogy rather than observed."
       ],
       "flags": [
         "profile/PBDB age difference",
@@ -5008,21 +5013,24 @@
       "name": "Tyrannosaurus",
       "latin": "Tyrannosaurus rex",
       "period": "Late Cretaceous",
-      "age": "latest Maastrichtian, about 68-66 million years ago",
+      "age": "latest Maastrichtian, about 68–66 million years ago",
       "status": "reviewed",
       "scientificDisposition": "reviewed",
-      "reviewedOn": "2026-07-16",
-      "sourceCount": 4,
+      "reviewedOn": "2026-09-19",
+      "sourceCount": 6,
       "consensusScope": [
         "accepted name and taxonomic status",
         "geological age and formation",
-        "known material and skeletal completeness",
-        "broad classification",
-        "size, diet and locomotion confidence",
-        "major scientific uncertainty"
+        "name-bearing and principal referred specimens",
+        "growth series and the Nanotyrannus dispute",
+        "integument evidence",
+        "profile narrative and residual uncertainty"
       ],
       "residualUncertainty": [
-        "Assignment of small-bodied specimens between Tyrannosaurus and Nanotyrannus, proposed Tyrannosaurus species, maximum mass and adult feather distribution remain debated."
+        "Assignment of small-bodied Hell Creek tyrannosaurs between Tyrannosaurus and Nanotyrannus is unresolved.",
+        "Proposals to split Tyrannosaurus into multiple species have not gained consensus.",
+        "Maximum body mass depends on the estimation method.",
+        "The distribution of feathers, if any, on adults or juveniles is not directly known."
       ],
       "flags": [
         "profile/PBDB age difference",
@@ -5035,21 +5043,24 @@
       "name": "Velociraptor",
       "latin": "Velociraptor mongoliensis",
       "period": "Late Cretaceous",
-      "age": "Campanian, about 75-71 million years ago",
+      "age": "Campanian, about 75–71 million years ago",
       "status": "reviewed",
       "scientificDisposition": "reviewed",
-      "reviewedOn": "2026-07-16",
-      "sourceCount": 2,
+      "reviewedOn": "2026-09-19",
+      "sourceCount": 3,
       "consensusScope": [
-        "accepted name and taxonomic status",
+        "accepted name and species",
         "geological age and formation",
-        "known material and skeletal completeness",
-        "broad classification",
-        "size, diet and locomotion confidence",
-        "major scientific uncertainty"
+        "name-bearing and principal referred specimens",
+        "feather evidence",
+        "behavioural claims",
+        "profile narrative and residual uncertainty"
       ],
       "residualUncertainty": [
-        "Species limits, exact diet breadth and social hunting are unresolved."
+        "Species limits between V. mongoliensis and V. osmolskae rest on limited material for the latter.",
+        "Body feathering is inferred from relatives rather than preserved directly.",
+        "Social hunting is not supported by direct evidence.",
+        "The exact function of the sickle claw remains interpretive."
       ],
       "flags": [
         "profile/PBDB age difference",
@@ -8582,23 +8593,23 @@
       "name": "Brachiosaurus",
       "latin": "Brachiosaurus altithorax",
       "period": "Late Jurassic",
-      "age": "about 154-150 million years ago",
+      "age": "Kimmeridgian–Tithonian, about 154–150 million years ago",
       "status": "reviewed",
       "scientificDisposition": "reviewed",
-      "reviewedOn": "2026-07-16",
-      "sourceCount": 3,
+      "reviewedOn": "2026-09-19",
+      "sourceCount": 4,
       "consensusScope": [
-        "accepted name and broad classification",
+        "accepted name and separation from Giraffatitan",
         "geological age and formation",
-        "name-bearing and referred fossil material",
-        "skeletal-completeness wording",
-        "size, diet and locomotion confidence",
+        "name-bearing and referred material",
+        "body-size confidence",
         "profile narrative and residual uncertainty"
       ],
       "residualUncertainty": [
         "Few specimens are securely referable to B. altithorax.",
-        "African Giraffatitan material must be excluded.",
-        "Some North American referrals are debated."
+        "African Giraffatitan material must be excluded from descriptions of the genus.",
+        "No skull or neck is associated with the holotype.",
+        "Maximum size and mass are extrapolations from one partial skeleton."
       ],
       "flags": [
         "naming metadata incomplete"
@@ -9852,25 +9863,27 @@
       "name": "Aardonyx",
       "latin": "Aardonyx celestae",
       "period": "Early Jurassic",
-      "age": "about 199-190 million years ago",
+      "age": "about 200–190 million years ago",
       "sourceUrl": "https://www.nhm.ac.uk/discover/dino-directory/aardonyx.html",
       "dataOrigin": "NHM Dino Directory",
       "status": "reviewed",
       "scientificDisposition": "reviewed",
-      "reviewedOn": "2026-07-16",
-      "sourceCount": 2,
+      "reviewedOn": "2026-07-23",
+      "sourceCount": 3,
       "consensusScope": [
-        "accepted name and broad classification",
-        "geological age and formation",
         "name-bearing and referred fossil material",
-        "skeletal-completeness wording",
-        "size, diet and locomotion confidence",
+        "type locality and geological formation",
+        "minimum number and growth stage of individuals",
+        "skeletal-coverage wording",
+        "locomotor and feeding interpretations",
         "profile narrative and residual uncertainty"
       ],
       "residualUncertainty": [
-        "The bones are disarticulated.",
-        "Both principal individuals were immature.",
-        "Its exact position close to Sauropoda varies among analyses."
+        "The referred bones are disarticulated rather than preserved as two associated skeletons.",
+        "Both reconstructed individuals were immature, so adult body proportions and maximum size are not directly known.",
+        "BP/1/6505 may belong to the holotype maxilla, but the two fragments do not overlap.",
+        "No direct skin, colour, gut-content or other soft-tissue evidence is known.",
+        "The exact phylogenetic position of Aardonyx near the origin of Sauropoda varies among analyses."
       ],
       "flags": [],
       "riskScore": 0

@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropodiformes]
 summary: Melanorosaurus readi is a large non-sauropodan sauropodomorph from the lower Elliot Formation of South Africa. Its name-bearing series is incomplete and historically confused with other Elliot sauropodomorph material.
 image:
   file: Melanorosaurus readi steveoc.jpg
+  credit: "Steveoc 86 · CC BY-SA 3.0"
 sites:
   - name: Lower Elliot Formation
     region: Transkei / Eastern Cape, South Africa

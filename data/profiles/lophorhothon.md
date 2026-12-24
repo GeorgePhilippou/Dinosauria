@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauroidea]
 summary: "Lophorhothon atopus was a hadrosauroid from the marine Mooreville Chalk of Alabama. The holotype is an incomplete juvenile skull and skeleton, supplemented by new fragmentary adult-sized material; transport into marine sediment does not imply an aquatic lifestyle."
 image:
   file: Skeletal elements of Lophorhothon.png
+  credit: "Albert Prieto-Márquez, Gregory M. Erickson, Jun A. Ebersole · CC BY 4.0"
 sites:
   - name: Mooreville Chalk Formation
     region: Dallas County, Alabama, USA

@@ -25,6 +25,7 @@ related:
 summary: A large horned dinosaur from New Mexico with a very long, open frill, two long brow horns and pointed cheek bones that give it its "five-horned" name.
 image:
   file: Pentaceratops BW.jpg
+  credit: "Nobu Tamura · CC BY 3.0"
 specimens:
   - id: AMNH 6325
     label: holotype

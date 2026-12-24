@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauri
 summary: "Isisaurus colberti was a titanosaur from the Lameta Formation of India. Its holotype is an associated but incomplete skeleton with much of the neck, forequarters, vertebral column and limbs; it lacks a complete skull and tail."
 image:
   file: Isisaurus colberti life restoration.png
+  credit: "Ansh Saxena · CC BY-SA 4.0"
 sites:
   - name: Lameta Formation
     region: Maharashtra, India

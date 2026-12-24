@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Citipati osmolskae was a large oviraptorid from the Djadokhta Formation of Mongolia. Several skulls and skeletons, embryos and adult-on-nest specimens document its toothless beak and direct association with eggs.
 image:
   file: Citipati AMNH.jpg
+  credit: "Jonathan Chen · CC BY-SA 4.0"
 sites:
   - name: Djadochta Formation / Ukhaa Tolgod
     region: Ömnögovi Province, Mongolia
@@ -45,7 +46,7 @@ tier: drafted
 
 ## Overview
 
-Citipati was a medium-sized oviraptorid dinosaur from the Late Cretaceous of Mongolia, approximately 83–72 million years ago (Campanian), found primarily at the Ukhaa Tolgod locality of the Djadochta Formation. Reaching about 2.1 metres in length, it was a feathered omnivore with a prominent bony crest on its skull and a toothless beak. Its name means 'lord of the funeral pyre' in Sanskrit, referencing a figure from Tibetan Buddhism.
+Citipati was a medium-sized oviraptorid dinosaur from the Late Cretaceous of Mongolia, found primarily at the Ukhaa Tolgod locality of the Djadochta Formation. Reaching about 2.1 metres in length, it was a feathered omnivore with a prominent bony crest on its skull and a toothless beak. Its name means 'lord of the funeral pyre' in Sanskrit, referencing a figure from Tibetan Buddhism.
 
 Named by Clark, Norell, and Barsbold in 2001, Citipati osmolskae is one of the best-known oviraptorids thanks to multiple well-preserved specimens, including individuals found preserved in brooding posture over nests of eggs. These remarkable brooding specimens—initially misidentified as Oviraptor—confirmed that parental nest-guarding behaviour analogous to modern birds was present in non-avian dinosaurs, a key finding in dinosaur palaeontology.
 

@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, "Tetanurae?"]
 summary: "Gasosaurus constructus was a medium-sized theropod from the Lower Shaximiao Formation of Sichuan, China. It is based on an incomplete, disarticulated skeleton without a skull; its exact position among ceratosaurs and early tetanurans remains unresolved."
 image:
   file: Gasosaurus skeletal.png
+  credit: "IJReid · CC BY 4.0"
 sites:
   - name: Lower Shaximiao Formation (Dashanpu)
     region: Sichuan, China

@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Ceratosauria, Abelisauridae,
 summary: Rajasaurus narmadensis was an abelisaurid theropod from the Lameta Formation of India, based on an associated partial skull and postcranial skeleton assembled from a locality-level collection.
 image:
   file: Rajasaurus DB.jpg
+  credit: "ДиБгд at Russian Wikipedia · Public domain"
 sites:
   - name: Lameta Formation
     region: Narmada River Valley, Gujarat, India

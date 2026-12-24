@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Ankylosaur
 summary: Pinacosaurus grangeri was an ankylosaurid from Campanian deposits of Mongolia and northern China, represented by numerous skulls and skeletons, especially juvenile groups.
 image:
   file: Pinacosaurus.JPG
+  credit: "Laikayiu · CC BY-SA 3.0"
 sites:
   - name: Djadokhta Formation
     region: Omnogov, Mongolia
@@ -54,7 +55,7 @@ tier: drafted
 
 ## Overview
 
-Pinacosaurus (meaning 'plank lizard') was a medium-sized ankylosaur that lived during the Late Cretaceous, approximately 89–72 million years ago, in what are now the Gobi Desert regions of Mongolia and northern China. Named by Gilmore in 1933, it reached an estimated length of about 5 metres and weighed around 1,000 kg, walking on four sturdy legs covered by bony armour. Fossils are known from formations including the Djadokhta, Bayan Mandahu, and Baruungoyot, across Omnogov and Nei Mongol provinces.
+Pinacosaurus (meaning 'plank lizard') was a medium-sized ankylosaur that lived during the Late Cretaceous, in what are now the Gobi Desert regions of Mongolia and northern China. Named by Gilmore in 1933, it reached an estimated length of about 5 metres and weighed around 1,000 kg, walking on four sturdy legs covered by bony armour. Fossils are known from formations including the Djadokhta, Bayan Mandahu, and Baruungoyot, across Omnogov and Nei Mongol provinces.
 
 Pinacosaurus is scientifically notable for the discovery of juvenile specimens apparently fossilised together in groups, suggesting some degree of gregarious or herding behaviour in young individuals. It belongs to Ankylosauridae within Ankylosauria, and its Mongolian occurrences have helped palaeontologists understand ankylosaur diversity across the Late Cretaceous of Asia. The genus had small nasal openings with unusual accessory openings, whose function remains debated.
 

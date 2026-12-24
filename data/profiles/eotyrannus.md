@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Tyrannosauroi
 summary: Eotyrannus lengi was an early tyrannosauroid from the Wessex Formation of the Isle of Wight. One associated partial skeleton preserves parts of the skull, vertebral column, girdles and limbs, documenting a lightly built, three-fingered relative of later tyrannosaurids.
 image:
   file: Eotyrannus 2 NT.jpg
+  credit: "Nobu Tamura ( · CC BY-SA 4.0"
 sites:
   - name: Wessex Formation
     region: Isle of Wight, England, UK

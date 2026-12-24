@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Neornithischia, Ornithopoda]
 summary: Hypsilophodon foxii was a small bipedal herbivorous ornithopod from the Wessex Formation of the Isle of Wight. Numerous skulls and skeletons, many from a restricted locality, document a lightly built runner with a stiffened tail.
 image:
   file: Hypsilophodon.jpg
+  credit: "ArthurWeasley · CC BY 2.5"
 sites:
   - name: Wessex Formation
     region: Isle of Wight, England, UK
@@ -40,7 +41,7 @@ tier: basic
 
 ## Overview
 
-Hypsilophodon foxii was a small, fleet-footed ornithopod from the Early Cretaceous of southern England (~130–120 Ma), about two metres long. For over a century it was depicted as a tree-climber — based on a misinterpretation of its foot anatomy — before modern analysis confirmed it was a fast ground-runner. Dozens of individuals from a single site on the Isle of Wight suggest it lived or gathered in groups.
+Hypsilophodon foxii was a small, fleet-footed ornithopod from the Early Cretaceous of southern England, about two metres long. For over a century it was depicted as a tree-climber — based on a misinterpretation of its foot anatomy — before modern analysis confirmed it was a fast ground-runner. Dozens of individuals from a single site on the Isle of Wight suggest it lived or gathered in groups.
 
 Hypsilophodon's self-sharpening, high-ridged cheek teeth gave it its name and allowed it to process a wide range of tough plant material. It coexisted with Baryonyx and Iguanodon in the Early Cretaceous Wessex ecosystem and represents the basal ornithopod body plan — bipedal, fast, medium-sized — that persisted from the Jurassic into the Cretaceous.
 

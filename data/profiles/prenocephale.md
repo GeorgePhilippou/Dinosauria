@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Pachycephalosauria, Pachycephalosauri
 summary: Prenocephale prenes was a dome-headed pachycephalosaurid from the Baruungoyot Formation of Mongolia, known from a skull with partial postcranium and additional cranial material.
 image:
   file: Prenocephale prenes.JPG
+  credit: "Ghedoghedo · CC BY-SA 3.0"
 sites:
   - name: Nemegt Formation
     region: Omnogov, Mongolia
@@ -47,7 +48,7 @@ tier: drafted
 
 ## Overview
 
-Prenocephale (meaning 'sloping head') was a small herbivorous pachycephalosaur from the Late Cretaceous of Mongolia, living approximately 83–66 million years ago. Named by Maryańska and Osmólska in 1974, it reached about 2.4 metres in length and is known from the Nemegt and Baruungoyot Formations of the Omnogov province. It is distinguished by its strongly domed skull with a smooth, rounded cranial surface and clusters of small nodes around the dome's margin.
+Prenocephale (meaning 'sloping head') was a small herbivorous pachycephalosaur from the Late Cretaceous of Mongolia. Named by Maryańska and Osmólska in 1974, it reached about 2.4 metres in length and is known from the Nemegt and Baruungoyot Formations of the Omnogov province. It is distinguished by its strongly domed skull with a smooth, rounded cranial surface and clusters of small nodes around the dome's margin.
 
 Prenocephale is a member of Pachycephalosauridae within Pachycephalosauria and belongs to the subgroup Eupachycephalosauria. Its thick cranial dome has been central to debates about head-butting behaviour in pachycephalosaurs—whether they engaged in intraspecific combat or used their skulls for flank-butting displays. PBDB records also tentatively indicate possible North American occurrences (New Mexico), though these may represent distinct taxa.
 
@@ -73,7 +74,7 @@ Holotype skull and partial skeleton plus referred skull material.
 
 Rich Late Cretaceous formation from which the Prenocephale type material was recovered alongside diverse dinosaur faunas.
 
-The type is late Campanian Baruungoyot Formation; a range to 66 Ma is not supported by the type species.
+The type is late Campanian Baruungoyot Formation.
 
 ## Open questions
 

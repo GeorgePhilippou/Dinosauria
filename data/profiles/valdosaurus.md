@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Dryosauridae]
 summary: Valdosaurus canaliculatus was a small dryosaurid from the Wessex Formation of the Isle of Wight, founded on paired femora with additional British material.
 image:
   file: Valdosaurus.png
+  credit: "DaCaTaraptor · CC BY-SA 4.0"
 sites:
   - name: Wessex Formation / Wealden Group
     region: Isle of Wight, England, United Kingdom
@@ -35,8 +36,9 @@ sites:
     note: Scattered Wealden outcrops across southern England attributable to Valdosaurus based on partial material.
 formations: "Wessex Formation / Wealden Group, Isle of Wight, England, United Kingdom; Hastings Beds, East Sussex, England, United Kingdom; Wealden Group (various), Southern England, United Kingdom"
 sources:
-  - cite: Barrett et al. (2011), new material and revision of Valdosaurus canaliculatus
-    doi: 10.1111/j.1475-4983.2011.01076.x
+  - cite: "Barrett et al. (2011), New material of Valdosaurus canaliculatus from the Lower Cretaceous of southern England, Special Papers in Palaeontology 86"
+  - cite: Barrett (2016), a new specimen of Valdosaurus canaliculatus from the Isle of Wight
+    doi: 10.24199/j.mmv.2016.74.04
   - cite: International Commission on Stratigraphy (2026), current numerical stage boundaries
     url: "https://stratigraphy.org/chart/"
   - cite: "Natural History Museum Dino Directory: valdosaurus"
@@ -47,7 +49,7 @@ tier: drafted
 
 ## Overview
 
-Valdosaurus ('Wealden lizard') was a small ornithopod dinosaur from the Early Cretaceous of England, living approximately 142–121 million years ago during the Berriasian–Barremian stages. Reaching about 3 metres in length, it was a bipedal herbivore known from postcranial bones, teeth, and dentary elements rather than a complete skeleton. Fossils are primarily known from the Wealden Group of southern England, with additional material tentatively referred to from Romania and Niger.
+Valdosaurus ('Wealden lizard') was a small ornithopod dinosaur from the Early Cretaceous of England. Reaching about 3 metres in length, it was a bipedal herbivore known from postcranial bones, teeth, and dentary elements rather than a complete skeleton. Fossils are primarily known from the Wealden Group of southern England, with additional material tentatively referred to from Romania and Niger.
 
 Named by Peter Galton in 1975, Valdosaurus canaliculatus is placed within Dryosauridae, a family of relatively advanced ornithopods that also includes the African and North American Dryosaurus. Its presence in both England and possibly other regions during the Early Cretaceous provides data on the global distribution of dryosaurids and their persistence from the Jurassic into the Cretaceous.
 
@@ -72,7 +74,7 @@ Valdosaurus lived in the fluvial and lagoonal environments of the Wealden Basin,
 
 Primary source of Valdosaurus material; the Isle of Wight Wealden is one of England's richest Early Cretaceous dinosaur sites.
 
-Secure Isle of Wight material is Barremian; the numerical bounds use the current International Chronostratigraphic Chart rather than the obsolete 130-125 Ma calibration.
+Secure Isle of Wight material is Barremian.
 
 ## Open questions
 

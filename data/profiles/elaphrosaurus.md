@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Ceratosauria, Noasauridae, E
 summary: Elaphrosaurus bambergi was a lightly built, long-legged bipedal elaphrosaurine from the Middle Dinosaur Member of the Tendaguru Formation. Its single partial skeleton lacks a skull and hands, so diet and head shape cannot be stated directly.
 image:
   file: Elaphrosaurus mount MfN Berlin 2018 2.jpg
+  credit: "Etemenanki3 · CC BY-SA 4.0"
 sites:
   - name: Tendaguru Formation
     region: Lindi, Tanzania
@@ -53,7 +54,7 @@ tier: drafted
 
 ## Overview
 
-Elaphrosaurus (meaning 'fleet lizard') was a lightly built ceratosaurian theropod that lived approximately 155–145 million years ago during the Late Jurassic in what is now Tanzania. Estimated at around 6.2 metres in length, it was a medium-sized but exceptionally gracile dinosaur with a long body, short hindlimbs relative to its trunk, and a shallow chest — a combination unusual for a theropod of its size. Its fossils were recovered from the world-famous Tendaguru Formation.
+Elaphrosaurus (meaning 'fleet lizard') was a lightly built ceratosaurian theropod that lived during the Late Jurassic in what is now Tanzania. Estimated at around 6.2 metres in length, it was a medium-sized but exceptionally gracile dinosaur with a long body, short hindlimbs relative to its trunk, and a shallow chest — a combination unusual for a theropod of its size. Its fossils were recovered from the world-famous Tendaguru Formation.
 
 Described by Werner Janensch in 1920, Elaphrosaurus has been subject to considerable debate about its phylogenetic placement — early researchers tentatively placed it with coelophysoids, but more recent analyses consistently support ceratosaurian affinities. It is now considered closely related to Limusaurus, a bizarre toothless ceratosaur from China, and the two together form the family Noasauridae or Elaphrosaurinae. Close phylogenetic proximity to Limusaurus — which may have been herbivorous or omnivorous — raises intriguing questions about Elaphrosaurus's own diet, since no skull material is known.
 

@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Beipiaosaurus inexpectus was a feathered therizinosaur from the Yixian Formation of Liaoning, China. Several partial skeletons preserve extensive filamentous plumage and document a relatively basal member of the long-necked, large-gutted therizinosaur lineage.
 image:
   file: Beipiaosaurus holotype fossil.png
+  credit: "Maria E. McNamara, Fucheng Zhang, Stuart L. Kearns, Patrick J. Orr, André Toulouse, Tara Foley, David W. E. Hone, Chris S. Rogers, Michael J. Benton, Diane Johnson, Xing Xu & Zhonghe Zhou · CC BY 4.0"
 sites:
   - name: Yixian Formation / Jehol Group
     region: Liaoning, China
@@ -46,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Beipiaosaurus was a medium-sized therizinosauroid theropod from the Early Cretaceous of northeastern China, approximately 126–120 million years ago (Barremian to Aptian). Found in the Yixian Formation of Liaoning Province, it reached about 2 metres in length and is distinguished by elongated, broad claws and a herbivorous or omnivorous diet unusual for theropods. Its name means 'Beipiao lizard', after the city near which it was discovered.
+Beipiaosaurus was a medium-sized therizinosauroid theropod from the Early Cretaceous of northeastern China. Found in the Yixian Formation of Liaoning Province, it reached about 2 metres in length and is distinguished by elongated, broad claws and a herbivorous or omnivorous diet unusual for theropods. Its name means 'Beipiao lizard', after the city near which it was discovered.
 
 Described by Xu, Tang, and Wang in 1999, Beipiaosaurus was among the largest dinosaurs known from direct fossil evidence of feathering at the time of its description, predating the discovery of Yutyrannus. Impressions preserved alongside skeletal remains revealed two distinct types of feather structures, including unusually elongated, broad filamentous feathers on the body. These findings were pivotal for understanding the diversity of feather types among non-avian theropods.
 

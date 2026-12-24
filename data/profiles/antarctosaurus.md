@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Neosauropod
 summary: Antarctosaurus wichmannianus was a titanosaur from the Anacleto Formation of Patagonia. Its holotype is a disarticulated collection of cranial and postcranial bones whose association is uncertain, so it cannot support a confident complete-body reconstruction.
 image:
   file: Antarctosaurus-wichmannianus-Skull-Diagram-SVG-001.svg
+  credit: "Steveoc 86 · CC BY-SA 4.0"
 sites:
   - name: Anacleto Formation (Neuquén Group)
     region: Neuquén, Argentina

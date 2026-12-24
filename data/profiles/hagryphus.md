@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Oviraptorosau
 summary: Hagryphus giganteus was a caenagnathid oviraptorosaur from the Kaiparowits Formation of Utah. The holotype consists mainly of a partial hand and associated foot fragments, so the skull, trunk and most body proportions are unknown.
 image:
   file: Hagryphus giganteus - Natural History Museum of Utah - DSC07248.JPG
+  credit: "Daderot · CC0"
 sites:
   - name: Kaiparowits Formation
     region: Utah, USA
@@ -44,7 +45,7 @@ tier: drafted
 
 ## Overview
 
-Hagryphus (meaning 'Ha's griffin', referencing the Egyptian god of the western desert) was a large omnivorous oviraptorosaurian theropod from the Late Cretaceous of Utah, USA, living approximately 83–72 million years ago. The known material is limited to a left hand, fragmentary metatarsals, and pedal phalanges, making it one of the more fragmentarily known oviraptorosaurs. Based on comparisons with the related Chirostenotes, it is estimated to have reached about 3 metres in length. It was named by Zanno and Sampson in 2005.
+Hagryphus (meaning 'Ha's griffin', referencing the Egyptian god of the western desert) was a large omnivorous oviraptorosaurian theropod from the Late Cretaceous of Utah, USA. The known material is limited to a left hand, fragmentary metatarsals, and pedal phalanges, making it one of the more fragmentarily known oviraptorosaurs. Based on comparisons with the related Chirostenotes, it is estimated to have reached about 3 metres in length. It was named by Zanno and Sampson in 2005.
 
 Hagryphus giganteus was, at the time of its description, one of the largest oviraptorosaurs known from North America. Placed within Caenagnathidae (family Caenagnathinae), it is related to Chirostenotes and other North American oviraptorosaurs. The very fragmentary nature of the holotype makes many aspects of its anatomy speculative, but the large size of its hand elements confirms it as a notably large representative of the clade on the North American continent.
 

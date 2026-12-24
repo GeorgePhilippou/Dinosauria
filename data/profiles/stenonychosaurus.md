@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Stenonychosaurus inequalis is the name applied since 2017 to troodontid skeletal material from the Dinosaur Park Formation of Alberta. A 2025 paper instead argued that it is a junior synonym of Troodon formosus and proposed a neotype for Troodon. Because that neotype requires formal ICZN action, the wiki presents both treatments rather than declaring either settled.
 image:
   file: Stenonychosaurus skeleton.jpg
+  credit: "Scott Hartman [2] · CC BY 2.5"
 sites:
   - name: Dinosaur Park Formation
     region: Alberta, Canada

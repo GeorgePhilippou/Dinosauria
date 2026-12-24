@@ -84,7 +84,7 @@ Microraptor was a small feathered dromaeosaurid from the Jiufotang Formation of 
 
 Microraptor gui was the size of a crow but carried flight feathers on all four limbs — both arms and legs — making it the strongest evidence that the evolution of flight in dinosaurs may have passed through a four-winged stage. Iridescent black plumage has been reconstructed from melanosomes preserved in its feathers, making it one of the few dinosaurs whose colour can be described with confidence.
 
-Hundreds of Microraptor specimens are known from the Yixian Formation of Liaoning, China (~125–120 Ma), making it among the most studied small dinosaurs. Stomach contents preserved in several specimens include fish, lizards and the remains of a small bird, revealing an opportunistic diet despite its tiny size.
+Hundreds of Microraptor specimens are known from the Yixian Formation of Liaoning, China, making it among the most studied small dinosaurs. Stomach contents preserved in several specimens include fish, lizards and the remains of a small bird, revealing an opportunistic diet despite its tiny size.
 
 ## Anatomy & life
 
@@ -122,7 +122,7 @@ Feather impressions and stomach contents provide direct evidence for plumage, gl
 
 Early Cretaceous Jehol lake-and-forest ecosystem.
 
-The main Jiufotang sample is Aptian, close to 120 Ma; species and localities should not be merged into a broader generic range without review.
+The main Jiufotang Formation sample is Aptian, close to 120 million years old.
 
 ## Classification
 

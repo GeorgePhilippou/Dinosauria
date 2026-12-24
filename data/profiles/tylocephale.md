@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Pachycephalosauria, Pachycephalosauri
 summary: Tylocephale gilmorei was a pachycephalosaurid from the Baruungoyot Formation of Mongolia, known from a partial skull and jaw.
 image:
   file: Tylocephale holotype skull line.png
+  credit: "PaleoNeolitic · CC BY 4.0"
 sites:
   - name: Barun Goyot Formation
     region: Ömnögovi, Mongolia

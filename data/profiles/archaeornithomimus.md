@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Ornithomimosa
 summary: "Archaeornithomimus asiaticus was an ornithomimid from the Iren Dabasu Formation of Inner Mongolia. It is known from disarticulated bones of several individuals; Uzbek material formerly called A. bissektensis is now placed in the separate genus Dzharacursor."
 image:
   file: ArchaeornithomimusAsiaticus-PaleozoologicalMuseumOfChina-May23-08.jpg
+  credit: "Captmondo · Copyrighted free use"
 sites:
   - name: Iren Dabasu Formation
     region: Nei Mongol (Inner Mongolia), China
@@ -46,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Archaeornithomimus asiaticus was an ornithomimosaurian theropod dinosaur from the Late Cretaceous of Inner Mongolia, China, and Kazakhstan, living approximately 90–72 million years ago during the Coniacian to Campanian stages. Estimated at about 3.5 metres in length, it is known from material recovered from the Iren Dabasu Formation and the Dabrazhin Formation. As its name suggests — 'ancient bird mimic' — it is considered an early member of the ornithomimid lineage.
+Archaeornithomimus asiaticus was an ornithomimosaurian theropod dinosaur from the Late Cretaceous of Inner Mongolia, China, and Kazakhstan. Estimated at about 3.5 metres in length, it is known from material recovered from the Iren Dabasu Formation and the Dabrazhin Formation. As its name suggests — 'ancient bird mimic' — it is considered an early member of the ornithomimid lineage.
 
 Named by Russell in 1972, Archaeornithomimus is classified within the family Ornithomimidae and is of significant interest as one of the more primitive and geologically older ornithomimids known. Its relatively early age and Asian distribution have made it important for reconstructing the evolutionary origins of the ornithomimid lineage, which subsequently diversified across both Asia and North America in the Late Cretaceous.
 

@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Oviraptorosauria, Oviraptori
 summary: Rinchenia mongoliensis was an oviraptorid from the Baruungoyot Formation of Mongolia, represented by a single partial skeleton with a crested skull, originally described as Oviraptor mongoliensis.
 image:
   file: Rinchenia holotype skull.jpg
+  credit: "Gregory F. Funston, Tsogtbaatar Chinzorig, Khishigjav Tsogtbaatar, Yoshitsugu Kobayashi, Corwin Sullivan & Philip J. Currie · CC BY 4.0"
 sites:
   - name: Nemegt Formation
     region: Omnogov, Mongolia
@@ -42,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Rinchenia (named in honour of Mongolian palaeontologist Rinchen Barsbold) was a small oviraptorosaur from the Late Cretaceous of Mongolia, living approximately 72–66 million years ago (Maastrichtian). Named by Barsbold in 1997, it is estimated at about 2.5 metres in length and is known from a skull and fragmentary postcranial material from the Nemegt Formation of Omnogov province. It is distinguished by a very tall, elaborate cranial crest.
+Rinchenia (named in honour of Mongolian palaeontologist Rinchen Barsbold) was a small oviraptorosaur from the Late Cretaceous of Mongolia. Named by Barsbold in 1997, it is estimated at about 2.5 metres in length and is known from a skull and fragmentary postcranial material from the Nemegt Formation of Omnogov province. It is distinguished by a very tall, elaborate cranial crest.
 
 Rinchenia belongs to Oviraptoridae within the Oviraptorosauria and is placed within the subfamily Oviraptorinae and tribe Citipatinae. Its highly developed crest is one of the most elaborate among oviraptorids and may have functioned in display or species recognition. The genus was originally described as a species of Oviraptor (O. mongoliensis) but was reclassified as a distinct genus following recognition of its unique crest morphology.
 

@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Neotheropoda]
 summary: Sarcosaurus woodi was an early neotheropod from the Lias Group of England, founded on fragmentary pelvic and hindlimb material. A modern redescription upheld a diagnosis but could not resolve its exact branch.
 image:
   file: Sarcosaurus known material.png
+  credit: "Eotyrannu5 · CC BY-SA 4.0"
 sites:
   - name: Blue Lias Formation
     region: Leicestershire, England, UK
@@ -47,7 +48,7 @@ tier: drafted
 
 ## Overview
 
-Sarcosaurus (meaning 'flesh lizard') was a small carnivorous theropod from the Early Jurassic of England, living approximately 201–193 million years ago (Hettangian–Sinemurian). Named by Andrews in 1921, it is estimated to have reached about 3 metres in length and is known from fragmentary remains—including a partial pelvis, femur, and vertebrae—from the Blue Lias and related Early Jurassic formations of Leicestershire and possibly Scotland. It is classified within Ceratosauria.
+Sarcosaurus (meaning 'flesh lizard') was a small carnivorous theropod from the Early Jurassic of England, living approximately 201–193 million years ago (Hettangian–Sinemurian). Named by Andrews in 1921, it is known from fragmentary remains—including a partial pelvis, femur, and vertebrae—from the Blue Lias and related Early Jurassic formations of Leicestershire and possibly Scotland. It is classified within Ceratosauria.
 
 Sarcosaurus is one of the few theropod body fossils known from the earliest Jurassic of Britain and contributes to understanding early theropod diversity following the end-Triassic mass extinction. Its classification within Ceratosauria is based on pelvic features, but because the material is so fragmentary the assignment is provisional. It was one of several early Jurassic predators that filled niches left by Triassic archosaurs.
 
@@ -64,7 +65,7 @@ Sarcosaurus woodi was described by Charles William Andrews in 1921 from fragment
 Fragmentary pelvis and proximal femur with limited referred bones.
 
 - The holotype is not a skeleton and preserves only limited anatomy.
-- The catalogue three-metre length is cleared because historical referrals do not securely constrain it.
+- Body length is not estimated here because historical referrals do not securely constrain it.
 
 ## Where it lived
 

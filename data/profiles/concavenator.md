@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Allosauroidea, Ca
 summary: Concavenator corcovatus was a carcharodontosaurian theropod from the Barremian Las Hoyas locality of Spain. One nearly complete articulated skeleton preserves unusually tall dorsal vertebrae and patches of scale impressions.
 image:
   file: Concavenator NT.jpg
+  credit: "Nobu Tamura · CC BY-SA 3.0"
 sites:
   - name: Las Hoyas Formation
     region: Cuenca Province, Spain

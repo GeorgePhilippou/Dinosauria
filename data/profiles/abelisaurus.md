@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Ceratosauria, Abelisauridae]
 summary: "Abelisaurus comahuensis was a large abelisaurid theropod from the Anacleto Formation of Patagonia. The genus is based on a single incomplete skull; no confidently associated postcranial skeleton is known."
 image:
   file: Abelisaurus BW.jpg
+  credit: "Nobu Tamura · CC BY 3.0"
 sites:
   - name: Anacleto Formation
     region: Neuquén Province, Patagonia, Argentina

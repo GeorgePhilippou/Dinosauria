@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, "Theropoda?"]
 summary: Eodromaeus murphi was a small, lightly built early saurischian from the Ischigualasto Formation of Argentina. Several partial skeletons, including a substantial skull and limbs, support a bipedal animal close to the origin of Theropoda, although some analyses place it just outside the theropod crown.
 image:
   file: Eodromaeus murphi.jpg
+  credit: "Kabacchi · CC BY 2.0"
 sites:
   - name: Ischigualasto Formation
     region: San Juan Province, Argentina

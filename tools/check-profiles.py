@@ -18,7 +18,7 @@ SECTIONS = ['Overview', 'Anatomy & life', 'Fossil record', 'Where it lived', 'Cl
 REQUIRED = ['name', 'species', 'period', 'diet', 'found_in', 'classification', 'summary', 'sources', 'reviewed', 'tier']
 BANNED_HOSTS = ('researchgate.net', 'academia.edu')
 JARGON = ('source-reported', 'not curated', 'band recorded', 'naming details missing', 'catalogue range', 'is cleared')
-AMERICAN = {r'\barmor': 'armour', r'\bmeters?\b': 'metre(s)', r'\bpaleontolog': 'palaeontolog', r'\bcolor': 'colour',
+AMERICAN = {r'\barmor(ed)?\b': 'armour', r'\bmeters?\b': 'metre(s)', r'\bpaleontolog': 'palaeontolog', r'\bcolor(s|ed|ful|ation)?\b': 'colour',
             r'\bcenter': 'centre', r'\bfavor': 'favour', r'\bbehavior': 'behaviour', r'\bfossilized': 'fossilised'}
 
 
@@ -73,7 +73,7 @@ def check(pid):
         warns.append('use "per cent", not %')
     for pat, fix in AMERICAN.items():
         if re.search(pat, body, re.I):
-            warns.append(f'American spelling ({pat.strip(chr(92) + "b")}) — use {fix}')
+            warns.append(f'American spelling ({re.search(r'[a-z]{3,}', pat).group()}) — use {fix}')
 
     if f.get('tier') in ('revised', 'polished'):
         if not f.get('specimens'):

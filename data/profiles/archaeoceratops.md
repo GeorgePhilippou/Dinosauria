@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ceratopsia, Neoceratopsia]
 summary: Archaeoceratops was a small early neoceratopsian from the Xinminpu Group of Gansu, China. Several partial skulls and skeletons represent two named species and document a largely bipedal animal without the elaborate horns of later ceratopsids.
 image:
   file: Archaeoceratops TambaJH.jpg
+  credit: "Palaeotaku · CC BY 4.0"
 sites:
   - name: Zhonggou Formation (Xinminbao Group)
     region: Gansu, China
@@ -46,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Archaeoceratops oshimai was a small, basal neoceratopsian dinosaur from the Early Cretaceous of north-central China, living approximately 121–110 million years ago during the Aptian to Albian stages. It was bipedal and quite small, estimated at only about 0.9 to 1.3 metres in length and roughly 10 kilograms in body mass. It had a comparatively large head with a small bony frill but no horns, and its fossils come from the Xinminbao Group of Gansu Province.
+Archaeoceratops oshimai was a small, basal neoceratopsian dinosaur from the Early Cretaceous of north-central China. It was bipedal and quite small, estimated at only about 0.9 to 1.3 metres in length and roughly 10 kilograms in body mass. It had a comparatively large head with a small bony frill but no horns, and its fossils come from the Xinminbao Group of Gansu Province.
 
 Named by Dong and Azuma in 1997, Archaeoceratops represents a basal member of Neoceratopsia and is important for understanding the early evolutionary history of the group in Asia. Its relatively primitive anatomy, combined with its Early Cretaceous age, places it among the basal neoceratopsians that preceded the evolution of the large-bodied, horn-bearing ceratopsids of the Late Cretaceous.
 

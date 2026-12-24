@@ -25,6 +25,7 @@ related:
 summary: A long-legged, ostrich-like dinosaur from the Nemegt Formation of Mongolia, set apart from its relatives by unusually strong arms and flat, straight hand claws.
 image:
   file: Anserimimus.jpg
+  credit: "Jordi Payà from Barcelona, Catalonia · CC BY-SA 2.0"
 specimens:
   - id: IGM 100/300
     label: holotype

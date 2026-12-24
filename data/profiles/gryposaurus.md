@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauroidea, Hadrosau
 summary: "Gryposaurus was a saurolophine hadrosaurid with an arched nasal profile, known from Campanian rocks of western North America. G. notabilis is represented by numerous skulls and skeletons from the Dinosaur Park Formation; other species must be kept separate because they differ in age, geography and diagnosis."
 image:
   file: Gryposaurus BW.jpg
+  credit: "Nobu Tamura · CC BY 2.5"
 sites:
   - name: Dinosaur Park Formation
     region: Alberta, Canada

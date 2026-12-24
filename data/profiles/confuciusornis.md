@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Confuciusornis sanctus was a toothless early pygostylian bird from the Jehol Biota of northeastern China. Hundreds of articulated skeletons preserve wing feathers and, in some individuals, paired ribbon-like tail feathers, allowing unusually detailed study of growth and variation.
 image:
   file: Confuciusornis male.jpg
+  credit: "Tommy from Arad · CC BY 2.0"
 sites:
   - name: Yixian Formation / Jehol Group
     region: Liaoning Province, China

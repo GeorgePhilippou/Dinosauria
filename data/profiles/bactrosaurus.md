@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ornithopoda, Hadrosauroidea
 summary: Bactrosaurus johnsoni was a non-hadrosaurid hadrosauroid from the Iren Dabasu Formation of Inner Mongolia. It is represented by disarticulated cranial and postcranial bones from numerous individuals, not by a single nearly complete skeleton.
 image:
   file: Smuggled Bactrosaurus skeleton.jpg
+  credit: "Gary Todd · CC0"
 sites:
   - name: Iren Dabasu Formation
     region: Nei Mongol (Inner Mongolia), China
@@ -47,7 +48,7 @@ tier: drafted
 
 ## Overview
 
-Bactrosaurus johnsoni was an early hadrosauroid dinosaur from the Late Cretaceous of Inner Mongolia, China, and adjacent regions of Kazakhstan and Mongolia, living approximately 90–72 million years ago during the Turonian to Campanian stages. Estimated at about 6 metres in length, it is known from skull fragments and postcranial bones of at least 12 individuals including juveniles and adults, recovered from the Iren Dabasu Formation. It is regarded as one of the most primitive hadrosaurids known.
+Bactrosaurus johnsoni was an early hadrosauroid dinosaur from the Late Cretaceous of Inner Mongolia, China, and adjacent regions of Kazakhstan and Mongolia. Estimated at about 6 metres in length, it is known from skull fragments and postcranial bones of at least 12 individuals including juveniles and adults, recovered from the Iren Dabasu Formation. It is regarded as one of the most primitive hadrosaurids known.
 
 Named by Gilmore in 1933, Bactrosaurus is classified within Hadrosauroidea as a relatively basal member of the hadrosaurid lineage. Its early age and primitive anatomy make it important for understanding the origins of the family Hadrosauridae, which went on to become one of the most diverse and abundant groups of Late Cretaceous dinosaurs. It co-occurred with Archaeornithomimus and early tyrannosauroids in the Iren Dabasu ecosystem.
 

@@ -120,7 +120,7 @@ Three distinct tooth types in one jaw and a small but complete skeleton make thi
 
 Early Jurassic semi-arid to seasonally wet environments of southern Africa.
 
-Corrected to Early Jurassic based on upper Elliot Formation stratigraphy.
+Its Early Jurassic age rests on upper Elliot Formation stratigraphy.
 
 ## Classification
 

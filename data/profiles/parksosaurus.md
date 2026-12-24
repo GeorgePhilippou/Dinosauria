@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Thescelosauridae, Thesce
 summary: Parksosaurus warrenae was a small thescelosaurid from the Horseshoe Canyon Formation of Alberta, known chiefly from one partial skeleton with an incomplete skull.
 image:
   file: ParksosaurusSkull.JPG
+  credit: "Jeyradan · Public domain"
 sites:
   - name: Horseshoe Canyon Formation
     region: Alberta, Canada
@@ -53,7 +54,7 @@ Parksosaurus is one of very few non-hadrosaurid ornithopods documented from the 
 
 Parksosaurus warrenae was described by Charles Mortram Sternberg in 1937. The material was originally collected by William Parks, whose name the genus honours. The species name warrenae honours Mrs. H.D. Warren, a patron of the Royal Ontario Museum. The holotype was found in the Horseshoe Canyon Formation, an Early Maastrichtian deposit in central Alberta.
 
-The genus has been variously placed in Hypsilophodontidae, Ornithopoda more broadly, and most recently within Thescelosauridae following the dissolution of the paraphyletic 'Hypsilophodontidae'. Its placement in Thescelosaurinae is based on shared derived characters of the skull and postcranium with Thescelosaurus. Wikipedia confirms Parksosaurus as one of the few non-hadrosaurid ornithopods from the end of the Cretaceous in North America.
+The genus has been variously placed in Hypsilophodontidae, Ornithopoda more broadly, and most recently within Thescelosauridae following the dissolution of the paraphyletic 'Hypsilophodontidae'. Its placement in Thescelosaurinae is based on shared derived characters of the skull and postcranium with Thescelosaurus. Parksosaurus is one of the few non-hadrosaurid ornithopods from the end of the Cretaceous in North America.
 
 One partial skeleton with incomplete skull and substantial postcranium.
 
@@ -65,7 +66,7 @@ One partial skeleton with incomplete skull and substantial postcranium.
 
 Early Maastrichtian fluvial deposits of central Alberta, yielding the holotype partially articulated skeleton of Parksosaurus warrenae.
 
-The relevant Horseshoe Canyon strata are early Maastrichtian, younger than the former 76-74 Ma range.
+The relevant Horseshoe Canyon strata are early Maastrichtian.
 
 ## Open questions
 

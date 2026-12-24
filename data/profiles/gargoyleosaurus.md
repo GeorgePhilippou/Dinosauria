@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria]
 summary: "Gargoyleosaurus parkpinorum was an early ankylosaur from the Morrison Formation of Wyoming. The holotype includes a partial skull and much of the front half of a skeleton with armour; additional material is limited, and the tail and complete armour arrangement are poorly known."
 image:
   file: Gargoyleosaurus.png
+  credit: "Firsfron · CC BY-SA 3.0"
 sites:
   - name: Morrison Formation
     region: Wyoming, USA
@@ -41,7 +42,7 @@ tier: drafted
 
 ## Overview
 
-Gargoyleosaurus (meaning 'gargoyle lizard') was an armoured ankylosaur dinosaur from the Late Jurassic of Wyoming, USA, living approximately 154–145 million years ago during the Kimmeridgian to Tithonian stages. Estimated at around 4 metres in length, it is one of the oldest and most primitive ankylosaurs known, providing valuable information about the early evolution of Ankylosauria. Its fossils include a skull and partial articulated postcranium, recovered from the Morrison Formation.
+Gargoyleosaurus (meaning 'gargoyle lizard') was an armoured ankylosaur dinosaur from the Late Jurassic of Wyoming, USA. Estimated at around 4 metres in length, it is one of the oldest and most primitive ankylosaurs known, providing valuable information about the early evolution of Ankylosauria. Its fossils include a skull and partial articulated postcranium, recovered from the Morrison Formation.
 
 Gargoyleosaurus parkpinorum was described by Kenneth Carpenter and colleagues in 1998. Its discovery revealed that by the Late Jurassic, ankylosaurs had already achieved a body plan broadly similar to later forms, complete with bony armour plates and a broad skull. PBDB places Gargoyleosaurus within Nodosauridae, though some analyses have placed it as a basal ankylosaur outside both Nodosauridae and Ankylosauridae, reflecting ongoing uncertainty about its precise phylogenetic position.
 

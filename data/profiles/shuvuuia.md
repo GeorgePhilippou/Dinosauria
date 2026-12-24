@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Alvarezsauria
 summary: Shuvuuia deserti was a small alvarezsaurid from Campanian Gobi formations, represented by several skulls and partial skeletons with short, powerful single-clawed forelimbs.
 image:
   file: Shuvuuia skeletal Headden.jpg
+  credit: "Jaime A. Headden ( User:Qilong ) · CC BY-SA 3.0"
 sites:
   - name: Djadokhta Formation (Ukhaa Tolgod)
     region: Ömnögovi Province, Mongolia
@@ -42,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Shuvuuia (meaning 'bird' in Mongolian) was a tiny alvarezsaurid theropod from the Late Cretaceous of Mongolia, living approximately 81–75 million years ago. It measured only about 0.6 metres in length and weighed roughly 0.5 kilograms, making it one of the smallest known non-avian dinosaurs. A well-preserved skull and postcranial skeleton reveal a highly kinetic skull with a loosely attached upper jaw — an adaptation thought to allow the snout to bow upward — and powerful, short forelimbs with a single large functional claw.
+Shuvuuia (meaning 'bird' in Mongolian) was a tiny alvarezsaurid theropod from the Late Cretaceous of Mongolia. It measured only about 0.6 metres in length and weighed roughly 0.5 kilograms, making it one of the smallest known non-avian dinosaurs. A well-preserved skull and postcranial skeleton reveal a highly kinetic skull with a loosely attached upper jaw — an adaptation thought to allow the snout to bow upward — and powerful, short forelimbs with a single large functional claw.
 
 Named by Chiappe, Norell, and Clark in 1998, Shuvuuia deserti is one of the best-known alvarezsaurids and has been central to research on alvarezsaurid feeding ecology. The combination of a kinetic skull, reduced forelimb dentition, and powerful single-digit arm is interpreted by many researchers as adaptations for myrmecophagous (ant- or termite-eating) behaviour, though this remains debated. Shuvuuia also preserves exceptional keratin and possible melanin residues, contributing to research on the biochemistry of ancient feathers.
 
@@ -61,13 +62,13 @@ Shuvuuia deserti was described in 1998 by Luis Chiappe, Mark Norell, and James C
 Several partial skeletons and skulls, with reported filament traces.
 
 - Feather-like filaments were reported with the type, although their preservation and biochemical identification have been debated.
-- The categorical omnivore label is cleared: insectivory is plausible, but direct diet evidence is absent.
+- Insectivory is plausible, but direct evidence of diet is absent.
 
 ## Where it lived
 
 Multiple Shuvuuia specimens including the holotype skull and skeleton were recovered from wind-blown Late Cretaceous sand dunes at Ukhaa Tolgod.
 
-The Djadokhta and Baruungoyot records are Campanian; the original reversed 75-81 Ma range is corrected.
+The Djadokhta and Baruungoyot records are Campanian.
 
 ## Open questions
 

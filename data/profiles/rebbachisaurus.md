@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Diplodocoid
 summary: Rebbachisaurus garasbae was a rebbachisaurid sauropod from the Kem Kem Group of Morocco, known from a prepared partial skeleton including vertebrae, scapula, humerus and ischium.
 image:
   file: Holotype material of Rebbachisaurus garasbae.jpg
+  credit: "Nizar Ibrahim, Paul C. Sereno, David J. Varricchio, David M. Martill, Didier B. Dutheil, David M. Unwin, Lahssen Baidder, Hans C. E. Larsson, Samir Zouhri, Abdelhadi Kaoukaya · CC BY 4.0"
 sites:
   - name: Kem Kem Formation
     region: Drâa-Tafilalet, Morocco
@@ -42,7 +43,7 @@ tier: drafted
 
 ## Overview
 
-Rebbachisaurus (meaning '[Aït] Rebbach lizard') was a large diplodocoid sauropod from the Early to Late Cretaceous of Morocco, living approximately 106–94 million years ago (Albian–Cenomanian). Named by René Lavocat in 1954, it is estimated to have been about 20 metres long and is known from dorsal vertebrae, a scapula, humerus, and sacrum from the Kem Kem and Gara Sbaa / Kem Kem Formations of the Drâa-Tafilalet region. It belonged to the family Rebbachisauridae within Diplodocoidea.
+Rebbachisaurus (meaning '[Aït] Rebbach lizard') was a large diplodocoid sauropod from the Early to Late Cretaceous of Morocco. Named by René Lavocat in 1954, it is estimated to have been about 20 metres long and is known from dorsal vertebrae, a scapula, humerus, and sacrum from the Kem Kem and Gara Sbaa / Kem Kem Formations of the Drâa-Tafilalet region. It belonged to the family Rebbachisauridae within Diplodocoidea.
 
 Rebbachisaurus gives its name to Rebbachisauridae, a family of Cretaceous diplodocoid sauropods with tall neural spines that may have supported a dorsal 'sail' or fat hump. The family is known from Africa, Europe, and South America, and Rebbachisaurus is significant as the namesake and a key African representative. Because the known material excludes the skull and much of the limbs, body reconstructions are largely inferential.
 

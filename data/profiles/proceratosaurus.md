@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Tyrannosauroi
 summary: Proceratosaurus bradleyi was a small early tyrannosauroid from the White Limestone Formation of England, known from one incomplete but well-preserved skull.
 image:
   file: Proceratosaurus holotype skull.jpg
+  credit: "The Trustees of the Natural History Museum, London · CC BY 4.0"
 sites:
   - name: White Limestone / Great Oolite Formation
     region: Gloucestershire, England, UK

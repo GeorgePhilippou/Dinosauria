@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Neosauropod
 summary: "Europasaurus holgeri was a small-bodied brachiosaurid from the Langenberg Quarry in northern Germany. Disarticulated remains from more than a dozen individuals span juvenile to adult growth stages; bone histology supports evolutionary dwarfing in an island environment."
 image:
   file: Europasaurus holgeri.jpg
+  credit: "Ghedoghedo · CC BY-SA 3.0"
 sites:
   - name: Süntel Formation (Langenberg Quarry)
     region: Lower Saxony, Germany

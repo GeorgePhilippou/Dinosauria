@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Caudipteryx was a small feathered oviraptorosaur from the Yixian Formation of Liaoning, China. Multiple nearly complete skeletons preserve pennaceous feathers on the arms and tail as well as gastroliths in the abdominal region.
 image:
   file: Caudipteryx zoui.jpg
+  credit: "Gareth J. Dyke and Mark A. Norell · CC BY 2.0"
 sites:
   - name: Yixian Formation
     region: Liaoning Province, China

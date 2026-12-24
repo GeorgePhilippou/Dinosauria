@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: "Chirostenotes pergracilis was a caenagnathid oviraptorosaur from the Dinosaur Park Formation of Alberta. The name is based on a pair of hands; referred jaws and partial skeletons clarify the body plan, but associations among historically named caenagnathid parts remain complex."
 image:
   file: Chirostenotes skeletal.jpg
+  credit: "Gregory Funston · CC BY 4.0"
 sites:
   - name: Dinosaur Park Formation / Belly River Group
     region: Alberta, Canada
@@ -50,7 +51,7 @@ tier: drafted
 
 ## Overview
 
-Chirostenotes was a medium-sized oviraptorosaurian theropod from the Late Cretaceous of North America, approximately 84–66 million years ago (Campanian to Maastrichtian), with fossils known from Alberta, Canada, and from Montana, Texas, and South Dakota, USA. Estimated at 1.7 to 2 metres long, it was an omnivore with distinctive narrow hands bearing long, slender fingers—reflected in its name meaning 'narrow-handed'. It belonged to the family Caenagnathidae, a group of toothless oviraptorosaurs.
+Chirostenotes was a medium-sized oviraptorosaurian theropod from the Late Cretaceous of North America, with fossils known from Alberta, Canada, and from Montana, Texas, and South Dakota, USA. Estimated at 1.7 to 2 metres long, it was an omnivore with distinctive narrow hands bearing long, slender fingers—reflected in its name meaning 'narrow-handed'. It belonged to the family Caenagnathidae, a group of toothless oviraptorosaurs.
 
 Described by Charles Gilmore in 1924, Chirostenotes has a complex taxonomic history because its hands, feet, and skull were initially described as separate genera (Chirostenotes for the hands, Macrophalangia for the feet, and Caenagnathus for the skull). With 28 PBDB occurrences across multiple North American formations, it is one of the better-represented caenagnathids, though its large number of referred specimens reflects historical over-lumping of material.
 

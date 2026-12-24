@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, "Titanosaur
 summary: "Janenschia robusta was a large sauropod from the Upper Dinosaur Member of the Tendaguru Formation in Tanzania. The genus is securely based on a partial hindlimb and associated tail material; many bones historically referred to it have since been reassigned or regarded as indeterminate."
 image:
   file: Janenschia.jpg
+  credit: "FunkMonk · CC BY-SA 3.0"
 sites:
   - name: Tendaguru Formation
     region: Lindi Region, Tanzania

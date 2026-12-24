@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Iguanodontia, Hadrosauro
 summary: "Fukuisaurus tetoriensis was a herbivorous non-hadrosaurid hadrosauroid from Japans Kitadani Formation. The name was founded on associated skull bones, with additional quarry material providing a partial skeleton; the familiar full mount contains reconstructed elements."
 image:
   file: Fukuisaurus skeletal mount.jpg
+  credit: "★Kumiko★ · CC BY-SA 2.0"
 sites:
   - name: Kitadani Formation
     region: Fukui Prefecture, Japan
@@ -67,7 +68,7 @@ The Kitadani Formation preserves a snapshot of an Early Cretaceous island enviro
 
 The only known locality; skull material discovered alongside theropod fossils including Fukuiraptor, documenting the Early Cretaceous ecosystem of Fukui.
 
-The reviewed range follows the Aptian Kitadani Formation rather than the former 121-99 Ma profile span.
+Its age follows that of the Aptian Kitadani Formation.
 
 ## Open questions
 

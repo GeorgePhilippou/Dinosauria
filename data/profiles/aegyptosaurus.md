@@ -24,6 +24,7 @@ classification:
 summary: Aegyptosaurus baharijensis was a titanosaur from Cenomanian rocks of Egypt. Its name-bearing bones were fragmentary and were destroyed during the Second World War, so much of its diagnosis now depends on Stromer's descriptions and illustrations.
 image:
   file: Aegyptosaurus.png
+  credit: "IJReid · CC BY 4.0"
 sites:
   - name: Baharije Formation
     region: Matruh, Egypt

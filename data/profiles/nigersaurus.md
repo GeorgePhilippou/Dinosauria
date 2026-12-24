@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Diplodocoid
 summary: Nigersaurus taqueti was a rebbachisaurid sauropod from the Elrhaz Formation of Niger, represented by multiple partial skeletons and unusually complete, delicate skull material.
 image:
   file: Nigersaurus BW.jpg
+  credit: "Nobu Tamura · CC BY 3.0"
 sites:
   - name: "Elrhaz Formation — Gadoufaoua"
     region: Agadez Region, Niger
@@ -64,7 +65,7 @@ The extraordinary dental battery with over 500 teeth and the wide straight-edged
 
 Early Cretaceous North African river and floodplain ecosystem alongside Suchomimus and Sarcosuchus.
 
-The Elrhaz Formation is Aptian-Albian; the age remains formation-level rather than a precise 115-105 Ma lifespan.
+The Elrhaz Formation is Aptian–Albian; its age cannot yet be narrowed further.
 
 ## Open questions
 

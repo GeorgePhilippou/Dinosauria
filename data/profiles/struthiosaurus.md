@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Nodosaurid
 summary: Struthiosaurus was a small European nodosaurid represented by three named species and numerous fragmentary specimens from Austria, Hungary, Romania and France.
 image:
   file: Struthiosaurus (8062141412).jpg
+  credit: "Gyik Toma (Tommy the paleobear) from Romania · CC BY 2.0"
 sites:
   - name: Gosau Group deposits
     region: Austria (Campanian)
@@ -45,7 +46,7 @@ tier: drafted
 
 ## Overview
 
-Struthiosaurus (meaning 'ostrich lizard') was a small nodosaurid ankylosaur from the Late Cretaceous of Europe, living approximately 83–75 million years ago. It reached about 2.5 metres in length — considerably smaller than most ankylosaurs — and has been found across a wide area including Austria, France, Romania, and Spain. Named by Bunzel in 1871, it is one of the oldest scientifically described ankylosaurs and the best-known ankylosaur from Europe.
+Struthiosaurus (meaning 'ostrich lizard') was a small nodosaurid ankylosaur from the Late Cretaceous of Europe. It reached about 2.5 metres in length — considerably smaller than most ankylosaurs — and has been found across a wide area including Austria, France, Romania, and Spain. Named by Bunzel in 1871, it is one of the oldest scientifically described ankylosaurs and the best-known ankylosaur from Europe.
 
 The diminutive size of Struthiosaurus is widely attributed to insular dwarfism: during the Late Cretaceous, much of what is now central and southern Europe was an archipelago of islands in the Tethys Sea, and island populations frequently evolve reduced body sizes due to limited resources. Struthiosaurus was likely protected by bony armour including cervical half-rings and dorsal osteoderms, compensating for its small stature against predators. Its long taxonomic history is complicated by fragmentary material from multiple localities.
 

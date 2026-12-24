@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Oviraptorosau
 summary: "The Mongolian oviraptorid long known as Ingenia yanshini was renamed Ajancingenia because Ingenia was preoccupied, and has subsequently been combined as Heyuannia yanshini by some analyses. It is represented by a partial skull and skeleton from the Baruungoyot Formation; this page must explain the nomenclatural and phylogenetic disagreement."
 image:
   file: Holotype block of Heyuannia huangi.png
+  credit: "Rui Qiu1, Yanli Du2, Zhiqing Huang2, Xufeng Zhu1, Xiaoli Yang2, Qiang Wang3, Xiaolin Wang · CC BY 4.0"
 sites:
   - name: Dalangshan Formation (Dongyuan)
     region: Guangdong, China
@@ -46,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Heyuannia is a genus of oviraptorid dinosaur from the Late Cretaceous of China and Mongolia, living approximately 83–66 million years ago. It is notable as the first oviraptorid found in China; most other members of the family are known from Mongolia. Two species are recognised: H. huangi from the Dalangshan Formation of Guangdong, described by Lü in 2003, and H. yanshini (originally named Ingenia by Barsbold in 1981 from the Barun Goyot Formation of Mongolia). The animal reached about 2 metres in length and was likely omnivorous.
+Heyuannia is a genus of oviraptorid dinosaur from the Late Cretaceous of China and Mongolia. It is notable as the first oviraptorid found in China; most other members of the family are known from Mongolia. Two species are recognised: H. huangi from the Dalangshan Formation of Guangdong, described by Lü in 2003, and H. yanshini (originally named Ingenia by Barsbold in 1981 from the Barun Goyot Formation of Mongolia). The animal reached about 2 metres in length and was likely omnivorous.
 
 The taxonomic history of Heyuannia is complex: H. yanshini was originally placed in the separate genus Ingenia and later briefly renamed Ajancingenia in 2013 before ethical concerns about the author of that name led to the current arrangement. The genus belongs to the subfamily Heyuanninae (or Ingeniinae) within Oviraptoridae, a group of toothless, beaked theropods. Heyuannia contributes to understanding of oviraptorid diversity and the geographic extent of the family across East Asia.
 
@@ -72,7 +73,7 @@ The Dalangshan Formation records Late Cretaceous terrestrial environments in sou
 
 The source of H. huangi holotype material, making this one of the southernmost known oviraptorid localities.
 
-Corrected from a 72-68 Ma range to the older Campanian Baruungoyot record; the formation is not securely late Maastrichtian.
+The Baruungoyot Formation record is Campanian and is not securely late Maastrichtian.
 
 ## Open questions
 

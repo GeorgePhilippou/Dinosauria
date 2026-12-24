@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Neosauropod
 summary: Haplocanthosaurus was a moderately large quadrupedal herbivorous sauropod from the Morrison Formation of the western United States. Several incomplete skeletons represent H. priscus and H. delfsi, but skull material is extremely limited and no single specimen is complete.
 image:
   file: Haplocanthosaurus in Cleveland Museum of Natural History.jpg
+  credit: "Erik Drost · CC BY 2.0"
 sites:
   - name: Morrison Formation
     region: Colorado, USA
@@ -49,7 +50,7 @@ tier: drafted
 
 ## Overview
 
-Haplocanthosaurus (meaning 'simple-spined lizard') was a large herbivorous sauropod dinosaur from the Late Jurassic of the western United States, living approximately 155–142 million years ago. Known from the Morrison Formation of Colorado, Wyoming, Utah, and Montana, it reached an estimated length of up to 21.5 metres, placing it among the larger sauropods of its time. It lacked the bifurcated (forked) vertebral spines found in diplodocids, giving rise to its name. The genus was described by John Bell Hatcher in 1903.
+Haplocanthosaurus (meaning 'simple-spined lizard') was a large herbivorous sauropod dinosaur from the Late Jurassic of the western United States. Known from the Morrison Formation of Colorado, Wyoming, Utah, and Montana, it reached an estimated length of up to 21.5 metres, placing it among the larger sauropods of its time. It lacked the bifurcated (forked) vertebral spines found in diplodocids, giving rise to its name. The genus was described by John Bell Hatcher in 1903.
 
 Haplocanthosaurus is placed within Diplodocoidea by the PBDB, though its precise position within the Morrison sauropod fauna has been debated — some analyses have placed it closer to the base of Macronaria or even as a basal eusauropod. Its relatively primitive vertebral structure compared to the more derived diplodocids and camarasaurids makes it informative for understanding sauropod diversity in the Morrison ecosystem. Because skulls are unknown for this genus, reconstructions of the head are based on related taxa.
 

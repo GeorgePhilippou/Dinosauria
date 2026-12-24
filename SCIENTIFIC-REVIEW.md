@@ -1,6 +1,6 @@
 # Dinosauria scientific review ledger
 
-Updated: 2026-07-16
+Updated: 2026-12-24
 
 - Profiles: 328
 - Fully reviewed against primary/authoritative sources: 299

@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Iguanodontia, Hadrosauro
 summary: Jinzhousaurus yangi was a basal hadrosauroid from the Yixian Formation of Liaoning, China. The holotype is a largely complete articulated skeleton with a skull, although the specimen is flattened and some bones are obscured or damaged.
 image:
   file: Jinzhousaurus yangi.JPG
+  credit: "Laikayiu · CC BY-SA 3.0"
 sites:
   - name: Yixian Formation (Jehol Group)
     region: Liaoning, China

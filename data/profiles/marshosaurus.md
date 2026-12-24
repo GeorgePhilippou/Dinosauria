@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae]
 summary: Marshosaurus bicentesimus was a medium-sized theropod from the Morrison Formation, founded on a partial left ilium. Referred cranial and postcranial bones are fragmentary and not all are securely associated.
 image:
   file: Marshosaurus bicentissimus skull cast - Natural History Museum of Utah - DSC07218.JPG
+  credit: "Daderot · CC0"
 sites:
   - name: Morrison Formation (Cleveland-Lloyd Quarry)
     region: Emery County, Utah, USA
@@ -65,7 +66,7 @@ Marshosaurus inhabited the Late Jurassic Morrison Formation, one of the richest 
 
 The Cleveland-Lloyd Dinosaur Quarry is one of the most productive Jurassic dinosaur sites in the world; Marshosaurus material was recovered from its dense bone accumulation.
 
-The Morrison occurrences are Late Jurassic; the 154-142 Ma range extends too young into the Cretaceous.
+The Morrison Formation occurrences are all Late Jurassic.
 
 ## Classification
 

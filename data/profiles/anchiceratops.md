@@ -16,6 +16,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ceratopsia, Ceratopsidae, C
 summary: Anchiceratops ornatus was a chasmosaurine ceratopsid from the Horseshoe Canyon Formation of Alberta. Multiple skulls and some partial skeletons document a short, ornamented frill, but proposed additional species and sexual differences are not securely supported.
 image:
   file: Anchiceratops UMMNH.jpg
+  credit: "Jonathan Chen · CC BY-SA 4.0"
 sites:
   - name: Horseshoe Canyon / Edmonton formations
     region: Alberta, Canada
@@ -44,7 +45,7 @@ tier: basic
 
 Anchiceratops was a chasmosaurine ceratopsid from Alberta, Canada, living near the end of the Cretaceous. It had the familiar chasmosaurine plan of long brow horns and a large frill, with a rectangular frill margin ornamented by coarse triangular projections.
 
-About a dozen skulls have been attributed to the genus, making it better represented than many of the imported profiles. PBDB lists records from the Horseshoe Canyon / Edmonton and St. Mary River formations, spanning late Campanian to early Maastrichtian time.
+About a dozen skulls have been attributed to the genus, making it better represented than many other ceratopsids. PBDB lists records from the Horseshoe Canyon / Edmonton and St. Mary River formations, spanning late Campanian to early Maastrichtian time.
 
 ## Anatomy & life
 

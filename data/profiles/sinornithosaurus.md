@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Dromaeosaurid
 summary: Sinornithosaurus was a small feathered microraptorine from the Yixian Formation, known from several articulated skeletons including skulls.
 image:
   file: Sinornithosaurus millenii 2.JPG
+  credit: "Laikayiu · CC BY-SA 3.0"
 sites:
   - name: Yixian Formation (Jianshangou beds)
     region: Liaoning Province, China

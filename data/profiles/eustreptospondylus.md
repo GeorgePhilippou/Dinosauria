@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Megalosauroidea, 
 summary: Eustreptospondylus oxoniensis was a megalosaurid theropod from the Oxford Clay Formation of England. It is founded on one relatively complete but still incomplete subadult skeleton with a partial skull, recovered from marine sediment after its carcass was transported offshore.
 image:
   file: Eustreptospondylus skeleton (incomplete skull).JPG
+  credit: "Original uploader was Ballista at en.wikipedia · CC BY-SA 3.0"
 sites:
   - name: Oxford Clay Formation
     region: Oxfordshire, England, UK

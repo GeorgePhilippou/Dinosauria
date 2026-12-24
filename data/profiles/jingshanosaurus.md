@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropodiformes]
 summary: Jingshanosaurus xinwaensis was a large bipedal-to-facultatively quadrupedal sauropodiform from the Lower Lufeng Formation of Yunnan, China. A skull and substantial skeleton diagnose the genus, and a modern cranial revision synonymized Chuxiongosaurus lufengensis with it.
 image:
   file: Jingshanosaurus xinwaensis.jpg
+  credit: "FarleyKatz · CC BY-SA 4.0"
 sites:
   - name: Lufeng Formation
     region: Yunnan, China
@@ -39,7 +40,7 @@ tier: drafted
 
 ## Overview
 
-Jingshanosaurus (meaning 'Jingshan lizard') was a large herbivorous prosauropod dinosaur from the Early Jurassic of China, living approximately 201–199 million years ago during the Hettangian stage. Known from a complete skeleton and skull from the Lufeng Formation of Yunnan Province, it reached an estimated 5 metres in length. It was named by Zhang Yihong and Yang Zhongjian in 1995. Jingshanosaurus is considered one of the last of the prosauropod lineage.
+Jingshanosaurus (meaning 'Jingshan lizard') was a large herbivorous prosauropod dinosaur from the Early Jurassic of China. Known from a complete skeleton and skull from the Lufeng Formation of Yunnan Province, it reached an estimated 5 metres in length. It was named by Zhang Yihong and Yang Zhongjian in 1995. Jingshanosaurus is considered one of the last of the prosauropod lineage.
 
 Jingshanosaurus is placed within Prosauropoda > Plateosauria, the group of large-bodied early sauropodomorphs that flourished in the Late Triassic and Early Jurassic before being replaced by true sauropods. The Lufeng Formation is one of the most important Early Jurassic dinosaur assemblages in the world, also yielding Lufengosaurus and other prosauropods. The complete nature of the Jingshanosaurus specimen makes it one of the most informative prosauropods for understanding the anatomy of the group at the transition into the Jurassic.
 
@@ -65,7 +66,7 @@ The Lufeng Formation records a semi-arid to sub-humid lake and river environment
 
 A world-class Early Jurassic dinosaur site that has produced multiple prosauropod genera; the complete Jingshanosaurus skeleton was collected here.
 
-Lower Lufeng units are Early Jurassic; a narrow 205-190 Ma headline overstates their dating precision.
+The lower Lufeng units are Early Jurassic, but cannot be dated precisely.
 
 ## Open questions
 

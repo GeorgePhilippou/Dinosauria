@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Neotheropoda]
 summary: "Cryolophosaurus ellioti was a large early neotheropod from the Hanson Formation of Antarctica. The principal specimen preserves a partial skull with a distinctive transverse crest and an incomplete postcranial skeleton; it is Early Jurassic, not Middle Jurassic."
 image:
   file: Cryolophosaurus skeletal mount.jpg
+  credit: "Jens Lallensack · CC BY-SA 4.0"
 sites:
   - name: Hanson Formation
     region: Beardmore Glacier area, Antarctica
@@ -46,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Cryolophosaurus was a large theropod dinosaur from the Early Jurassic of Antarctica, approximately 200–182 million years ago (Sinemurian to Pliensbachian), found in the Hanson Formation. Estimated at about 8 metres in length and around 500 kilograms in weight, it was one of the earliest large carnivorous dinosaurs known. Its name, 'frozen crested lizard', references both its Antarctic provenance and the distinctive curved, transverse bony crest on top of its skull.
+Cryolophosaurus was a large theropod dinosaur from the Early Jurassic of Antarctica, found in the Hanson Formation. Estimated at about 8 metres in length and around 500 kilograms in weight, it was one of the earliest large carnivorous dinosaurs known. Its name, 'frozen crested lizard', references both its Antarctic provenance and the distinctive curved, transverse bony crest on top of its skull.
 
 Named by William Hammer and William Hickerson in 1994 from a partial skeleton recovered during a 1991 Antarctic expedition, Cryolophosaurus elliotti is placed within Tetanurae and possibly within an early branch of Carnosauria or as a basal tetanuran. Its discovery demonstrated that large theropods had already evolved complex cranial ornamentation by the Early Jurassic, and it remains one of the most important theropod discoveries from the Southern Hemisphere.
 

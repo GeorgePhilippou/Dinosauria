@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, incertae sedis]
 summary: "Saurophaganax maximus is retained here as a historical name, not as a securely established giant allosaurid. A 2024 specimen-level reassessment found that material formerly grouped under the name is chimeric: the name-bearing neural arch could not be confidently identified as theropod and may be sauropod, while diagnosable theropod bones were named Allosaurus anax."
 image:
   file: Saurophaganax maximus (holotype, OMNH 112).png
+  credit: "A. D. Danison, M. J. Wedel, D. E. Barta, H. N. Woodward, H. M. Flora, A. H. Lee & E. Snively · CC BY 4.0"
 sites:
   - name: Morrison Formation (Cleveland-Lloyd quarry region)
     region: Oklahoma, USA

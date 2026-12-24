@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Ceratosauria, Abelisauroidea
 summary: Rugops primus was an abelisaurid theropod from the Echkar Formation of Niger, known from one partial skull and associated fragments rather than a skeleton.
 image:
   file: Rugops skull.jpg
+  credit: "Ryan Somma from Occoquan, USA · CC BY 2.0"
 sites:
   - name: Echkar / Tegama Formation
     region: Agadez, Niger

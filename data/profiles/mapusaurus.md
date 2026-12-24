@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Allosauroidea, Ca
 summary: Mapusaurus roseae was a giant carcharodontosaurid from the Huincul Formation of Argentina, known from a monospecific bonebed containing disarticulated remains of at least seven individuals of different sizes.
 image:
   file: Mapusaurus.jpg
+  credit: "Kabacchi · CC BY 2.0"
 sites:
   - name: Huincul Formation (Cañadón del Gato)
     region: Neuquén Province, Argentina

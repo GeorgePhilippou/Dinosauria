@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: "Nothronychus was a derived therizinosaur from the Turonian of the western United States, represented by two species known from partial postcranial skeletons; N. graffami also preserves more complete axial and girdle anatomy."
 image:
   file: Nothronychus BW.jpg
+  credit: "Nobu Tamura · CC BY 3.0"
 sites:
   - name: Moreno Hill Formation
     region: Catron County, New Mexico, USA
@@ -69,7 +70,7 @@ The large manual claws and herbivorous theropod proportions confirm its therizin
 
 Late Cretaceous of the southwestern United States, in a coastal plain setting near the Western Interior Seaway.
 
-Both named species are Turonian, around 93-90 Ma; the genus is not limited to a single 91 Ma point.
+Both named species are Turonian, around 93-90 Ma.
 
 ## Open questions
 

@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Eusauropoda
 summary: Datousaurus bashanensis was a quadrupedal herbivorous sauropod from the Lower Shaximiao Formation of Sichuan, China. It is known from incomplete associated skeletons, including cranial material, but still lacks a comprehensive modern redescription.
 image:
   file: Datousaurus.jpg
+  credit: "Finblanco · Public domain"
 sites:
   - name: Lower Shaximiao Formation
     region: Sichuan Province, China

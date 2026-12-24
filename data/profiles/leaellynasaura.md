@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Neornithischia, "Ornithopoda?"]
 summary: "Leaellynasaura amicagraphica was a small neornithischian from the Eumeralla Formation of Victoria, Australia. Secure material is centred on an incomplete skull and referred maxillary remains; the long-tailed postcranial skeletons often illustrated as Leaellynasaura cannot currently be referred to the genus with confidence."
 image:
   file: Leaellynasaura-amicagraphica-dinosaur-skull-holotype-p-185991-1330043-large.jpg
+  credit: "Benjamin Healley · Museums Victoria · CC BY 4.0"
 sites:
   - name: Eumeralla Formation (Dinosaur Cove)
     region: Victoria, Australia

@@ -111,7 +111,7 @@ Because the material comes from separate finds with no overlapping skeleton, the
 Giant claws and related therizinosaur skeletons support its unusual herbivorous/omnivorous theropod body plan.
 
 - No complete skull or skeleton is known.
-- Herbivory is inferred from close relatives; the five-tonne catalogue mass is too precise for the fragmentary material and is removed.
+- Herbivory is inferred from close relatives; the fragmentary material cannot support a precise body mass.
 
 ## Where it lived
 

@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Neornithischia]
 summary: Enigmacursor mollyborthwickae was a small bipedal neornithischian from the Morrison Formation of Colorado. It is known from one associated but incomplete skeleton, including much of the limbs, pelvis and vertebral column but no complete skull.
 image:
   file: Skeletal and life reconstruction of Enigmacursor.jpg
+  credit: "Maidment and Barrett (2025) · CC BY 4.0"
 sites:
   - name: Morrison Formation
     region: Colorado, USA
@@ -41,7 +42,7 @@ tier: drafted
 
 ## Overview
 
-Enigmacursor (meaning 'mysterious runner') was a small herbivorous ornithischian dinosaur that lived during the Late Jurassic period, approximately 152–145 million years ago, in what is now Colorado, USA. Estimated at roughly 1.8 metres in length, it had long, slender hindlimbs suited for running and inhabited the floodplains of the Morrison Formation alongside iconic contemporaries such as Diplodocus, Allosaurus, and Stegosaurus. The type specimen is unusually complete for a small Morrison ornithischian, though the skull remains unknown.
+Enigmacursor (meaning 'mysterious runner') was a small herbivorous ornithischian dinosaur that lived during the Late Jurassic period, in what is now Colorado, USA. Estimated at roughly 1.8 metres in length, it had long, slender hindlimbs suited for running and inhabited the floodplains of the Morrison Formation alongside iconic contemporaries such as Diplodocus, Allosaurus, and Stegosaurus. The type specimen is unusually complete for a small Morrison ornithischian, though the skull remains unknown.
 
 Enigmacursor mollyborthwickae was described by Maidment and Barrett in 2025, making it one of the most recently named dinosaurs in this dataset. It is placed within Neornithischia but lacks assignment to a more specific family, reflecting genuine uncertainty about its relationships to other small ornithischians. Its discovery adds to the growing understanding of Morrison Formation neornithischian diversity, a group historically overshadowed by the formation's more spectacular sauropods and theropods.
 

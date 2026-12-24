@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ceratopsia, Neoceratopsia]
 summary: Liaoceratops yanzigouensis was a small early neoceratopsian from the Lujiatun beds of the Yixian Formation in Liaoning, China. Several skulls and partial skeletons show an early stage in the evolution of the ceratopsian frill and cheek region.
 image:
   file: Liaoceratops skull.jpg
+  credit: "Jonathan Chen · CC BY 4.0"
 sites:
   - name: Yixian Formation
     region: Liaoning Province, China
@@ -44,7 +45,7 @@ tier: drafted
 
 ## Overview
 
-Liaoceratops was a small basal neoceratopsian dinosaur that lived during the Early Cretaceous, approximately 130–125 million years ago, in what is now Liaoning Province, northeastern China. It was a diminutive animal, estimated at less than 1 metre in length, with a small frill and incipient horn-like structures that represent very early stages in the evolution of the elaborate head ornamentation seen in later ceratopsians. The type species is Liaoceratops yanzigouensis.
+Liaoceratops was a small basal neoceratopsian dinosaur that lived during the Early Cretaceous, in what is now Liaoning Province, northeastern China. It was a diminutive animal, estimated at less than 1 metre in length, with a small frill and incipient horn-like structures that represent very early stages in the evolution of the elaborate head ornamentation seen in later ceratopsians. The type species is Liaoceratops yanzigouensis.
 
 Described in 2002 by Xu Xing and colleagues, Liaoceratops is significant for illuminating the early evolutionary history of ceratopsian dinosaurs in Asia. The discovery of two nearly complete skulls provided unusually detailed anatomical information for such an early ceratopsian, and its characteristics suggest that the frill and horn-like features that define more derived ceratopsians began to evolve in Asia during the Early Cretaceous, long before the elaborately horned forms appeared in North America.
 

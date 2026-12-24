@@ -99,7 +99,7 @@ parked:
 
 Ampelosaurus atacis was an early Maastrichtian titanosaur from the Bellevue bonebed in southern France. The holotype is three connected dorsal vertebrae, while abundant referred material includes other vertebrae, girdle and limb bones, teeth and several forms of osteoderm. The bonebed contains multiple individuals, but not every titanosaur bone from Bellevue can automatically be assigned to Ampelosaurus.
 
-Ampelosaurus atacis was a titanosaurian sauropod from the Late Cretaceous of southern France and Spain, living approximately 71–66 million years ago. Estimated at about 15 metres in length, it is known from teeth, postcranial bones, and notably osteoderms — bony dermal armour — preserved in the Marnes Rouges Inférieures Formation of the Aude region. It inhabited the coastal lowlands of the Ibero-Armorican island landmass during the final stages of the Cretaceous.
+Ampelosaurus atacis was a titanosaurian sauropod from the Late Cretaceous of southern France and Spain. Estimated at about 15 metres in length, it is known from teeth, postcranial bones, and notably osteoderms — bony dermal armour — preserved in the Marnes Rouges Inférieures Formation of the Aude region. It inhabited the coastal lowlands of the Ibero-Armorican island landmass during the final stages of the Cretaceous.
 
 Named by Le Loeuff in 1995, Ampelosaurus is classified within Lirainosaurinae, a group of European titanosaurs. The presence of osteoderms in an otherwise modestly-sized titanosaur makes it a valuable taxon for studying the evolution of armour in sauropods. It is one of the best-known European Late Cretaceous sauropods, with material recovered from multiple sites in France and Spain.
 

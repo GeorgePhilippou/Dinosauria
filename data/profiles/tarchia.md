@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Ankylosaur
 summary: Tarchia kielanae was an ankylosaurid from the Baruungoyot Formation, founded on a skull and limited postcranial material. Numerous specimens historically called Tarchia have been redistributed among species and genera.
 image:
   file: Dinosauria - Saichania 02.jpg
+  credit: "Tylwyth Eldar · CC BY-SA 4.0"
 sites:
   - name: Nemegt Formation
     region: Ömnögovi Province, Mongolia

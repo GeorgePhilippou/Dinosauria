@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Eusauropoda
 summary: Cetiosaurus oxoniensis was a basal eusauropod from the Great Oolite Group of England. Several partial postcranial skeletons collectively document a large, robust quadruped, but skull remains are extremely limited and older species assignments are taxonomically confused.
 image:
   file: Cetiosaurus mount.jpg
+  credit: "Paul Stainthorp from United Kingdom · CC BY-SA 2.0"
 sites:
   - name: Rutland Formation / Great Oolite Group
     region: England, UK
@@ -55,7 +56,7 @@ tier: drafted
 
 ## Overview
 
-Cetiosaurus was a large eusauropod dinosaur from the Middle Jurassic of England and possibly France, approximately 174–165 million years ago (Aalenian to Bathonian), making it one of the best-known Jurassic sauropods from Britain. Reaching an estimated 18 metres in length, it was a massive, quadrupedal herbivore with a long neck and tail. Its name, meaning 'whale lizard', was given because its bones were initially mistaken by early researchers for those of a giant marine animal.
+Cetiosaurus was a large eusauropod dinosaur from the Middle Jurassic of England and possibly France, making it one of the best-known Jurassic sauropods from Britain. Reaching an estimated 18 metres in length, it was a massive, quadrupedal herbivore with a long neck and tail. Its name, meaning 'whale lizard', was given because its bones were initially mistaken by early researchers for those of a giant marine animal.
 
 Named by John Phillips in 1871, with earlier material described by Richard Owen in 1841, Cetiosaurus was one of the first sauropods to be scientifically studied and holds a place in the early history of palaeontology. It is placed within the Cetiosauridae, an early-diverging eusauropod family. With 30 PBDB occurrences across England, Morocco, Spain, and France, Cetiosaurus-referred material has a wide geographic spread, though some referrals may be erroneous or involve distinct taxa.
 

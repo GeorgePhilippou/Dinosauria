@@ -16,6 +16,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Ankylosaur
 summary: "Cedarpelta bilbeyhallorum was an ankylosaurid from the Mussentuchit Member of the Cedar Mountain Formation of Utah. Disarticulated skulls, armour and postcranial bones from more than one individual collectively document the animal; no single complete skeleton is known."
 image:
   file: Cedarpelta.jpg
+  credit: "ケラトプスユウタ · CC BY-SA 4.0"
 sites:
   - name: Cedar Mountain Formation / Dakota Group
     region: Utah, USA
@@ -43,7 +44,7 @@ tier: drafted
 
 ## Overview
 
-Cedarpelta was a large ankylosaurid dinosaur from the Early Cretaceous of North America, approximately 121–100 million years ago (Aptian to Albian), found in the Cedar Mountain Formation of Utah, USA. Estimated at about 10 metres in length, it was one of the largest ankylosaurs of its time in North America. Its name means 'Cedar Mountain Formation shield', referencing its discovery horizon and the body armour characteristic of ankylosaurs.
+Cedarpelta was a large ankylosaurid dinosaur from the Late Cretaceous of North America, found in the Cedar Mountain Formation of Utah, USA. Estimated at about 10 metres in length, it was one of the largest ankylosaurs of its time in North America. Its name means 'Cedar Mountain Formation shield', referencing its discovery horizon and the body armour characteristic of ankylosaurs.
 
 Named by Carpenter, Kirkland, Burge, and Bird in 2001, Cedarpelta is known from a skull and partial skeleton. Importantly, the skull morphology led researchers to reconsider the classification of some other ankylosaur taxa. As an ankylosaurid from the Cedar Mountain Formation—a unit deposited during a key interval of North American dinosaur diversification—Cedarpelta contributes to understanding the temporal and biogeographic patterns of ankylosaur evolution.
 

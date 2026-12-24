@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Iguanodontia, Hadrosauro
 summary: Gilmoreosaurus mongoliensis was a non-hadrosaurid hadrosauroid from the Iren Dabasu Formation of Inner Mongolia. The species is represented by disarticulated bones from several individuals, including skull, vertebral and limb elements, but no single complete skeleton.
 image:
   file: Dans l'ombre des dinosaures - Gilmareasaurus - 001.jpg
+  credit: "Thesupermat · CC BY-SA 3.0"
 sites:
   - name: Iren Dabasu Formation
     region: Inner Mongolia, China

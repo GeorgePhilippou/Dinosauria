@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Massopoda, Riojasaurid
 summary: "Riojasaurus incertus was a large non-sauropodan sauropodomorph from the Los Colorados Formation of Argentina, known from several partial skeletons; cranial material is limited and not associated with every skeleton."
 image:
   file: Riojasaurus NT.jpg
+  credit: "Nobu Tamura · CC BY-SA 4.0"
 sites:
   - name: Los Colorados Formation
     region: La Rioja Province, Argentina
@@ -38,7 +39,7 @@ tier: basic
 
 ## Overview
 
-Riojasaurus incertus was a large Late Triassic prosauropod from the Ischigualasto-Villa Unión Basin of Argentina (~216–203 Ma), reaching about 10 metres — making it one of the largest dinosaurs of the Triassic. Unlike Plateosaurus, which was a biped, Riojasaurus shows adaptations for quadrupedal locomotion: its limb bones are denser and more pillar-like, suggesting it habitually walked on all fours.
+Riojasaurus incertus was a large Late Triassic prosauropod from the Ischigualasto-Villa Unión Basin of Argentina, reaching about 10 metres — making it one of the largest dinosaurs of the Triassic. Unlike Plateosaurus, which was a biped, Riojasaurus shows adaptations for quadrupedal locomotion: its limb bones are denser and more pillar-like, suggesting it habitually walked on all fours.
 
 As one of the largest Early Mesozoic herbivores, Riojasaurus demonstrates that prosauropods rapidly evolved large body sizes after the origin of the dinosaur lineage — filling ecological roles vacated by the declining non-dinosaurian megaherbivores (rhynchosaurs, dicynodonts) of the Triassic.
 

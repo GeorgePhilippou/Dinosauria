@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria]
 summary: Ornitholestes hermanni was a small coelurosaurian theropod from the Morrison Formation, known primarily from one incomplete but articulated skeleton with a crushed skull.
 image:
   file: Ornitholestes BW.jpg
+  credit: "ArthurWeasley · CC BY 2.5"
 sites:
   - name: "Morrison Formation — Bone Cabin Quarry"
     region: Albany County, Wyoming, USA

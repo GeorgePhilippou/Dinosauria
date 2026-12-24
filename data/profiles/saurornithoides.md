@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Troodontidae]
 summary: Saurornithoides mongoliensis was a troodontid from the Djadokhta Formation of Mongolia, known principally from a partial skull and skeleton.
 image:
   file: Saurornithoides mongoliensis.jpg
+  credit: "Ryan Somma · CC BY-SA 2.0"
 sites:
   - name: Djadokhta Formation
     region: Omnogov, Mongolia
@@ -52,7 +53,7 @@ tier: drafted
 
 ## Overview
 
-Saurornithoides (meaning 'bird-like lizard') was a small carnivorous troodontid theropod from the Late Cretaceous of Mongolia and Central Asia, living approximately 85–66 million years ago (Campanian–Maastrichtian). Named by Henry Fairfield Osborn in 1924, it is estimated at about 3 metres in length and is known from the Djadokhta, Nemegt, and related formations of Mongolia, as well as from Uzbekistan and possibly China and North America. It had relatively large eyes and a large brain for a dinosaur.
+Saurornithoides (meaning 'bird-like lizard') was a small carnivorous troodontid theropod from the Late Cretaceous of Mongolia and Central Asia. Named by Henry Fairfield Osborn in 1924, it is estimated at about 3 metres in length and is known from the Djadokhta, Nemegt, and related formations of Mongolia, as well as from Uzbekistan and possibly China and North America. It had relatively large eyes and a large brain for a dinosaur.
 
 Saurornithoides belongs to Troodontidae within Paraves and is closely related to Troodon of North America. Troodontids are among the most encephalised (large-brained relative to body size) non-avian dinosaurs, and Saurornithoides has contributed to discussions of sensory capabilities and intelligence in theropods. Two species are currently recognised: the type S. mongoliensis (Campanian) and the later and larger S. junior (Maastrichtian).
 
@@ -77,7 +78,7 @@ One principal partial skull and skeleton with limited referrals.
 
 Classic Campanian Gobi Desert formation where the Saurornithoides mongoliensis holotype was found.
 
-The Djadokhta type is Campanian; the 85-80 Ma range is too old.
+The Djadokhta type is Campanian.
 
 ## Open questions
 

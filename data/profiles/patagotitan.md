@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauri
 summary: Patagotitan mayorum was a giant titanosaur from the Cerro Barcino Formation of Patagonia, represented by partial skeletons from at least six individuals accumulated at one locality.
 image:
   file: FMNH Patagotitan.jpg
+  credit: "Zissoudisctrucker · CC BY-SA 4.0"
 sites:
   - name: Cerro Barcino Formation
     region: Chubut, Argentina

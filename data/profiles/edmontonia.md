@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Nodosaurid
 summary: Edmontonia longiceps was a large quadrupedal nodosaurid from the Horseshoe Canyon Formation of Alberta. It is known from a skull and several partial skeletons with armour, although much material historically assigned to Edmontonia belongs to other species or cannot be identified that narrowly.
 image:
   file: Edmontonia half.jpg
+  credit: "Shriram Rajagopalan from Vancouver, Canada · CC BY 2.0"
 sites:
   - name: Dinosaur Park Formation
     region: Alberta, Canada
@@ -58,7 +59,7 @@ tier: drafted
 
 ## Overview
 
-Edmontonia was a large armoured nodosaurid dinosaur from the Late Cretaceous of western North America, living approximately 83–66 million years ago during the Campanian and Maastrichtian stages. Estimated at around 6–7 metres in length (though NHM lists specimens around 4 metres, possibly referring to smaller individuals), it was a quadrupedal herbivore covered in bony plates and spikes, including prominent shoulder spines that projected outward and forward. It is named after the Edmonton Formation of Alberta, where the first specimens were found.
+Edmontonia was a large armoured nodosaurid dinosaur from the Late Cretaceous of western North America. Estimated at around 6–7 metres in length (though NHM lists specimens around 4 metres, possibly referring to smaller individuals), it was a quadrupedal herbivore covered in bony plates and spikes, including prominent shoulder spines that projected outward and forward. It is named after the Edmonton Formation of Alberta, where the first specimens were found.
 
 Edmontonia was described by Charles M. Sternberg in 1928 and belongs to Nodosauridae — armoured dinosaurs that, unlike ankylosaurs, lacked a tail club. Its fossils have been recovered across a broad geographic range from Alaska to Texas and from Alberta to Montana, suggesting it was a widespread and ecologically successful taxon. PBDB records 16 occurrences across the USA and Canada, placing it among the better-documented nodosaurids.
 

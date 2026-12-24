@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauri
 summary: Magyarosaurus dacus was a small-bodied titanosaur from the Hateg Basin of Romania. It is known from abundant disarticulated bones belonging to multiple individuals, not a single complete skeleton.
 image:
   file: Titanosaur remains used to erect Magyarosaurus dacus.jpg
+  credit: "Díez Díaz et al. (2025) · CC BY 4.0"
 sites:
   - name: Sânpetru Formation (Haţeg Basin)
     region: Hunedoara County, Romania

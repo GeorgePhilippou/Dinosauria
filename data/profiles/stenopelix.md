@@ -17,12 +17,13 @@ classification: [Dinosauria, Ornithischia, "?Marginocephalia"]
 summary: Stenopelix valdensis is a small ornithischian from the Lower Cretaceous of north-western Germany, known from one largely articulated skeleton that lacks the skull. Re-examination found its anatomy compatible with Marginocephalia but insufficient to identify it confidently as either a pachycephalosaur or ceratopsian.
 image:
   file: Stenopelix.jpg
+  credit: "Richard J. Butler and Robert M. Sullivan · CC BY 2.0"
 sites:
   - name: Obernkirchen Sandstone (Wealden facies)
     region: Lower Saxony, Germany
     lat: 52.3
     lon: 9.1
-    note: The only known specimen of Stenopelix was recovered from Barremian-age Wealden deposits in the Obernkirchen area of northwestern Germany.
+    note: The only known specimen of Stenopelix was recovered from late Berriasian Wealden deposits in the Obernkirchen area of northwestern Germany.
   - name: Hastings Beds equivalents
     region: Northwestern Europe
     lat: 51
@@ -31,7 +32,7 @@ sites:
 formations: "Obernkirchen Sandstone (Wealden facies), Lower Saxony, Germany; Hastings Beds equivalents, Northwestern Europe"
 sources:
   - cite: "Butler & Sullivan (2009), phylogenetic position of Stenopelix valdensis"
-    url: "https://www.app.pan.pl/article/item/app54-021.html"
+    doi: 10.4202/app.2009.0104
   - cite: "Natural History Museum Dino Directory: stenopelix"
     url: "https://www.nhm.ac.uk/discover/dino-directory/stenopelix.html"
 reviewed: 2026-07-16
@@ -40,7 +41,7 @@ tier: drafted
 
 ## Overview
 
-Stenopelix (meaning 'narrow pelvis') was a small ornithischian dinosaur from the Early Cretaceous of Germany, living approximately 127–121 million years ago. Only a single fragmentary specimen lacking a skull is known, making precise identification and classification difficult. It is estimated at roughly 1.5 metres in length. The NHM places it within Pachycephalosauria; however, some researchers have suggested it may be a basal ceratopsian, and its exact affinities remain uncertain owing to the incomplete nature of the material.
+Stenopelix (meaning 'narrow pelvis') was a small ornithischian dinosaur from the Early Cretaceous of Germany, living in the late Berriasian. Only a single fragmentary specimen lacking a skull is known, making precise identification and classification difficult. It is estimated at roughly 1.5 metres in length. The NHM places it within Pachycephalosauria; however, some researchers have suggested it may be a basal ceratopsian, and its exact affinities remain uncertain owing to the incomplete nature of the material.
 
 Named by Meyer in 1857 from material found in the Wealden facies of Lower Saxony, Stenopelix valdensis is one of the oldest and most enigmatic marginocephalian dinosaurs known from Europe. The scarcity of well-preserved Wealden ornithischians from Europe makes any specimen from this interval scientifically important, even when it is fragmentary. Stenopelix has been referenced in discussions of early marginocephalian distribution and the Mesozoic fauna of Europe.
 
@@ -63,9 +64,9 @@ Largely articulated postcranial holotype; skull absent.
 
 ## Where it lived
 
-The only known specimen of Stenopelix was recovered from Barremian-age Wealden deposits in the Obernkirchen area of northwestern Germany.
+The only known specimen of Stenopelix was recovered from late Berriasian Wealden deposits in the Obernkirchen area of northwestern Germany.
 
-The holotype comes from the Obernkirchen Sandstone of the Bueckeberg Formation and is late Berriasian; the former 127-121 Ma range was too young.
+The holotype comes from the Obernkirchen Sandstone of the Bueckeberg Formation and is late Berriasian in age.
 
 ## Classification
 

@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Ceratosauria, Abelisauroidea
 summary: Masiakasaurus knopfleri was a small noasaurid theropod from the Maevarano Formation of Madagascar, known from disarticulated material collectively representing much of the skeleton but not one complete individual.
 image:
   file: Masiakasaurus.JPG
+  credit: "Eduard Solà · CC BY-SA 3.0"
 sites:
   - name: Maevarano Formation
     region: Mahajanga Province, Madagascar

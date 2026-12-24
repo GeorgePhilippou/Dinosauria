@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Nodosaurid
 summary: Gastonia burgei was a heavily armoured quadrupedal herbivore from the Yellow Cat Member of Utahs Cedar Mountain Formation. Bonebed material represents multiple individuals and includes skulls, much of the skeleton, a pelvic shield and varied osteoderms, but armour positions are partly reconstructed.
 image:
   file: Gastonia mount BYU 4.jpg
+  credit: "Etemenanki3 · CC BY-SA 4.0"
 sites:
   - name: Cedar Mountain / Dakota Formation (Yellow Cat Member)
     region: Utah, USA
@@ -46,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Gastonia was a heavily armoured nodosaurid dinosaur from the Early Cretaceous of Utah, USA, living approximately 137–100 million years ago. Known from a skull and the partial skeletons of multiple individuals — an unusually rich sample for an armoured dinosaur — Gastonia burgei was characterised by an impressive array of lateral spines projecting from its flanks and shoulders, as well as dense bony osteoderms covering the back. Estimates of its length vary, but it was a medium-to-large animal, broadly comparable in build to other nodosaurids.
+Gastonia was a heavily armoured nodosaurid dinosaur from the Early Cretaceous of Utah, USA. Known from a skull and the partial skeletons of multiple individuals — an unusually rich sample for an armoured dinosaur — Gastonia burgei was characterised by an impressive array of lateral spines projecting from its flanks and shoulders, as well as dense bony osteoderms covering the back. Estimates of its length vary, but it was a medium-to-large animal, broadly comparable in build to other nodosaurids.
 
 Described by James Kirkland in 1998 from the Cedar Mountain Formation, Gastonia is placed within Nodosauridae. The material was recovered from the Yellow Cat Member of the Cedar Mountain Formation in Utah, a deposit famous for also yielding the large predatory dromaeosaurid Utahraptor. This co-occurrence has sparked popular speculation about predator-prey dynamics between Gastonia and Utahraptor, though direct evidence of interaction is lacking.
 

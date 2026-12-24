@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Nodosaurid
 summary: "Hylaeosaurus armatus was a quadrupedal armoured herbivore from the Grinstead Clay Formation of southern England. Its name is based on one incomplete, partly articulated skeleton with vertebrae, girdle and limb elements and large spines; most other British Wealden ankylosaur material cannot be referred to it merely by geography."
 image:
   file: Hylaeosaurus armatus.png
+  credit: "Sven Sachs, Jahn J. Hornung · CC BY 2.5"
 sites:
   - name: Wealden Group (Tilgate Stone / Wadhurst Clay)
     region: East Sussex, England, UK
@@ -44,7 +45,7 @@ tier: drafted
 
 ## Overview
 
-Hylaeosaurus (meaning 'woodland lizard') was a herbivorous ankylosaur from the Early Cretaceous of England, living approximately 139–110 million years ago. Known from specimens from the Wealden Group of Sussex, it reached an estimated 5 metres in length and was armoured with osteoderms and spines. It was described by Gideon Mantell in 1833 and holds a remarkable distinction in the history of science: a Hylaeosaurus specimen was one of the three fossils used by Richard Owen in 1841 to define the new grouping Dinosauria.
+Hylaeosaurus (meaning 'woodland lizard') was a herbivorous ankylosaur from the Early Cretaceous of England. Known from specimens from the Wealden Group of Sussex, it reached an estimated 5 metres in length and was armoured with osteoderms and spines. It was described by Gideon Mantell in 1833 and holds a remarkable distinction in the history of science: a Hylaeosaurus specimen was one of the three fossils used by Richard Owen in 1841 to define the new grouping Dinosauria.
 
 Hylaeosaurus is placed within Nodosauridae by the PBDB, making it an ankylosaur without a tail club — in contrast to ankylosaurids. Additional possible occurrences have been noted from Germany and France based on Wealden-equivalent strata. The material from the holotype is largely still embedded in rock at the Natural History Museum in London, meaning much of its anatomy remains unknown. Its historical importance is outsized relative to the completeness of the material.
 
@@ -70,7 +71,7 @@ One incomplete associated skeleton with axial, girdle, limb and armour elements.
 
 The holotype was discovered in the Tilgate Forest area of Sussex and is one of the historically significant Early Cretaceous dinosaur localities in Britain.
 
-The type horizon is Valanginian Grinstead Clay, not a 150-135 Ma interval extending into the Jurassic.
+The type horizon is the Valanginian Grinstead Clay.
 
 ## Open questions
 

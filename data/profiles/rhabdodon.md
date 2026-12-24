@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Rhabdodontomorpha, Rhabd
 summary: "Rhabdodon priscus was a robust rhabdodontid ornithopod from southern France. Its lectotype is a dentary; broader anatomy comes from numerous disarticulated specimens whose species assignments require locality-level care."
 image:
   file: Rhabdodon priscus mount.jpg
+  credit: "★Kumiko★ · CC BY-SA 2.0"
 sites:
   - name: Marnes Rouges Inférieures / Grès à Reptiles
     region: Provence-Alpes-Côte d'Azur, France
@@ -76,7 +77,7 @@ Lectotype dentary plus abundant disarticulated cranial and postcranial referrals
 
 Late Cretaceous French continental deposits that have produced substantial Rhabdodon material.
 
-The genus spans Campanian to lower Maastrichtian French units, not a narrow 76-70 Ma interval.
+The genus is known from Campanian to lower Maastrichtian units in France.
 
 ## Classification
 

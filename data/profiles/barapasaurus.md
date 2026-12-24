@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Eusauropoda
 summary: Barapasaurus tagorei was an early sauropod from the lower Kota Formation of India. Roughly three hundred disarticulated bones represent at least six individuals and collectively document much of the postcranial skeleton, but the skull is known only from teeth and very limited elements.
 image:
   file: Barapasaurus DB.jpg
+  credit: "Dmitry Bogdanov · CC BY-SA 3.0"
 sites:
   - name: Kota Formation
     region: Maharashtra and Andhra Pradesh, India

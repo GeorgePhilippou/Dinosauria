@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Gravisauria
 summary: Rhoetosaurus brownei was a basal sauropod from the Evergreen Formation of Queensland, known from a partial skeleton preserving many vertebrae, pelvis and much of one hind limb and foot but no skull.
 image:
   file: Rhoetosaurus Leg.jpg
+  credit: "Stephen F. Poropat, Phil R. Bell, Lachlan J. Hart, Steven W. Salisbury, & Benjamin P. Kear · CC BY-SA 4.0"
 sites:
   - name: Walloon Coal Measures / Injune Creek Group
     region: Queensland, Australia
@@ -46,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Rhoetosaurus (meaning 'Rhoetan lizard', from Rhoetus, a Titan of Greek myth) was an early sauropod dinosaur from the Middle Jurassic of Queensland, Australia, living approximately 161–155 million years ago. Named by Longman in 1926, it is estimated to have exceeded 15 metres in length and is known from a partial skeleton including hind limbs, pelvis, and tail vertebrae collected near the Roma district of Queensland, from the Walloon Coal Measures / Injune Creek Group.
+Rhoetosaurus (meaning 'Rhoetan lizard', from Rhoetus, a Titan of Greek myth) was an early sauropod dinosaur from the Middle Jurassic of Queensland, Australia. Named by Longman in 1926, it is estimated to have exceeded 15 metres in length and is known from a partial skeleton including hind limbs, pelvis, and tail vertebrae collected near the Roma district of Queensland, from the Walloon Coal Measures / Injune Creek Group.
 
 Rhoetosaurus is scientifically significant as the oldest and best-known sauropod from Australia, providing a rare window into the Jurassic dinosaur fauna of Gondwana's Australian landmass. Its placement within Eusauropoda but outside more derived clades makes it a basal sauropod, though the incompleteness of the skeleton limits detailed phylogenetic resolution. Australian Jurassic dinosaurs are poorly known overall, making Rhoetosaurus a crucial reference point.
 

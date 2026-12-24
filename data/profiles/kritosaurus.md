@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauroidea, Hadrosau
 summary: "Kritosaurus navajovius was a saurolophine hadrosaurid from the Kirtland Formation of New Mexico. Its type is an incomplete skull with missing snout and lower jaw; many historic North and South American referrals have been removed to other kritosaurins."
 image:
   file: Kritosaurus.jpg
+  credit: "Ryan Somma · CC BY-SA 2.0"
 sites:
   - name: Kirtland / Fruitland Formations
     region: New Mexico, USA
@@ -51,7 +52,7 @@ tier: drafted
 
 ## Overview
 
-Kritosaurus (often translated as 'noble lizard' though more accurately 'separated lizard') was a large herbivorous hadrosaurine dinosaur from the Late Cretaceous of North America, living approximately 74.5–66 million years ago. Known from the Kirtland and Fruitland formations of New Mexico and possibly equivalent deposits in Alberta and Texas, it reached an estimated 8 metres in length. It possessed a prominent nasal arch giving it a 'Roman nose' profile. It was named by Barnum Brown in 1910.
+Kritosaurus (often translated as 'noble lizard' though more accurately 'separated lizard') was a large herbivorous hadrosaurine dinosaur from the Late Cretaceous of North America. Known from the Kirtland and Fruitland formations of New Mexico and possibly equivalent deposits in Alberta and Texas, it reached an estimated 8 metres in length. It possessed a prominent nasal arch giving it a 'Roman nose' profile. It was named by Barnum Brown in 1910.
 
 Kritosaurus is placed within Hadrosaurinae > Kritosaurini, a tribe that also includes Gryposaurus. The relationship between Kritosaurus and Gryposaurus has been debated, with some researchers considering them synonymous; the exact diagnostic features separating the genera remain contested. Kritosaurus species have also been reported from Argentina, though the South American material may represent a distinct related genus. The PBDB records 25 occurrences from North America, making it one of the better-documented Maastrichtian hadrosaurs.
 
@@ -71,7 +72,7 @@ Incomplete diagnostic skull with limited referred postcranial material.
 
 ## Where it lived
 
-Kritosaurus inhabited the Late Campanian to Maastrichtian floodplains, river systems, and coastal areas of the southern Laramidian landmass. It coexisted with ceratopsids, ankylosaurs, and tyrannosaurids in a diverse dinosaurian community. The Wikipedia entry notes it lived from approximately 74.5–66 million years ago, placing it among the latest-surviving hadrosaurines.
+Kritosaurus inhabited the Late Campanian to Maastrichtian floodplains, river systems, and coastal areas of the southern Laramidian landmass. It coexisted with ceratopsids, ankylosaurs, and tyrannosaurids in a diverse dinosaurian community.
 
 The primary source of Kritosaurus navajovius material, from Late Campanian fluvial and coastal plain deposits of the San Juan Basin.
 

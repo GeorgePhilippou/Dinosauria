@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Megalosauroidea, 
 summary: Megalosaurus bucklandii was a large megalosaurid from the Taynton Limestone Formation of Oxfordshire. Modern revision restricts the genus to the type dentary and a limited set of comparable local bones, not the worldwide wastebasket once called Megalosaurus.
 image:
   file: Megalosaurus 0289.JPG
+  credit: "Conty · CC BY-SA 3.0"
 sites:
   - name: Stonesfield Slate (Taynton Limestone Formation)
     region: Oxfordshire, England, UK

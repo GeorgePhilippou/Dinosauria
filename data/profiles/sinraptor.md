@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Allosauroidea, Me
 summary: Sinraptor is a Chinese metriacanthosaurid genus anchored by S. dongi, a substantial skeleton with skull from the Shishugou Formation. S. hepingensis from Sichuan is less securely placed in the same genus.
 image:
   file: Sinraptor dongi.jpg
+  credit: "Ian Armstrong from Travelling the world at moment, Australia · CC BY-SA 2.0"
 sites:
   - name: Shishugou Formation
     region: Xinjiang, China
@@ -44,7 +45,7 @@ tier: drafted
 
 ## Overview
 
-Sinraptor (meaning 'Chinese plunderer') was a large carnivorous theropod from the Late Jurassic of Xinjiang and Inner Mongolia, China, living approximately 163–148 million years ago. Nearly complete skeletons are known, and size estimates place it at about 7.6 metres in length, making it one of the largest predators of its time and place. Sinraptor is classified within Sinraptoridae, a family of allosauroid carnosaurs known primarily from China and thought to be closely related to or possibly synonymous with Metriacanthosauridae.
+Sinraptor (meaning 'Chinese plunderer') was a large carnivorous theropod from the Late Jurassic of Xinjiang and Inner Mongolia, China. Nearly complete skeletons are known, and size estimates place it at about 7.6 metres in length, making it one of the largest predators of its time and place. Sinraptor is classified within Sinraptoridae, a family of allosauroid carnosaurs known primarily from China and thought to be closely related to or possibly synonymous with Metriacanthosauridae.
 
 Named by Gao in 1992 (with fuller description by Currie and Zhao in 1993), Sinraptor hepingensis is one of the best-known large Jurassic theropods from Asia. It provides important data on allosauroid evolution outside of North America and helps demonstrate that a diverse radiation of large tetanuran predators occurred independently across different continents during the Jurassic. The well-preserved skulls reveal pathologies consistent with intraspecific combat or prey struggle, giving insights into sinraptorid behaviour.
 

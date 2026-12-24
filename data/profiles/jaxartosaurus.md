@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauroidea, Hadrosau
 summary: "Jaxartosaurus aralensis was a hadrosaurid from dinosaur-bearing beds near Kyrk-Kuduk and Alym-Tau in southern Kazakhstan. Its type material is chiefly an incomplete skull; fragmentary postcranial bones from the same deposit have also been referred, but no complete skeleton is known."
 image:
   file: Jaxartosaurus skull.png
+  credit: "I. Reid · CC0"
 sites:
   - name: Dabrazhin Formation
     region: Turkistan Region, Kazakhstan

@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Ankylosaur
 summary: Talarurus plicatospineus was an ankylosaurid from the Bayan Shireh Formation of Mongolia, known from several partial, disarticulated individuals including skull and tail-club material.
 image:
   file: Dinosaurium, Talarurus plicatospineus 2.jpg
+  credit: "Radim Holiš · CC BY-SA 3.0 cz"
 sites:
   - name: Bayan Shireh Formation
     region: Ömnögovi Province, Mongolia
@@ -40,7 +41,7 @@ tier: drafted
 
 ## Overview
 
-Talarurus (meaning 'wicker tail') was an ankylosaurid dinosaur from the Late Cretaceous of Mongolia, living approximately 99–89 million years ago. It reached about 6 metres in length and is known from fairly complete skeletal material, including a tail club — the bony mass at the tail tip that is characteristic of ankylosaurids. Named by Maleev in 1952, Talarurus plicatospineus is one of the earliest described Mongolian ankylosaurs and remains among the better-documented members of the Ankylosauridae.
+Talarurus (meaning 'wicker tail') was an ankylosaurid dinosaur from the Late Cretaceous of Mongolia. It reached about 6 metres in length and is known from fairly complete skeletal material, including a tail club — the bony mass at the tail tip that is characteristic of ankylosaurids. Named by Maleev in 1952, Talarurus plicatospineus is one of the earliest described Mongolian ankylosaurs and remains among the better-documented members of the Ankylosauridae.
 
 Talarurus is significant as one of the oldest well-known ankylosaurids from Central Asia, predating the more famous Late Cretaceous ankylosaurs of the Gobi Desert such as Tarchia and Saichania by tens of millions of years. Its relatively basal position within Ankylosauridae makes it useful for tracing the evolutionary history of the group. The holotype and referred specimens have allowed comparison of skull and body armour morphology with later, more derived forms.
 
@@ -65,7 +66,7 @@ Several partial skeletons and skulls, mostly disarticulated, with tail-club elem
 
 The holotype and most referred specimens were recovered from Cenomanian–Santonian Bayan Shireh Formation sediments in southern Mongolia during Soviet expeditions.
 
-Bayan Shireh dating spans Cenomanian-Santonian; the original 99-89 Ma range is only approximate.
+Dating of the Bayan Shireh Formation spans the Cenomanian to Santonian, so the age is approximate.
 
 ## Open questions
 

@@ -239,7 +239,7 @@ async function main() {
     assert(homepageMission.includes('not an official museum publication or a substitute for peer-reviewed scholarship'), 'The homepage should state the project’s institutional and scholarly limits honestly.');
     assert(await page.locator('#home-view .home-hero-action').count() === 0, 'The hero should not duplicate the Explore the collection navigation.');
     assert(await page.locator('#home-quick-grid .home-quick-card').count() === 4, 'The homepage should show four live collection facts.');
-    assert(await page.locator('#home-period-snapshot .home-period-segment').count() === 6, `The homepage should show the six-interval period distribution. ${consoleProblems.join(' | ')}`);
+    assert(await page.locator('#home-period-snapshot .home-period-segment').count() === 0, 'The homepage should not show a period colour bar.');
     assert(await page.locator('#home-view .home-foundations-section .wiki-info-panel-summary').count() === 4, 'Scientific foundations should present four visible summary cards.');
     const foundationCardHeights = await page.locator('#home-view .home-foundations-section .wiki-info-panels').evaluate(grid =>
       [...grid.querySelectorAll(':scope > .wiki-info-panel')].map(card => Math.round(card.getBoundingClientRect().height))

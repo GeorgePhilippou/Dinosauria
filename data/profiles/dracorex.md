@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Pachycephalosauria, Pachycephalosauri
 summary: Dracorex hogwartsia is based on a single immature, flat-headed pachycephalosaur skull and a few associated vertebrae from the Hell Creek Formation. Histology and growth-series comparisons strongly support interpreting it as a juvenile stage of Pachycephalosaurus rather than a separate accepted genus.
 image:
   file: Dracorex skull.jpg
+  credit: "Kabacchi · CC BY 2.0"
 sites:
   - name: Hell Creek Formation
     region: South Dakota, USA

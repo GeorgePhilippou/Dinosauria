@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Iguanodontia, Hadrosauro
 summary: "Equijubus normani was a non-hadrosaurid hadrosauromorph from the Xinminpu Group of Gansu, China. It is known from one associated partial skull and skeleton; the broad age of its unit remains less secure than many profile dates imply."
 image:
   file: Equijubus normani skeleton.jpg
+  credit: "★Kumiko★ · CC BY-SA 2.0"
 sites:
   - name: Zhonggou / Xinminbao Formation
     region: Gansu, China
@@ -41,7 +42,7 @@ tier: drafted
 
 ## Overview
 
-Equijubus (whose name in Chinese means 'horse mane ridge') was a herbivorous hadrosauroid dinosaur from the Early Cretaceous of Gansu Province, China, living approximately 113–110 million years ago during the Albian stage. Known from a skull and associated postcrania, it is thought by some researchers to be among the earliest members of the hadrosaur lineage, potentially predating many other known hadrosauroids. Its discovery contributed to evidence that hadrosaurs may have originated in Asia before spreading to North America and other regions.
+Equijubus (whose name in Chinese means 'horse mane ridge') was a herbivorous hadrosauroid dinosaur from the Early Cretaceous of Gansu Province, China. Known from a skull and associated postcrania, it is thought by some researchers to be among the earliest members of the hadrosaur lineage, potentially predating many other known hadrosauroids. Its discovery contributed to evidence that hadrosaurs may have originated in Asia before spreading to North America and other regions.
 
 Equijubus normani was described by You and colleagues in 2003 from material in the Zhonggou / Xinminbao Formation of Gansu. The species is named in honour of palaeontologist David Norman. Its anatomy preserves primitive hadrosauroid characteristics alongside features pointing toward more derived hadrosaurs, making it a key taxon in understanding the evolutionary transition from basal iguanodont ancestors to full duck-billed dinosaurs.
 

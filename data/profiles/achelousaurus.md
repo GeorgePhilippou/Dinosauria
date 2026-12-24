@@ -16,6 +16,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ceratopsia, Ceratopsidae, C
 summary: Achelousaurus horneri was a centrosaurine ceratopsid from the upper Two Medicine Formation of Montana. Several skulls and less complete postcranial remains show adults with roughened nasal and brow bosses rather than long horns.
 image:
   file: Achelousaurus holotype (1).jpg
+  credit: "Tim Evanson from Washington, D.C., United States of America · CC BY-SA 2.0"
 sites:
   - name: Two Medicine Formation
     region: Montana, USA

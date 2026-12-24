@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ornithopoda, Hadrosauridae,
 summary: "Aralosaurus tuberiferus was a lambeosaurine hadrosaurid from the Bostobe Formation of Kazakhstan. It is based mainly on a fragmentary posterior skull and jaws; the rest of its body is poorly documented."
 image:
   file: Life reconstruction of Aralosaurus tuberiferus.png
+  credit: "Connor Ashbridge · CC BY-SA 4.0"
 sites:
   - name: Bostobe Formation
     region: Qyzylorda, Kazakhstan

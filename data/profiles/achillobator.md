@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: "Achillobator giganticus was a large dromaeosaurid from the Bayan Shireh Formation of Mongolia. It is based on one disarticulated partial skeleton; the association of all elements and its exact age within the formation remain uncertain."
 image:
   file: Achillobator Skeleton Reconstruction.jpg
+  credit: "PaleoNeolitic · CC BY-SA 4.0"
 sites:
   - name: Baynshire Formation
     region: Dornogov, Mongolia

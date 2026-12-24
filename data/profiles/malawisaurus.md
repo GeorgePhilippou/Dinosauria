@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauri
 summary: Malawisaurus dixeyi was an early lithostrotian titanosaur from the Dinosaur Beds of Malawi. Multiple individuals provide cranial and postcranial material, but the skeleton is reconstructed as a composite.
 image:
   file: August 1, 2012 - Malawisaurus on Display at the Royal Ontario Museum.jpg
+  credit: "CaptMondo · CC BY-SA 3.0"
 sites:
   - name: Dinosaur Beds (Aptian–Albian)
     region: Karonga District, Northern Malawi

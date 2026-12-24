@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Oviraptorosau
 summary: Khaan mckennai was a small oviraptorid from the Djadokhta Formation of Mongolia. Several well-preserved skeletons with skulls document most of its anatomy, including toothless jaws and a short, deep skull.
 image:
   file: Khaan.jpg
+  credit: "Steve Starer from Commack NY, USA · CC BY 2.0"
 sites:
   - name: Djadokhta Formation
     region: Omnogov, Mongolia
@@ -39,7 +40,7 @@ tier: drafted
 
 ## Overview
 
-Khaan (meaning 'ruler' in Mongolian) was a small omnivorous oviraptorid dinosaur from the Late Cretaceous of Mongolia, living approximately 83–72 million years ago. Known from three skeletons with skulls from the Djadokhta Formation of Omnogov, it reached an estimated 1.8 metres in length. It was described by Clark, Norell and Barsbold in 2001 and is closely related to Oviraptor, Ingenia (Heyuannia yanshini), and Conchoraptor. Like other oviraptorids, it was a toothless, beaked dinosaur.
+Khaan (meaning 'ruler' in Mongolian) was a small omnivorous oviraptorid dinosaur from the Late Cretaceous of Mongolia. Known from three skeletons with skulls from the Djadokhta Formation of Omnogov, it reached an estimated 1.8 metres in length. It was described by Clark, Norell and Barsbold in 2001 and is closely related to Oviraptor, Ingenia (Heyuannia yanshini), and Conchoraptor. Like other oviraptorids, it was a toothless, beaked dinosaur.
 
 Khaan is placed within Heyuanninae (also called Ingeniinae) within Oviraptoridae, a position shared with Heyuannia. The availability of three skulls made it one of the better cranially represented oviraptorids from the Djadokhta Formation at the time of description. The Djadokhta Formation preserves a desert dune environment from the Campanian of southern Mongolia that has yielded an extraordinary diversity of small dinosaurs, including Protoceratops, Velociraptor, Pinacosaurus, and several oviraptorosaurs.
 

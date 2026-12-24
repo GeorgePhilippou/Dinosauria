@@ -5,10 +5,10 @@ the **single source of truth** for a profile page: every fact is stated once,
 here, and the page layout reads it. Edit the file in any text editor or on
 GitHub (pencil icon → edit → commit).
 
-> Status (22 Sep 2026): generated from the old `data/genera/*.json` by
-> `tools/convert-to-markdown.py`. The live site still reads the JSON until the
-> new page layout is built; after that the JSON files are retired.
-> `_conversion-report.md` lists contradictions and gaps, weakest genus first.
+The catalogue grid also reads `diet`, `length_m`, `mass_kg` and `found_in` from
+here (through `data/genera-index.js`, rebuilt on push). Its period, age and card
+description still come from `data/genera/<id>.json`, so change an age or period
+in both places.
 
 ## File shape
 

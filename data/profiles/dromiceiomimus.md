@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Ornithomimosa
 summary: Dromiceiomimus brevitertius is an ornithomimid name based on Canadian Late Cretaceous skull and skeletal material. It was long synonymized with Ornithomimus edmontonicus, but renewed anatomical work has argued that a distinct, slender-limbed taxon may be recognisable.
 image:
   file: DromiceiomimusSkull.JPG
+  credit: "Jeyradan · Public domain"
 sites:
   - name: Horseshoe Canyon Formation
     region: Alberta, Canada

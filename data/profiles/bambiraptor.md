@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Bambiraptor feinbergi is the accepted original spelling for a small dromaeosaurid from the upper Two Medicine Formation of Montana. The holotype, AMNH FR 30556, is a largely complete, partially articulated juvenile skeleton. Duplicate elements belong to a separate paratype assemblage representing at least two larger individuals and do not make the holotype a mixed specimen.
 image:
   file: Dans l'ombre des dinosaures - Bambiraptor jeune - 04.jpg
+  credit: "Thesupermat · CC BY-SA 3.0"
 sites:
   - name: Two Medicine Formation
     region: Montana, USA
@@ -46,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Bambiraptor was a small dromaeosaurid theropod dinosaur that lived during the Late Cretaceous period, approximately 83–72 million years ago (Campanian age), in what is now Montana, USA. Reaching about 1 metre in length as a known specimen, it was a swift, bird-like predator equipped with sickle-shaped claws typical of the dromaeosaurid family. Its fossils were recovered from the Two Medicine Formation and described in 2000 by Burnham and colleagues.
+Bambiraptor was a small dromaeosaurid theropod dinosaur that lived during the Late Cretaceous period, in what is now Montana, USA. Reaching about 1 metre in length as a known specimen, it was a swift, bird-like predator equipped with sickle-shaped claws typical of the dromaeosaurid family. Its fossils were recovered from the Two Medicine Formation and described in 2000 by Burnham and colleagues.
 
 Bambiraptor is scientifically significant for its remarkably bird-like skeleton, which contributed to debates on theropod-bird relationships. The holotype is a juvenile, raising questions about whether it represents a distinct genus or a young individual of Saurornitholestes; some researchers have suggested the specimen may even be a chimera. The genus was named after the Disney character Bambi, reflecting the specimen's small, young appearance, and its study at major US universities underscored early 21st-century interest in avian origins among dromaeosaurids.
 

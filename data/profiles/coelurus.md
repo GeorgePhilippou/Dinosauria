@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria]
 summary: "Coelurus fragilis was a small basal coelurosaur from the Morrison Formation of Wyoming. It is known chiefly from one incomplete, disarticulated postcranial skeleton without a skull; many bones historically referred to it belong to other small theropods."
 image:
   file: Coelurus.jpg
+  credit: "Jaime A. Headden ( User:Qilong ) · CC BY 3.0"
 sites:
   - name: Morrison Formation
     region: Wyoming, USA
@@ -41,7 +42,7 @@ tier: drafted
 
 ## Overview
 
-Coelurus was a small coelurosaur theropod from the Late Jurassic of North America, approximately 155–145 million years ago (Kimmeridgian to Tithonian), known from the Morrison Formation of Wyoming. Estimated at about 1.8 metres in length, it was a lightly built, bipedal carnivore with elongate legs suited to swift pursuit. Its name, meaning 'hollow tail', references the hollow vertebrae that distinguish it from heavier theropods.
+Coelurus was a small coelurosaur theropod from the Late Jurassic of North America, known from the Morrison Formation of Wyoming. Estimated at about 1.8 metres in length, it was a lightly built, bipedal carnivore with elongate legs suited to swift pursuit. Its name, meaning 'hollow tail', references the hollow vertebrae that distinguish it from heavier theropods.
 
 Described by Othniel Charles Marsh in 1879 from a partial skeleton, Coelurus fragilis has had a convoluted taxonomic history and was historically confused with the contemporary Ornitholestes. Only one species is currently recognised as valid. As a basal coelurosaur from the Morrison Formation, Coelurus is relevant to understanding the early diversification of the coelurosaurian lineage that would later give rise to dromaeosaurids, birds, and other derived theropods.
 

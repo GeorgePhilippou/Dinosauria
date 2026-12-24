@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Titanosauri
 summary: Nemegtosaurus mongoliensis is a titanosaur from the Nemegt Formation of Mongolia, named from a skull and lower jaw. Sparse postcranial remains have been proposed as referrals, but no complete Nemegtosaurus skeleton is known.
 image:
   file: Opisthocoelicaudia Museum of Evolution in Warsaw 14.JPG
+  credit: "Adrian Grycuk · CC BY-SA 3.0 pl"
 sites:
   - name: Nemegt Formation
     region: Omnogovi, Mongolia

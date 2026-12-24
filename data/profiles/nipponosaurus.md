@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauridae, Lambeosau
 summary: "Nipponosaurus sachalinensis was a lambeosaurine hadrosaurid from southern Sakhalin, Russia, represented by one roughly 60%-complete immature skeleton."
 image:
   file: Nipponosaurus.jpg
+  credit: "Kabacchi · CC BY 2.0"
 sites:
   - name: Ryugase Formation
     region: Sakhalin, Russia
@@ -44,7 +45,7 @@ tier: drafted
 
 ## Overview
 
-Nipponosaurus (meaning 'Japanese lizard') was a lambeosaurine hadrosaurid dinosaur from the Late Cretaceous (approximately 86–72 million years ago) of what is now Sakhalin Island, Russia — a region that was Japanese-controlled Karafuto at the time of discovery. It is known from a partial skull and postcranial skeleton of a juvenile individual recovered from the Ryugase Formation. Size is uncertain given the juvenile nature of the material.
+Nipponosaurus (meaning 'Japanese lizard') was a lambeosaurine hadrosaurid dinosaur from the Late Cretaceous of what is now Sakhalin Island, Russia — a region that was Japanese-controlled Karafuto at the time of discovery. It is known from a partial skull and postcranial skeleton of a juvenile individual recovered from the Ryugase Formation. Size is uncertain given the juvenile nature of the material.
 
 Described by Nagao in 1936, Nipponosaurus holds the distinction of being one of the first dinosaurs described from territory then under Japanese administration, making it culturally and historically significant in East Asian palaeontology. Its classification within Lambeosaurinae places it among the crested duck-billed dinosaurs, though the exact form of its crest cannot be determined from the known juvenile specimen.
 

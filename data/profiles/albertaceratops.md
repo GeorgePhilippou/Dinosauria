@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ceratopsia, Ceratopsidae, C
 summary: "Albertaceratops nesmoi was a centrosaurine ceratopsid from the Oldman Formation of Alberta. It is securely represented by a nearly complete skull; much of the postcranial material first associated with it came from a different taxon later named Medusaceratops."
 image:
   file: Philip J. Currie Albertaceratops.jpg
+  credit: "Ribbet32 · CC BY-SA 4.0"
 sites:
   - name: Oldman Formation (Belly River Group)
     region: Alberta, Canada

@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Thescelosauridae]
 summary: Oryctodromeus cubicularis was a small ornithopod from the Blackleaf and Wayan formations of Montana and Idaho. An adult and juveniles preserved within a burrow provide direct evidence of den use.
 image:
   file: Oryctodromeus cubicularis - Museum of the Rockies.jpg
+  credit: "Tim Evanson · CC BY-SA 2.0"
 sites:
   - name: Blackleaf Formation
     region: Montana, USA

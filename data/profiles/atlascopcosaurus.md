@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ornithopoda, Elasmaria]
 summary: Atlascopcosaurus loadsi was a small ornithopod from the Albian Eumeralla Formation of Victoria, Australia. It is based on a partial upper jaw and isolated jaw and tooth material, so nearly all postcranial and body-size details are inferred.
 image:
   file: Atlascopcosaurus maxillae.png
+  credit: "Matthew C. Herne, Jay P. Nair, Alistair R. Evans and Alan M. Tait · CC BY-SA 4.0"
 sites:
   - name: Eumeralla Formation (Otway Group)
     region: Victoria, Australia
@@ -44,7 +45,7 @@ tier: drafted
 
 ## Overview
 
-Atlascopcosaurus loadsi was a small herbivorous ornithopod dinosaur from the Early Cretaceous of Victoria, Australia, living approximately 126–110 million years ago during the Barremian to Albian stages. About 3 metres long, it is known from fragmentary dental and jaw material recovered from the Eumeralla Formation (also known from the Strzelecki Group exposures) at sites near Dinosaur Cove along the Victorian coast. The genus is named in honour of Atlas Copco, the mining equipment company that provided drilling machinery used during excavations.
+Atlascopcosaurus loadsi was a small herbivorous ornithopod dinosaur from the Early Cretaceous of Victoria, Australia. About 3 metres long, it is known from fragmentary dental and jaw material recovered from the Eumeralla Formation (also known from the Strzelecki Group exposures) at sites near Dinosaur Cove along the Victorian coast. The genus is named in honour of Atlas Copco, the mining equipment company that provided drilling machinery used during excavations.
 
 Described by Rich and Rich (Vickers-Rich) in 1989, Atlascopcosaurus is placed within Elasmaria, a clade of basal ornithopods thought to have inhabited Gondwana. Its Australian provenance is significant, as it inhabited a polar or near-polar environment during the Early Cretaceous, when Victoria was within the Antarctic Circle. This makes it part of a unique dinosaur fauna adapted to the prolonged polar darkness that characterised these high-latitude habitats.
 

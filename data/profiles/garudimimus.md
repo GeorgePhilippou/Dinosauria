@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Ornithomimosa
 summary: Garudimimus brevipes was an early-diverging ornithomimosaur from the Bayan Shireh Formation of Mongolia. A single partial skeleton with skull shows a toothless beak, shortened lower legs compared with later ornithomimids and a grasping forelimb.
 image:
   file: Garudimimus skeleton.jpg
+  credit: "J. Spencer · CC BY 4.0"
 sites:
   - name: Bayanshiree Formation
     region: Omnogov, Mongolia
@@ -43,7 +44,7 @@ tier: drafted
 
 ## Overview
 
-Garudimimus (meaning 'Garuda mimic', referring to the divine bird of Hindu and Buddhist mythology) was an ornithomimosaurian theropod from the Late Cretaceous of Mongolia, living approximately 93–84 million years ago during the Turonian to Santonian. Estimated at around 4.7 metres in length, it is known from a single specimen — a nearly complete skeleton — discovered in 1981 during a Soviet-Mongolian palaeontological expedition in the Bayanshiree Formation. Its diet was likely omnivorous or herbivorous, consistent with other ornithomimosaurs.
+Garudimimus (meaning 'Garuda mimic', referring to the divine bird of Hindu and Buddhist mythology) was an ornithomimosaurian theropod from the Late Cretaceous of Mongolia. Estimated at around 4.7 metres in length, it is known from a single specimen — a nearly complete skeleton — discovered in 1981 during a Soviet-Mongolian palaeontological expedition in the Bayanshiree Formation. Its diet was likely omnivorous or herbivorous, consistent with other ornithomimosaurs.
 
 Garudimimus brevipes was formally described by Rinchen Barsbold in 1981 in the same year of its discovery. Initially noted for a small horn-like structure over the eye, this feature was later reinterpreted in a comprehensive redescription in 2005. PBDB now places Garudimimus within Deinocheiridae rather than Ornithomimidae, reflecting revised phylogenetic analyses that group it with Deinocheirus and Beishanlong — an interesting placement given that Deinocheirus was one of the largest theropods ever to exist.
 

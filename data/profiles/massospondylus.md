@@ -90,7 +90,7 @@ parked:
 
 Massospondylus carinatus was a common Early Jurassic sauropodomorph of southern Africa, known from many partial and articulated skeletons, skulls, embryos and juvenile material.
 
-Massospondylus was a large herbivorous to omnivorous sauropodomorph dinosaur that lived during the Early Jurassic, approximately 208–204 million years ago, in what is now South Africa, Lesotho, and Zimbabwe. Estimated at around 4 metres in length, it moved on two or four legs depending on activity, with rounded front teeth and flat back teeth suited to processing tough plant material. It also swallowed stones (gastroliths) to help grind food in its stomach. The type species is Massospondylus carinatus.
+Massospondylus was a large herbivorous to omnivorous sauropodomorph dinosaur that lived during the Early Jurassic, in what is now South Africa, Lesotho, and Zimbabwe. Estimated at around 4 metres in length, it moved on two or four legs depending on activity, with rounded front teeth and flat back teeth suited to processing tough plant material. It also swallowed stones (gastroliths) to help grind food in its stomach. The type species is Massospondylus carinatus.
 
 Named by Richard Owen in 1854 from material collected in South Africa, Massospondylus is one of the most completely known early sauropodomorphs, with abundant material including juveniles, embryos, and adults. Embryos discovered in 1978 from nests in the Elliot Formation represent the oldest known dinosaur embryos and provide direct evidence of parental nesting behaviour in early dinosaurs, making Massospondylus one of the most scientifically important Early Jurassic dinosaurs.
 
@@ -128,7 +128,7 @@ The 1854 syntypes in London were destroyed in the Second World War; the neotype 
 
 Numerous specimens of Massospondylus carinatus, including nests with embryos and juveniles, have been recovered from these Early Jurassic redbeds.
 
-Secure upper Elliot and Clarens material spans much of the Early Jurassic, not the former 208-204 Ma interval.
+Secure upper Elliot and Clarens material spans much of the Early Jurassic.
 
 ## Classification
 

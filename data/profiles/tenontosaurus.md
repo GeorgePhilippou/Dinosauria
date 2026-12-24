@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Iguanodontia]
 summary: Tenontosaurus was a medium-to-large iguanodontian ornithopod from the Early Cretaceous of North America. Many skeletons, including a near-complete individual, document its long tail and robust body. Multi-individual sites and associations with Deinonychus are real, but they do not by themselves prove permanent herds or coordinated pack hunting.
 image:
   file: Perot Museum Tenontosaurus.jpg
+  credit: "Rodney · CC BY 2.0"
 sites:
   - name: Cloverly Formation
     region: Montana / Wyoming, USA
@@ -50,7 +51,7 @@ tier: drafted
 
 ## Overview
 
-Tenontosaurus ('sinew lizard') was a large ornithopod dinosaur from the Early Cretaceous of North America, living approximately 120–110 million years ago. It reached around 7 metres in length and weighed up to 900 kilograms, making it one of the more substantial ornithopods of its time. Fossils are known from both Canada and the United States, particularly from the Cloverly Formation and Antlers Formation. It walked primarily on all four legs but was likely capable of rearing on its hind limbs.
+Tenontosaurus ('sinew lizard') was a large ornithopod dinosaur from the Early Cretaceous of North America. It reached around 7 metres in length and weighed up to 900 kilograms, making it one of the more substantial ornithopods of its time. Fossils are known from both Canada and the United States, particularly from the Cloverly Formation and Antlers Formation. It walked primarily on all four legs but was likely capable of rearing on its hind limbs.
 
 Named by John Ostrom in 1970, Tenontosaurus is taxonomically placed within Iguanodontia and represents an important link in ornithopod evolution. It is famously associated with the dromaeosaurid Deinonychus, whose teeth and shed claws are frequently found near Tenontosaurus remains, suggesting predator–prey interactions or scavenging. The evidence that Tenontosaurus may have lived in herds — inferred from multi-individual bonebeds — provides insights into social behaviour as an anti-predator strategy.
 

@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Iguanodontia, Hadrosauro
 summary: "Hadrosaurus foulkii was a hadrosaurid from the Woodbury Formation of New Jersey. Its historic type is one incomplete skeleton without a skull; limb, pelvic and vertebral material supports a distinct hadrosaurid, but most details of the head must not be reconstructed as if directly known."
 image:
   file: Hadrosaurus reconstruction.jpg
+  credit: "Jim, the Photographer from Springfield PA, United States of America · CC BY 2.0"
 sites:
   - name: Woodbury / Matawan Formation
     region: New Jersey, USA
@@ -75,7 +76,7 @@ During the Campanian, the eastern coast of North America was a mosaic of coastal
 
 The Haddonfield, New Jersey locality where the holotype of Hadrosaurus foulkii was excavated in 1858, the first reasonably complete dinosaur skeleton found in North America.
 
-The Woodbury Formation type horizon is late Campanian; broad 84-66 Ma ranges are not species-level evidence.
+The type specimen comes from the late Campanian Woodbury Formation.
 
 ## Open questions
 

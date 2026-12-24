@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Tyrannosauroi
 summary: Alioramus was a long-snouted tyrannosaurid from the Maastrichtian Nemegt Formation of Mongolia. A. remotus is based on a fragmentary skull and foot bones, while the better-preserved A. altai provides most detailed anatomical information.
 image:
   file: Alioramus Life Restoration.jpg
+  credit: "Fred Wierum · CC BY 3.0"
 sites:
   - name: Nemegt Formation
     region: Ömnögovi Province, Mongolia

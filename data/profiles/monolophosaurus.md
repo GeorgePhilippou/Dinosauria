@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae]
 summary: Monolophosaurus jiangi was a medium-sized basal tetanuran from the Shishugou Formation of Xinjiang, represented by one unusually complete partial skeleton with a nearly complete crested skull.
 image:
   file: Monolophosaurus jiangi.jpg
+  credit: "Kabacchi · CC BY 2.0"
 sites:
   - name: Junggar Basin (Wucaiwan Formation)
     region: Xinjiang Province, China

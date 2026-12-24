@@ -16,6 +16,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ceratopsia, Ceratopsidae, C
 summary: "Avaceratops lammersi was a small centrosaurine ceratopsid from the Judith River Formation of Montana. Its holotype is a partial skull and skeleton of an immature individual; additional skulls have been referred, but their assignment and adult morphology remain debated."
 image:
   file: Avaceratops squamosal.png
+  credit: "Rivera-Sylva, H.E.; Hendrick, B.P.; Dodson, P. · CC BY 4.0"
 sites:
   - name: Judith River Formation
     region: Montana, USA

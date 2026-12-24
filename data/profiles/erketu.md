@@ -25,6 +25,7 @@ classification:
 summary: Erketu ellisoni was a long-necked somphospondylan titanosauriform from the Bayan Shireh Formation of Mongolia. One partial skeleton includes six elongated cervical vertebrae and associated dorsal, pelvic and limb elements, but no skull and only part of the neck.
 image:
   file: Erketu ellisoni skeletal.png
+  credit: "Gunnar Bivens · CC BY 3.0"
 sites:
   - name: Baynshire Formation
     region: Dornogov Province, Mongolia

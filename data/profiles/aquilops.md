@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Cerapoda, Ceratopsia, Neoceratopsia]
 summary: Aquilops americanus was a small early neoceratopsian from the Cloverly Formation of Montana. It is known from one partial skull, important for ceratopsian biogeography but insufficient for a detailed full-body reconstruction.
 image:
   file: Aquilops americanus.png
+  credit: "Brian Engh, Andrew A. Farke, W. Desmond Maxwell, Richard L. Cifelli, Mathew J. Wedel · CC BY 2.5"
 sites:
   - name: Cloverly Formation
     region: Montana, USA

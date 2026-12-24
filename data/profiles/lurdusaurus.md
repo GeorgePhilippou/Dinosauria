@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Iguanodontia, Styracoste
 summary: "Lurdusaurus arenatus was an unusually robust quadrupedal-to-facultatively bipedal iguanodontian from the Elrhaz Formation of Niger. It is known from one incomplete associated skeleton without a skull; reconstructions of a very low, barrel-bodied animal are based on its robust limb and girdle proportions."
 image:
   file: Lurdusaurus arenatus.jpg
+  credit: "Ghedoghedo · CC BY-SA 3.0"
 sites:
   - name: Elrhaz Formation
     region: Agadez Region, Niger
@@ -44,7 +45,7 @@ tier: drafted
 
 ## Overview
 
-Lurdusaurus was an unusual, heavily built iguanodontian ornithopod dinosaur that lived during the Early Cretaceous (Aptian), approximately 120–112 million years ago, in what is now the Agadez Region of Niger, Africa. It was a large animal estimated at around 9 metres in length, and its robust, low-slung body build has been compared to that of a hippopotamus — suggesting it may have lived a semi-aquatic lifestyle near rivers or lakes. The type species is Lurdusaurus arenatus.
+Lurdusaurus was an unusual, heavily built iguanodontian ornithopod dinosaur that lived during the Early Cretaceous (Aptian), in what is now the Agadez Region of Niger, Africa. It was a large animal estimated at around 9 metres in length, and its robust, low-slung body build has been compared to that of a hippopotamus — suggesting it may have lived a semi-aquatic lifestyle near rivers or lakes. The type species is Lurdusaurus arenatus.
 
 Named in 1999 by Paul Sereno and colleagues, Lurdusaurus is one of the most distinctive ornithopod dinosaurs known, with proportionally short but massively built limbs and an overall body plan unlike any other iguanodontian. It is known from a partial skull and postcranial skeleton, which, while incomplete, provide enough information to identify it as a genuinely unusual anatomical outlier among its relatives.
 
@@ -68,7 +69,7 @@ One incomplete associated postcranial skeleton.
 
 The holotype partial skull and postcranial skeleton of Lurdusaurus arenatus were recovered from Early Cretaceous fluvial deposits in the Ténéré Desert.
 
-Restricted to the Aptian Elrhaz Formation rather than the former 121-112 Ma generic interval.
+Known only from the Aptian Elrhaz Formation.
 
 ## Classification
 

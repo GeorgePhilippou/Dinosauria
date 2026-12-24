@@ -45,7 +45,11 @@ No build step and no dependencies. Genus content is fetched per file at runtime,
 
 ### Editing a dinosaur
 
-Every genus has its own file in [`data/genera/`](data/genera/) — for example [`data/genera/tyrannosaurus.json`](data/genera/tyrannosaurus.json). Edit it (on GitHub, the pencil icon on the file page) and the change is live on the next load. [`data/genera/README.md`](data/genera/README.md) documents the fields. Edits to the reviewed `record` fields are picked up by the catalogue grid after the `genera-index` GitHub Action rebuilds `data/genera-index.js`, which it does automatically on push. The site also installs a service worker for offline use, which serves the copy it has and refreshes in the background — so after an edit, reload twice (or hard-refresh) to see it.
+Every genus page is rendered from one Markdown file in [`data/profiles/`](data/profiles/) — for example [`data/profiles/tyrannosaurus.md`](data/profiles/tyrannosaurus.md). Edit it (on GitHub, the pencil icon on the file page) to change what readers see; [`data/profiles/README.md`](data/profiles/README.md) documents the fields and house style.
+
+On push, the `genera-index` GitHub Action rebuilds `data/genera-index.js`, which copies each profile's diet, size, mass and localities into the catalogue so cards and profile pages agree. The catalogue's period, age, description and facts still come from the `review.record` block in [`data/genera/`](data/genera/) (see [its README](data/genera/README.md)), so a change of age or period must be made in both files.
+
+The site also installs a service worker for offline use, which serves the copy it has and refreshes in the background — so after an edit, reload twice (or hard-refresh) to see it.
 
 ### Shareable links
 
@@ -117,8 +121,9 @@ The DOI check requires an internet connection. A profile is not marked fully rev
 ```
 ├── index.html                  # Main application
 ├── data/
-│   ├── genera/                 # One JSON file per genus: prose, evidence, review, presentation
-│   ├── genera-index.js         # Generated extract of review record fields for the catalogue grid
+│   ├── profiles/               # One Markdown file per genus: the profile page
+│   ├── genera/                 # One JSON file per genus: catalogue record, review trail, evidence
+│   ├── genera-index.js         # Generated extract of both for the catalogue grid
 │   ├── existing-dinosaurs.js   # 100 original catalogue records
 │   ├── nhm-imported-dinosaurs.js  # 228 NHM-imported catalogue records
 │   ├── pbdb-enrichment.js      # PBDB occurrence/taxonomy context

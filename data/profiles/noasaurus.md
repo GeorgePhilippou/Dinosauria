@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Ceratosauria, Abelisauroidea
 summary: Noasaurus leali was a small noasaurid theropod from the Lecho Formation of Argentina, based on a fragmentary disarticulated skeleton including skull and limb elements.
 image:
   file: Noasaurus leali skeletal diagram.png
+  credit: "Jaime A. Headden ( User:Qilong ) · CC BY 3.0"
 sites:
   - name: Lecho / Salta Formation
     region: Salta, Argentina
@@ -68,7 +69,7 @@ The Lecho Formation in Salta represents a Late Maastrichtian fluvial to aeolian 
 
 Maastrichtian fluvial red-bed deposits in north-western Argentina that yielded the holotype Noasaurus material.
 
-The Lecho Formation is latest Cretaceous; the genus is not established across the full 84-66 Ma interval.
+The Lecho Formation is latest Cretaceous.
 
 ## Classification
 

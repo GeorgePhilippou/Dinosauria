@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Anchisauria]
 summary: "Anchisaurus polyzelus was a small early sauropodomorph from the Portland Formation of Connecticut and Massachusetts. Its anatomy is based on several incomplete skeletons, including the neotype YPM 1883; Ammosaurus is a junior synonym."
 image:
   file: Anchisaurus skeleton Huene.png
+  credit: "Friedrich von Huene · Public domain"
 sites:
   - name: Portland / Agawam Formation
     region: Connecticut and Massachusetts, USA

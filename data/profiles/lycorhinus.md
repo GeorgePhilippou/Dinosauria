@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Heterodontosauridae, Heterodontosauri
 summary: "Lycorhinus angustidens was a small bipedal heterodontosaurid from the upper Elliot Formation of South Africa. The name is anchored by a dentary preserved largely as an impression; a partial skull and other jaws have been referred, but some referrals and the synonymy of Lanasaurus remain debated."
 image:
   file: Lycorhinus.jpg
+  credit: "Paul C. Sereno · CC BY 3.0"
 sites:
   - name: Upper Elliot Formation
     region: Eastern Cape / Free State, South Africa
@@ -46,7 +47,7 @@ tier: drafted
 
 ## Overview
 
-Lycorhinus was a small heterodontosaurid ornithischian dinosaur that lived during the Early Jurassic (Sinemurian), approximately 196–190 million years ago, in what is now the Upper Elliot Formation of South Africa. It is known from very fragmentary material — ultimately reduced over time to a single tooth and the impression of a jaw — making detailed reconstructions uncertain. The type species is Lycorhinus angustidens, named in 1924 by Sidney Haughton.
+Lycorhinus was a small heterodontosaurid ornithischian dinosaur that lived during the Early Jurassic (Sinemurian), in what is now the Upper Elliot Formation of South Africa. It is known from very fragmentary material — ultimately reduced over time to a single tooth and the impression of a jaw — making detailed reconstructions uncertain. The type species is Lycorhinus angustidens, named in 1924 by Sidney Haughton.
 
 The genus name, derived from Greek words for 'wolf' and 'nose', reflects the canine-like teeth that are characteristic of heterodontosaurids — a family of early ornithischians notable for possessing differentiated teeth including tusk-like caniniforms. The limited and degraded material of Lycorhinus has generated considerable taxonomic complexity, with several other heterodontosaurid taxa at various times considered synonyms or species of Lycorhinus, including Heterodontosaurus, Abrictosaurus, and Lanasaurus.
 
@@ -70,7 +71,7 @@ Type dentary impression plus disputed referred partial skull and jaws.
 
 The holotype jaw fragment of Lycorhinus angustidens was found in Early Jurassic redbeds; a partial skull from the same locality has since been referred to the genus.
 
-Corrected from Late Triassic to Early Jurassic based on the upper Elliot Formation provenance.
+Its Early Jurassic age follows from its upper Elliot Formation provenance.
 
 ## Classification
 

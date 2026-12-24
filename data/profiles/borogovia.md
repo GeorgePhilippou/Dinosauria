@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Maniraptora, 
 summary: Borogovia gracilicrus was a small troodontid theropod from the Maastrichtian Nemegt Formation of Mongolia. It is based on one fragmentary lower hind limb, so its skull, trunk, feathers and total body size are inferred from relatives.
 image:
   file: Borogovia.jpg
+  credit: "Halszka Osmólska · CC BY 4.0"
 sites:
   - name: Nemegt Formation
     region: Ömnögovi Province, southern Mongolia

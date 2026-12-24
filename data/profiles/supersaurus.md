@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Sauropodomorpha, Sauropoda, Diplodocoid
 summary: Supersaurus vivianae was a very large diplodocid from the Morrison Formation, founded on a scapulocoracoid and known through referred partial skeletons.
 image:
   file: Supersaurus vivianae.jpg
+  credit: "Ghedoghedo · CC BY-SA 3.0"
 sites:
   - name: "Morrison Formation — Dry Mesa Quarry"
     region: Delta County, Colorado, USA
@@ -62,7 +63,7 @@ Holotype scapulocoracoid plus multiple referred partial skeletons from separate 
 The enormous individual bones — particularly the 2.4 m scapulocoracoid — directly document extreme body size; diplodocid proportions confirm its classification.
 
 - The Jimbo specimen adds articulated vertebral material but no complete skeleton exists.
-- Very long body estimates are plausible; the catalogue 35-tonne point mass is too precise and is removed.
+- Very long body estimates are plausible, but no single mass figure is precise enough to quote.
 
 ## Where it lived
 

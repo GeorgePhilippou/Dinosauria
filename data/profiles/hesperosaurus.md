@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Stegosauria, Stegosaurid
 summary: Hesperosaurus mjosi was a stegosaurid from the Morrison Formation of Wyoming and Montana. Partial skeletons include skull and armour, but some researchers combine the species as Stegosaurus mjosi while others retain Hesperosaurus as a distinct genus.
 image:
   file: Hesperosaurus Holotype FukuiJH.jpg
+  credit: "Palaeotaku · CC BY 4.0"
 sites:
   - name: Morrison Formation
     region: Wyoming, USA
@@ -44,7 +45,7 @@ tier: drafted
 
 ## Overview
 
-Hesperosaurus (meaning 'western lizard') was a herbivorous stegosaurid dinosaur from the Late Jurassic of the western United States, living approximately 155–143 million years ago. It is known from a complete skeleton and skull, collected from the Morrison Formation of Wyoming and Montana. It reached an estimated 6 metres in length and bore the distinctive plates along its back and spikes on its tail characteristic of stegosaurs. It was named by Carpenter, Miles and Cloward in 2001.
+Hesperosaurus (meaning 'western lizard') was a herbivorous stegosaurid dinosaur from the Late Jurassic of the western United States. It is known from a complete skeleton and skull, collected from the Morrison Formation of Wyoming and Montana. It reached an estimated 6 metres in length and bore the distinctive plates along its back and spikes on its tail characteristic of stegosaurs. It was named by Carpenter, Miles and Cloward in 2001.
 
 Hesperosaurus is placed within Stegosaurinae, the subfamily that includes the iconic Stegosaurus. The well-preserved skull material makes it one of the more completely known stegosaurids from the Morrison Formation and provides comparative data against which more fragmentary material can be assessed. Some researchers have considered Hesperosaurus to be a junior synonym of Stegosaurus, though it is generally retained as a distinct genus based on differences in plate morphology and other features.
 

@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauroidea]
 summary: Protohadros byrdi was a non-hadrosaurid hadrosauroid from the Woodbine Formation of Texas, known from a partial skull with limited postcranial material.
 image:
   file: Protohadros by the beach.png
+  credit: "Bubblesorg · CC BY 4.0"
 sites:
   - name: Lewisville / Woodbine Formation
     region: Texas, USA

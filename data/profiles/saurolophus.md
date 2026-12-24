@@ -18,6 +18,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauridae, Sauroloph
 summary: Saurolophus comprises the North American S. osborni and Asian S. angustirostris, both known from skulls and skeletons. They share a solid backswept cranial crest but differ in anatomy and abundance.
 image:
   file: Saurolophus osborni.jpg
+  credit: "Futureman1199 · CC BY-SA 4.0"
 sites:
   - name: Horseshoe Canyon Formation
     region: Alberta, Canada

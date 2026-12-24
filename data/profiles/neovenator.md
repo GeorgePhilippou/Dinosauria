@@ -18,6 +18,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Tetanurae, Allosauroidea, Ca
 summary: Neovenator salerii was a large allosauroid theropod from the Wessex Formation of the Isle of Wight, known from one relatively complete partial skeleton with skull and postcranial material.
 image:
   file: Neovenator NT.jpg
+  credit: "Nobu Tamura · CC BY 3.0"
 sites:
   - name: Wessex Formation
     region: Isle of Wight, England, UK

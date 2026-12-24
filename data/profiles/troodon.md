@@ -124,7 +124,7 @@ Dental and partial skeletal evidence once grouped under Troodon has been split o
 
 Late Cretaceous North American records, but the genus is now treated cautiously.
 
-A single genus-wide 77-66 Ma range is not defensible while the name-bearing tooth and referred skeletons remain taxonomically disputed. The current 2025 species concept focuses on Campanian Montana and Alberta material.
+The age range of the genus as a whole is uncertain while the name-bearing tooth and referred skeletons remain taxonomically disputed. The current 2025 species concept focuses on Campanian Montana and Alberta material.
 
 ## Classification
 

@@ -17,6 +17,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Tyrannosauroi
 summary: Guanlong wucaii was an early crested tyrannosauroid from the Shishugou Formation of Xinjiang, China. Two associated skeletons, an adult and a juvenile, preserve much of the skull and body and show the long arms and three-fingered hands of early tyrannosauroids.
 image:
   file: Guanlong - Baoding.jpg
+  credit: "Jonathan Chen · CC BY 4.0"
 sites:
   - name: Shishugou Formation
     region: Junggar Basin, Xinjiang, China

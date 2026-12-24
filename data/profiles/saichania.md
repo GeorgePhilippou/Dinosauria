@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Thyreophora, Ankylosauria, Ankylosaur
 summary: Saichania chulsanensis was an ankylosaurid from the Baruungoyot Formation of Mongolia, based on a skull and partial associated skeleton with additional referred material.
 image:
   file: Saichania.jpg
+  credit: "Shalom · CC BY-SA 3.0"
 sites:
   - name: Baruungoyot Formation
     region: Omnogov, Mongolia
@@ -47,7 +48,7 @@ tier: drafted
 
 ## Overview
 
-Saichania (meaning 'beautiful' in Mongolian) was a large, heavily armoured ankylosaur from the Late Cretaceous of Mongolia and China, living approximately 80 million years ago (Campanian). Named by Maryańska in 1977, it reached an estimated 6.6 metres in length and is known from the Baruungoyot Formation of Omnogov province, Mongolia, and from probable occurrences in China. It was one of the most heavily armoured ankylosaurs known, with extensive dorsal and lateral body armour and a tail club.
+Saichania (meaning 'beautiful' in Mongolian) was a large, heavily armoured ankylosaur from the Late Cretaceous of Mongolia and China, living in the late Campanian. Named by Maryańska in 1977, it reached an estimated 6.6 metres in length and is known from the Baruungoyot Formation of Omnogov province, Mongolia, and from probable occurrences in China. It was one of the most heavily armoured ankylosaurs known, with extensive dorsal and lateral body armour and a tail club.
 
 Saichania belongs to Ankylosaurinae within Ankylosauridae and is closely related to Tarchia from the slightly younger Nemegt Formation. Its well-preserved material, including partial skulls and body armour, has made it a key reference for understanding Asian ankylosaur anatomy. Unlike the drier Djadokhta fauna of Pinacosaurus, Saichania may have inhabited more arid dune environments based on its depositional context in the Baruungoyot Formation.
 
@@ -72,7 +73,7 @@ Holotype skull and partial skeleton plus disputed referrals.
 
 Campanian desert-environment deposits that yielded the type and referred Saichania material with preserved osteoderms.
 
-The type is late Campanian Baruungoyot Formation; an isolated 80 Ma point is not justified.
+The type specimen comes from the late Campanian Baruungoyot Formation.
 
 ## Open questions
 

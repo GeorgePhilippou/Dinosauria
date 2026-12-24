@@ -16,6 +16,7 @@ classification: [Dinosauria, Saurischia, Theropoda, Ceratosauria, Abelisauridae,
 summary: Aucasaurus garridoi was an abelisaurid theropod from the Anacleto Formation of Patagonia. Its single holotype preserves a nearly complete skull and much of the articulated skeleton, making it one of the anatomically best known abelisaurids.
 image:
   file: Aucasaurus.jpg
+  credit: "Kabacchi · CC BY 2.0"
 sites:
   - name: Anacleto Formation (Neuquén Group)
     region: Neuquén, Argentina
@@ -38,7 +39,7 @@ tier: drafted
 
 ## Overview
 
-Aucasaurus garridoi was an abelisaurid theropod dinosaur from the Late Cretaceous of Patagonia, Argentina, living approximately 84–72 million years ago during the Campanian stage. Estimated at about 5 metres in length, it is known from an almost complete skeleton recovered from the Anacleto Formation of Neuquén Province, making it one of the most completely known abelisaurids. Its name refers to Auca Mahuevo, the site near which it was found.
+Aucasaurus garridoi was an abelisaurid theropod dinosaur from the Late Cretaceous of Patagonia, Argentina. Estimated at about 5 metres in length, it is known from an almost complete skeleton recovered from the Anacleto Formation of Neuquén Province, making it one of the most completely known abelisaurids. Its name refers to Auca Mahuevo, the site near which it was found.
 
 Named by Coria, Chiappe, and Dingus in 2002, Aucasaurus is placed within the family Abelisauridae, a group of robust, short-armed theropods that dominated large predator niches in Gondwana during the Cretaceous. It is more completely known than many abelisaurids and has provided important anatomical data about the group, including details of the highly reduced forelimbs and the robust skull morphology characteristic of abelisaurids.
 

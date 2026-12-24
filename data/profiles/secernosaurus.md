@@ -17,6 +17,7 @@ classification: [Dinosauria, Ornithischia, Ornithopoda, Hadrosauridae, Sauroloph
 summary: Secernosaurus koerneri was a South American saurolophine hadrosaurid known from fragmentary, disarticulated cranial and postcranial remains.
 image:
   file: Secernosaurus koerneri.png
+  credit: "Connor Ashbridge · CC BY-SA 4.0"
 sites:
   - name: Lago Colhué Huapi / Chubut Formation
     region: Chubut, Argentina
