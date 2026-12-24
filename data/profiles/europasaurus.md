@@ -38,39 +38,28 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=96547"
   - cite: "Wikipedia: Europasaurus"
     url: "https://en.wikipedia.org/wiki/Europasaurus"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Europasaurus holgeri was a small macronarian sauropod from the Late Jurassic Kimmeridgian beds of northern Germany (~154–151 Ma), reaching approximately 6.2 metres in length — roughly a third of the size of its closest mainland relatives. Named by Sander et al. in 2006, it represents the first unequivocal case of insular dwarfism documented in a non-avian dinosaur. Its fossils come from what was then a shallow-water carbonate island platform within the Late Jurassic European archipelago, isolated enough from continental landmasses to drive significant size reduction over multiple generations.
+Europasaurus was a dwarf sauropod from the Late Jurassic of northern Germany.
 
-The case for insular dwarfism rests on bone histology: cortical analysis of femora and tibiae demonstrates that the Europasaurus specimens are skeletally mature adults, not juveniles of a larger species. This distinguishes it decisively from other small sauropod records where small size could simply reflect immaturity. As an island-adapted giant, Europasaurus documents how isolation and resource limitation can rapidly reshape body size even in the most massive of dinosaur lineages.
+Sander and colleagues showed in 2006, from the structure of its bones, that its small size reflected dwarfing on an island rather than youth.
 
 ## Anatomy & life
 
-During the Kimmeridgian, the region that is now northern Germany formed part of a shallow carbonate platform archipelago separated from the main European and Tethyan landmasses. Resource scarcity on island environments consistently drives size reduction in large herbivores — a phenomenon well-documented in Pleistocene island elephants and hippos. Europasaurus is the clearest dinosaurian example: its ancestors were likely normal-sized macronarians that colonised the platform, after which generations of restricted food and space progressively reduced body size. The rate of dwarfing implied by the fossil record suggests it could have occurred within a few hundred thousand years.
-
-Despite its small size, Europasaurus retains the characteristic macronarian body plan: a relatively elongated neck, columnar limbs, and broad barrel-shaped torso. Growth curve analysis from the Langenberg assemblage — which preserves juveniles, subadults, and adults — shows that young Europasaurus grew rapidly before slowing markedly at skeletal maturity, a pattern similar to larger sauropods but compressed into a much smaller adult size. The multi-individual assemblage at Langenberg probably reflects a mass-death event, possibly from a storm surge washing carcasses into the lagoon.
+It was a four-legged plant-eater. Growth marks show that some small individuals were fully adult. Its dwarfing appears to have involved retaining youthful features into adulthood, especially in the skull.
 
 ## Fossil record
 
-The Europasaurus fossils were first collected by amateur palaeontologist Holger Lüdtke at the Langenberg Quarry in 1998; the genus was formally described by Sander and colleagues in 2006 in Nature, with the species name holgeri honouring the discoverer. Initial scepticism centred on whether the small bones simply belonged to juvenile individuals of a known large sauropod. Bone histology settled the question: the outer circumferential lamellae and annuli in the cortical bone of large specimens are the hallmarks of skeletal maturity, confirming that 6-metre animals were full-grown adults.
-
-Abundant multi-individual cranial and postcranial remains across an ontogenetic series.
-
-- The assemblage is rich but does not contain one complete articulated skeleton.
-- Adult status of small individuals is supported by growth marks and slowed growth, not body size alone.
-- Skulls, vertebrae and limb bones document much of the anatomy across different individuals.
+A quarry has yielded separate bones from more than a dozen individuals, from juveniles to adults. Skulls, vertebrae and limbs are all represented, though no complete articulated skeleton is known and bones must be matched by size and shape.
 
 ## Where it lived
 
-The Langenberg Quarry near Goslar is the primary source of Europasaurus material, preserving dozens of individuals of various ages in Kimmeridgian marine carbonate beds — the bones were transported from an adjacent island platform into a shallow lagoon.
+The bones come from the Langenberg Quarry. The region then lay among islands.
 
-The quarry horizon is late Kimmeridgian and commonly placed near 154 Ma.
+## Classification
 
-## Open questions
-
-- Elements are disarticulated and must be associated by size and morphology.
-- The exact number of individuals and fine brachiosaurid position vary by study.
+Europasaurus is a macronarian sauropod, often placed among early brachiosaurids. A 2020 study of its limbs noted that its exact position is still controversial.

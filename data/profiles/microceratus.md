@@ -36,7 +36,7 @@ sources:
     doi: 10.1666/07-069.1
   - cite: "Natural History Museum Dino Directory: microceratus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/microceratus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

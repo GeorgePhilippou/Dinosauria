@@ -39,7 +39,7 @@ sources:
     doi: "10.1671/0272-4634(2007)27%5B87:ANTDTF%5D2.0.CO;2"
   - cite: "Natural History Museum Dino Directory: urbacodon"
     url: "https://www.nhm.ac.uk/discover/dino-directory/urbacodon.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

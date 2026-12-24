@@ -40,7 +40,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/othnielia.html"
   - cite: "PBDB: Othnielia occurrences"
     url: "https://paleobiodb.org/navigator/?taxon_id=38737"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

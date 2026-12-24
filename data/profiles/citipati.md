@@ -40,41 +40,32 @@ sources:
     url: "https://en.wikipedia.org/wiki/Citipati"
   - cite: "PBDB: Citipati occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Citipati&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Citipati was a medium-sized oviraptorid dinosaur from the Late Cretaceous of Mongolia, found primarily at the Ukhaa Tolgod locality of the Djadochta Formation. Reaching about 2.1 metres in length, it was a feathered omnivore with a prominent bony crest on its skull and a toothless beak. Its name means 'lord of the funeral pyre' in Sanskrit, referencing a figure from Tibetan Buddhism.
-
-Named by Clark, Norell, and Barsbold in 2001, Citipati osmolskae is one of the best-known oviraptorids thanks to multiple well-preserved specimens, including individuals found preserved in brooding posture over nests of eggs. These remarkable brooding specimens—initially misidentified as Oviraptor—confirmed that parental nest-guarding behaviour analogous to modern birds was present in non-avian dinosaurs, a key finding in dinosaur palaeontology.
+Citipati was a large oviraptorid from the Late Cretaceous of Mongolia, known for skeletons found sitting on nests. It was named by Clark, Norell and Barsbold.
 
 ## Anatomy & life
 
-The most scientifically celebrated Citipati specimens are individuals found preserved in a brooding posture directly over clutches of eggs, with arms and body spread in a manner strikingly similar to brooding modern birds. These specimens provided some of the strongest direct evidence that non-avian theropods exhibited bird-like nesting and parental care. The posture indicates that the forelimbs were covered by feathers used to shelter the eggs, further reinforcing the close relationship between theropods and birds.
+It had a toothless beak. Adults preserved over clutches of eggs show that it brooded in a bird-like posture, although the finer details of incubation cannot be worked out. What it ate is unresolved.
 
-Citipati had a prominent bony crest on its skull, a feature found in various oviraptorids. The crest may have been used in display behaviour or species recognition. Like all oviraptorids, it was toothless with a parrot-like beak, and its forelimbs were long with three-clawed hands. Its overall body plan was bird-like, with a short tail ending in a pygostyle-like structure, and it was almost certainly feathered.
+One nesting adult preserves what appears to be the horny sheath of a claw. A 2016 study found that it responded to tests for the protein of bird feathers and claws.
 
 ## Fossil record
 
-Citipati osmolskae was described in 2001 by James Clark, Mark Norell, and Rinchen Barsbold from specimens collected during American Museum of Natural History expeditions to the Gobi Desert in the 1990s. The genus name comes from the Citipati, skeletal figures in Tibetan Buddhist iconography, while the species honours Halszka Osmólska, a distinguished Polish palaeontologist. Earlier brooding specimens from the same region had been mistakenly identified as Oviraptor.
-
-Multiple skulls and partial to near-complete skeletons, embryos, eggs and brooding adults.
-
-- Adult specimens preserved over nests support brooding posture, though fine behavioural details remain inferred.
-- The famous specimen called Big Mama is referred to Citipati; not every crest-bearing Djadokhta oviraptorid belongs to this species.
+Several skulls and skeletons are known, along with embryos, eggs and brooding adults. The famous brooding specimen nicknamed "Big Mama" is referred to Citipati.
 
 ## Where it lived
 
-The Djadochta Formation represents a semi-arid dune environment in the Late Cretaceous Gobi Desert. Citipati shared this habitat with protoceratopsids, the small dromaeosaurid Velociraptor, the troodontid Saurornithoides, and the ankylosaur Pinacosaurus. The nesting behaviour of Citipati is interpreted as an adaptation to the variable, possibly unpredictable rainfall conditions of this desert environment.
+The main fossils come from Ukhaa Tolgod, in the Djadokhta Formation of the Gobi Desert.
 
-Campanian sandstone formation in the Gobi Desert yielding the primary Citipati specimens, including brooding individuals on nests.
+## Classification
 
-The Djadokhta Formation is late Campanian, broadly about 75-71 million years old.
+Citipati is a member of Oviraptoridae. Not every crested oviraptorid from these rocks belongs to it.
 
 ## Open questions
 
-- Several Djadokhta oviraptorid morphs remain unnamed or differently assigned.
-- Nest posture does not reveal the complete incubation strategy.
-- Diet is unresolved.
+- Several oviraptorid forms from the Djadokhta Formation are still unnamed or assigned elsewhere.

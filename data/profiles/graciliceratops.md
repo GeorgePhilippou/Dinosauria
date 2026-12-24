@@ -40,7 +40,7 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=67673"
   - cite: "NHM: Graciliceratops profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/graciliceratops.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

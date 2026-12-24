@@ -37,43 +37,30 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/magyarosaurus.html"
   - cite: "Wikipedia: Magyarosaurus"
     url: "https://en.wikipedia.org/wiki/Magyarosaurus"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Magyarosaurus was a remarkably small titanosaurian sauropod dinosaur that lived during the Late Cretaceous (Maastrichtian), approximately 70–66 million years ago, in what is now Transylvania, Romania. It is one of the smallest known adult sauropods, tiny compared with its gigantic titanosaur relatives. The type and only species is Magyarosaurus dacus.
-
-Magyarosaurus is a classic example of insular dwarfism: it lived on what was then the Hateg Island, a land area isolated in the Tethys Sea, where limited resources and the absence of large predators favoured the evolution of reduced body size. Studies using bone histology have confirmed that small Magyarosaurus individuals were genuinely adults with fully developed bones, ruling out the possibility that they were merely juveniles of a larger species. This makes it one of the best-documented cases of dinosaur island dwarfism.
+Magyarosaurus was a small titanosaur from the latest Cretaceous of Romania, and a classic example of island dwarfism.
 
 ## Anatomy & life
 
-The small size of Magyarosaurus is explained by insular dwarfism — the tendency for large animals to evolve smaller body sizes when isolated on islands with limited food resources. During the Late Cretaceous, Transylvania formed part of the Haţeg Island, surrounded by the Tethys Sea. A 2010 histological study by Csiki and colleagues confirmed from bone growth rings that small Magyarosaurus specimens were indeed fully grown adults rather than juveniles.
-
-Magyarosaurus was part of an unusual island fauna that included other dwarfed dinosaurs such as the hadrosaur Telmatosaurus and the iguanodontian Zalmoxes, alongside the large theropod Balaur. The Haţeg ecosystem is one of the best-studied Late Cretaceous island faunas globally, providing a remarkable case study in how isolation affects evolution.
+It was a four-legged plant-eater. Some researchers suggested that the small bones belonged to juveniles of a larger animal, but a 2010 study of bone tissue found that even the smallest samples looked like mature or old sauropods. It grew unusually slowly for its group.
 
 ## Fossil record
 
-Magyarosaurus was named in 1932 by Friedrich von Huene based on material collected from the Haţeg Basin of Transylvania (now Romania). The genus name means 'Magyar lizard', honouring the Magyar (Hungarian) people of the region, which was part of Hungary at the time of collection. The species name dacus refers to Dacia, the ancient Roman province covering modern Romania. Von Huene recognised it as an unusually small sauropod even at the time of description.
-
-Numerous disarticulated postcranial bones from multiple individuals; little secure cranial material.
-
-- Bone histology indicates that small individuals were mature, supporting island dwarfism rather than juvenility.
-- The skull is poorly known and full-body reconstructions are composites.
-- Other species historically assigned to Magyarosaurus are dubious or belong elsewhere.
+Many separate bones from several individuals are known, but no complete skeleton and very little of the skull. Restorations combine bones from different animals.
 
 ## Where it lived
 
-Multiple specimens of Magyarosaurus dacus have been recovered from Late Cretaceous terrestrial deposits in the famous Haţeg Basin.
-
-The core material is Maastrichtian Densus-Ciula Formation; older broad referrals are excluded.
+The fossils come from the Haţeg Basin, which was then part of an island.
 
 ## Classification
 
-Magyarosaurus has been placed within Saltasauridae, a derived titanosaur family that includes other relatively small titanosaurs such as Rapetosaurus from Madagascar. A 2005 phylogenetic analysis by Wilson and colleagues supported this placement. Saltasaurids are among the most derived titanosaurs, and their success in Gondwana during the latest Cretaceous is well-documented.
+Magyarosaurus is a titanosaur. Other species once placed in the genus are dubious or belong elsewhere.
 
 ## Open questions
 
-- Species-level assignment of many isolated bones is difficult.
-- Precise adult size and phylogenetic position vary by specimen sample.
+- Many isolated bones are hard to assign to a species, and adult size varies with the sample used.

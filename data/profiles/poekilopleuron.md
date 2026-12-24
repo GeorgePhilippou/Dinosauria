@@ -38,7 +38,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/poekilopleuron.html"
   - cite: "PBDB: Poekilopleuron occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Poekilopleuron&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

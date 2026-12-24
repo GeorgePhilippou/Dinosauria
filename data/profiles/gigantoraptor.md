@@ -11,11 +11,11 @@ length_m: null
 mass_kg: 2000
 diet: Omnivore
 posture: on 2 legs
-found_in: [Mongolia]
+found_in: [China]
 fossil_record: 1
 fossil_record_note: "High for giant body size and caenagnathid identity; low for skull, diet and maximum adult size."
 classification: [Dinosauria, Saurischia, Theropoda, Coelurosauria, Oviraptorosauria, Caenagnathidae]
-summary: Gigantoraptor erlianensis was a giant caenagnathid oviraptorosaur from the Iren Dabasu Formation of Inner Mongolia. One partial adult-sized skeleton preserves vertebrae, girdles and limbs but no skull, so its head and feeding apparatus are reconstructed from smaller relatives.
+summary: "Gigantoraptor erlianensis was a giant caenagnathid oviraptorosaur from the Iren Dabasu Formation of Inner Mongolia. One partial skeleton preserves a lower jaw, vertebrae, girdles and limbs but not the rest of the skull."
 image:
   file: Gigantoraptor - Baoding.jpg
   credit: "Jonathan Chen · CC BY 4.0"
@@ -37,41 +37,34 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/gigantoraptor.html"
   - cite: "PBDB: Gigantoraptor occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Gigantoraptor&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Gigantoraptor (meaning 'giant thief') was an oviraptorosaur theropod from the Late Cretaceous of Inner Mongolia, China. It is by far the largest known oviraptorosaur and one of the largest feathered (or potentially feathered) dinosaurs known. Its discovery revealed that gigantism evolved in the oviraptorosaur lineage to a degree not previously suspected.
+Gigantoraptor was a giant relative of Oviraptor from the Late Cretaceous of Inner Mongolia, China, named by Xu Xing and colleagues in 2007.
 
-Gigantoraptor erlianensis was described by Xu Xing and colleagues in 2007 from a single specimen found in the Iren Dabasu Formation near Erlian (Erenhot). The species is named after the formation and the region. Only the lower jaw is known from cranial material, and scientists estimate the animal died at approximately 12 years of age based on bone histology, suggesting it had not yet reached its full adult size. Its discovery compelled a reassessment of size limits within Oviraptorosauria and raised questions about whether very large oviraptorosaurs might have had different diets from their smaller relatives.
+It showed that this group of mostly small theropods could reach very large sizes.
 
 ## Anatomy & life
 
-Gigantoraptor dwarfed all other known oviraptorosaurs. This extreme gigantism is made more striking by the fact that its closest relatives were typically under 100 kilograms. The discovery demonstrated that oviraptorosaurs could achieve sizes comparable to large tyrannosaurids, challenging assumptions about maximum size limits in this lineage. Whether Gigantoraptor bore feathers remains unknown, as no integument has been preserved.
+Its bone tissue shows fast growth, and the known individual had not reached full maturity.
 
-Only the lower jaw is known from cranial material in Gigantoraptor, making it impossible to reconstruct the complete skull. However, the jaw morphology differs somewhat from typical smaller oviraptorosaurs, suggesting that Gigantoraptor may not have shared exactly the same diet. Smaller oviraptorosaurs are inferred to have eaten fruit, shellfish, eggs, and insects; the jaw proportions of Gigantoraptor may indicate a broader or more plant-dominated diet was necessary to sustain its bulk.
-
-A key finding from Xu and colleagues was that Gigantoraptor apparently grew faster in relative terms than many other large bipedal dinosaurs during its juvenile phase, before its growth rate slowed. This combination of rapid early growth followed by deceleration is unusual and may have been necessary to reach large adult size quickly enough to avoid predation during the vulnerable juvenile stage. Bone histology continues to be an important tool for understanding dinosaurian growth dynamics.
+The toothless lower jaw has a very deep beak, which a 2017 study compared with birds that process hard seeds, and its joint would have allowed the jaw to slide back and forth. This does not identify particular foods, and its diet remains unresolved.
 
 ## Fossil record
 
-Gigantoraptor erlianensis was described by Xu Xing and colleagues in 2007 from a specimen found in the Iren Dabasu Formation near Erlian, Inner Mongolia. The discovery was serendipitous: the excavation team was filming a documentary about Protoceratops when they encountered the unexpected giant. Bone histological analysis revealed the individual was approximately 12 years old at the time of death, indicating it was still growing.
-
-Single partial, headless skeleton with substantial axial and appendicular material.
-
-- The holotype is incomplete and lacks the skull, hands and much of the vertebral column.
-- Bone histology indicates rapid growth and that the individual had not reached maximum skeletal maturity.
-- Diet remains unresolved; gigantic size and toothless relatives do not identify specific foods.
+One partial skeleton is known, preserving a lower jaw, vertebrae, girdles and limbs. The rest of the skull, the hands and much of the backbone are missing.
 
 ## Where it lived
 
-The only known locality; the type specimen was found near Erenhot (Erlian) alongside sauropod Sonidosaurus, hadrosaurs Bactrosaurus and Gilmoreosaurus, and the tyrannosauroid Alectrosaurus.
+The skeleton comes from the Iren Dabasu Formation near Erenhot.
 
-The Iren Dabasu Formation age is debated; the broad mid-Late Cretaceous range is more honest than a single narrow date.
+## Classification
+
+Gigantoraptor is a caenagnathid oviraptorosaur, on an early branch of that family.
 
 ## Open questions
 
-- The skull is unknown and only one principal skeleton exists.
-- Formation age, maximum adult size and diet remain uncertain.
+- The age of the formation and the maximum adult size are uncertain.

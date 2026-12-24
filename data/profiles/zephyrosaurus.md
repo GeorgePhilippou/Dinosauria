@@ -36,7 +36,7 @@ sources:
     url: "https://www.biodiversitylibrary.org/page/52032093"
   - cite: "Natural History Museum Dino Directory: zephyrosaurus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/zephyrosaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

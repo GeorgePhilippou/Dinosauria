@@ -43,41 +43,34 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38558"
   - cite: "Lee et al. 2014 (Nature) — full skeleton description"
     url: "https://www.nature.com/articles/nature13874"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Deinocheirus mirificus was a colossal ornithomimosaur from the Nemegt Formation of Mongolia, dating to the late Maastrichtian (~70–66 Ma). Reaching approximately 11 metres in length and weighing an estimated 6,358 kg, it is the largest known ornithomimosaur by a wide margin — a genuine giant in a group otherwise dominated by ostrich-sized runners. Its name, 'terrible hand', reflects the fact that for nearly half a century after its description by Osmólska and Roniewicz in 1970, only a pair of enormous arms — each over 2.4 metres long — were known to science.
+Deinocheirus was a giant, toothless ornithomimosaur that walked on two legs, from the Late Cretaceous of Mongolia. Its name means "terrible hand".
 
-The discovery of two near-complete skeletons in 2006 and 2009 (published by Lee et al. in 2014) transformed understanding of this bizarre animal. Deinocheirus bore a pronounced neural spine hump along its back, a broad toothless duck-like bill, and hoof-like claws on its feet — adaptations for slow wading rather than fast pursuit. Stomach contents revealed over a thousand gastroliths alongside fish remains, confirming it as a megaomnivore that fed on aquatic vegetation and fish in the Nemegt river delta.
+For decades it was known mainly from a pair of enormous arms. Two later partial skeletons, described by Lee and colleagues in 2014, showed the rest of the animal to be stranger than the arms suggested.
 
 ## Anatomy & life
 
-Deinocheirus combined features of several different dinosaur groups. Its skull bore a broad, spatulate, toothless rostrum analogous to hadrosaurs, while the neural spines of the dorsal vertebrae formed a pronounced sail or hump reaching nearly 1.7 metres above the back. The forelimbs, though enormous, bore blunt curved claws more suited to hooking vegetation than to predation. Foot bones were unusually broad and hoof-like, consistent with slow movement in wet, marshy ground rather than the cursorial lifestyle typical of smaller ornithomimosaurs.
+It had a long, duck-like snout, a deep body, tall spines along the back and broad feet.
 
-Deinocheirus is classified as a megaomnivore. Gastroliths (more than 1,000 in the two 2014 specimens) indicate plant processing analogous to large herbivores, while fish bones in the stomach region confirm active fish feeding — probably by wading in the shallow floodplain channels of the Nemegt river delta. Its hump may have served as an energy reserve during seasonal food shortage. In the Nemegt ecosystem it coexisted with Tarbosaurus, the apex predator, which may have targeted subadult Deinocheirus rather than full-grown individuals.
-
-Deinocheirus resolves one of theropod palaeontology's longest-standing enigmas and demonstrates that ornithomimosaurs — a group typically characterised as lightly built cursors — could evolve extreme gigantism and ecological specialisation. It also illustrates the continuing importance of fossil repatriation: the poached specimens, recovered through international cooperation, were essential to understanding one of the most distinctive dinosaurs of the Cretaceous.
+Remains in the stomach region, together with swallowed stones, show a mixed and opportunistic diet that included both plants and fish. The proportions of that diet are unknown, as is the purpose of the tall spines.
 
 ## Fossil record
 
-The type specimen, collected during the 1965 Polish–Mongolian expedition, consisted only of a pair of forelimbs with their shoulder girdles — the largest theropod forelimbs known at the time, with hands bearing robust curved claws up to 25 cm long. For 44 years Deinocheirus was one of palaeontology's great mysteries. Two nearly complete skeletons recovered from the Nemegt Formation in 2006 and 2009 were initially poached and sold on the black market before being repatriated to Mongolia; their description by Lee et al. in 2014 finally revealed the full animal.
-
-Three complementary partial skeletons, including skull, axial skeleton and limbs.
-
-- The holotype preserves the shoulder girdle, enormous forelimbs and a few axial elements, not a complete body.
-- Two additional individuals preserve much of the skull and skeleton, but portions were reconstructed after poached bones were recovered.
-- Stomach-region remains and gastroliths support a mixed, opportunistic diet that included plants and fish; they do not establish a single exclusive diet.
+The original specimen preserves the shoulder girdle, the forelimbs and a few pieces of the backbone. The two later individuals supply much of the skull and skeleton. Some of their bones had been taken by poachers and were later recovered.
 
 ## Where it lived
 
-Main source of Deinocheirus material, including the two near-complete skeletons described in 2014; the formation also preserves Tarbosaurus, Therizinosaurus and Saurolophus.
+The fossils come mainly from the Nemegt Formation of the Mongolian Gobi.
 
-The Nemegt Formation is Maastrichtian; the genus should not be extended to the end-Cretaceous boundary without direct stratigraphic evidence.
+## Classification
+
+Deinocheirus belongs to Deinocheiridae, a branch of the ornithomimosaurs, the "ostrich mimic" theropods.
 
 ## Open questions
 
-- The exact diet proportions and function of the tall neural spines are unresolved.
-- The known adults remain incomplete and maximum mass is model-dependent.
+- Even the known adults are incomplete, so estimates of maximum mass depend on the model used.

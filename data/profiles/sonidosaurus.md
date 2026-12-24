@@ -39,7 +39,7 @@ sources:
     doi: 10.1080/02724634.2023.2199817
   - cite: "Natural History Museum Dino Directory: sonidosaurus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/sonidosaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

@@ -33,7 +33,7 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38612"
   - cite: "NHM: Indosuchus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/indosuchus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

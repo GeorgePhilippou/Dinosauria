@@ -41,43 +41,32 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/leaellynasaura.html"
   - cite: "Wikipedia: Leaellynasaura"
     url: "https://en.wikipedia.org/wiki/Leaellynasaura"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Leaellynasaura was a small herbivorous ornithischian dinosaur that lived during the late Aptian to early Albian stage of the Early Cretaceous, approximately 118–110 million years ago, in what is now Dinosaur Cove, Victoria, Australia. It was a lightly built bipedal animal adapted to a high-latitude polar environment that would have experienced extended periods of winter darkness. The only known species is Leaellynasaura amicagraphica.
-
-Described in 1989 by Tom Rich and Patricia Vickers-Rich, Leaellynasaura is notable for its proportionally large eye sockets, which led to speculation that it had enlarged eyes as an adaptation for seeing in low-light polar winters — though this inference remains debated. Its discovery at Dinosaur Cove, a site painstakingly excavated from sea cliffs, provided critical evidence that dinosaurs inhabited polar regions and raised questions about their thermoregulatory capabilities.
+Leaellynasaura was a small plant-eating dinosaur from the Early Cretaceous of Victoria, Australia, which then lay within the polar circle. The name honours Leaellyn Rich.
 
 ## Anatomy & life
 
-The large orbits in Leaellynasaura's skull led to the widely popularised suggestion that it possessed unusually large eyes for navigating polar darkness. However, orbit size does not directly measure eye size in dinosaurs, and the inference remains speculative. What is not in dispute is that Leaellynasaura inhabited a polar environment that experienced seasonal darkness, raising genuine questions about how it survived winter months.
+It was probably a small two-legged plant-eater, like related neornithischians. Most of its body is unknown.
+
+Popular pictures give it a very long tail. The skeletons that show this cannot currently be assigned to Leaellynasaura with confidence.
 
 ## Fossil record
 
-Leaellynasaura amicagraphica was described in 1989 by Australian palaeontologists Tom Rich and Patricia Vickers-Rich. The genus is named after their daughter Leaellyn Rich, while the species name amicagraphica means 'friend writing', honouring both the Friends of the Museum of Victoria and the National Geographic Society for their financial support of Australian palaeontology. Fossils were recovered from the spectacularly difficult excavation site at Dinosaur Cove on the Victorian coast.
-
-Incomplete type cranium and limited referred jaw material; postcranial referrals disputed.
-
-- The wiki must not present the famous long tail as securely belonging to Leaellynasaura.
-- The type is an incomplete cranium from a polar Cretaceous environment.
-- Bipedality and herbivory are likely at broad neornithischian level, but most body anatomy is unknown.
+Secure material centres on an incomplete skull, with a little referred upper jaw material.
 
 ## Where it lived
 
-Leaellynasaura is among the best-known dinosaurs from high-palaeolatitude Early Cretaceous Australia, which at that time sat within the Antarctic Circle. Its presence contributes to understanding how polar dinosaur communities were structured and provides evidence that small ornithopods were ecologically successful even in harsh seasonal environments.
-
-The holotype and referred specimens were recovered from Early Cretaceous fluvial sediments in coastal sea-cliff outcrops.
-
-The Eumeralla Formation record is late Aptian-early Albian, with local dates near 115-110 Ma.
+It comes from the Eumeralla Formation, in the rift valley that once separated Australia from Antarctica. Several small ornithopods have been named from this region.
 
 ## Classification
 
-Leaellynasaura has been classified as a basal ornithopod, though its exact phylogenetic position has been debated. Some analyses place it close to hypsilophodontid-grade ornithopods, a grouping now understood to be paraphyletic. Its precise relationships to other Australian ornithischians such as Atlascopcosaurus remain uncertain.
+It is a small neornithischian, with an uncertain position within that group.
 
 ## Open questions
 
-- The postcranial hypodigm is unresolved.
-- Fine phylogenetic position and adult size remain uncertain.
+- Which body skeletons, if any, belong to it is unresolved.

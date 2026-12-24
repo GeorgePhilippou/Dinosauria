@@ -41,41 +41,32 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/dracorex.html"
   - cite: "PBDB: Dracorex occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Dracorex&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Dracorex (meaning 'dragon king') was a pachycephalosaurian dinosaur from the very end of the Cretaceous period, approximately 66 million years ago, found in the Hell Creek Formation of South Dakota, USA. It is known primarily from a spectacular skull bearing prominent spikes, knobs and frills that give it a distinctly dragon-like appearance, rather than the domed skull typical of most pachycephalosaurs. The type and only species is Dracorex hogwartsia, fancifully named after the fictional school in J.K. Rowling's Harry Potter series.
+Dracorex is a name given to a flat-headed, spiky pachycephalosaur skull from the latest Cretaceous of the western United States. Its species name, hogwartsia, refers to the school in the Harry Potter books.
 
-Dracorex sits at the centre of an ongoing scientific debate: several researchers, most notably Jack Horner and Mark Goodman, have proposed that Dracorex may represent a juvenile growth stage of the more derived Pachycephalosaurus wyomingensis, with the flat-skulled, spiky morphology transforming into the characteristic dome as the animal matured. If correct, Dracorex (and the intermediate Stygimoloch) would be synonymised with Pachycephalosaurus, significantly simplifying Late Cretaceous pachycephalosaur diversity.
+Most evidence indicates that it is not a separate animal but a young Pachycephalosaurus.
 
 ## Anatomy & life
 
-Unlike the characteristic dome of most pachycephalosaurs, the skull of Dracorex is flat-topped and adorned with an array of bony horns, spikes, and irregular knobs around its margins. This combination of features is unique among described pachycephalosaurs and is the primary basis for its recognition as a distinct taxon — though it may also reflect its young age.
-
-Horner and Goodman (2009) argued that pachycephalosaur skull domes grew progressively with age: flat-skulled juveniles (Dracorex) transitioned to a thickened but still spiky stage (Stygimoloch) before developing the full dome of adult Pachycephalosaurus. Bone histology supports rapid remodelling of skull ornamentation in pachycephalosaurs, lending credence to the synonymy hypothesis, though it has not been universally accepted.
-
-Whether a distinct genus or a growth stage of Pachycephalosaurus, this animal lived in the Hell Creek ecosystem alongside Tyrannosaurus rex, Triceratops, and Edmontosaurus in the closing millions of years before the end-Cretaceous extinction. Pachycephalosaurs are inferred to have been herbivores or omnivores, and their robust skulls may have functioned in intraspecific combat or display.
+The skull is flat-topped and thin-roofed, with open joints between bones and a showy pattern of knobs and spikes. These are read as features of a juvenile, which would later have grown a thick dome.
 
 ## Fossil record
 
-Dracorex hogwartsia was formally described in 2006 by Robert Bakker and colleagues, based on a nearly complete skull and a few cervical vertebrae found in South Dakota. The whimsical species name was chosen partly to appeal to young people's interest in palaeontology, and the genus name references the skull's resemblance to European dragon iconography. The specimen is housed at the Children's Museum of Indianapolis.
-
-One partial juvenile skull with a few vertebrae.
-
-- The holotype is not a complete skeleton.
-- Its open sutures, thin skull roof and ornament pattern are juvenile features.
-- A separate adult Dracorex morph has not been demonstrated.
+It is known from one partial skull with a few neck vertebrae.
 
 ## Where it lived
 
-Yielded the holotype skull, which was donated to the Children's Museum of Indianapolis and described in 2006.
+It comes from the Hell Creek Formation.
 
-Restricted to the late Maastrichtian Hell Creek record of the holotype.
+## Classification
+
+Horner and Goodwin proposed in 2009 that Dracorex and Stygimoloch are growth stages of Pachycephalosaurus wyomingensis. In 2016 Goodwin and Evans described further young Pachycephalosaurus skull material nearly identical to the Dracorex holotype, supporting that view.
 
 ## Open questions
 
-- The synonymy is strongly supported but depends on an incomplete ontogenetic series.
-- The precise growth stage of the holotype is not known.
+- The series of growth stages is incomplete, and the exact age of the Dracorex individual is not known.

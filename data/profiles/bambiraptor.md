@@ -43,7 +43,7 @@ sources:
     url: "https://en.wikipedia.org/wiki/Bambiraptor"
   - cite: "PBDB: Bambiraptor occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Bambiraptor&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

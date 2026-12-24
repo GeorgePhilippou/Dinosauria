@@ -50,43 +50,32 @@ sources:
     url: "https://en.wikipedia.org/wiki/Cetiosaurus"
   - cite: "PBDB: Cetiosaurus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Cetiosaurus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Cetiosaurus was a large eusauropod dinosaur from the Middle Jurassic of England and possibly France, making it one of the best-known Jurassic sauropods from Britain. Reaching an estimated 18 metres in length, it was a massive, quadrupedal herbivore with a long neck and tail. Its name, meaning 'whale lizard', was given because its bones were initially mistaken by early researchers for those of a giant marine animal.
+Cetiosaurus was a large sauropod from the Middle Jurassic of England. Its name means "whale lizard".
 
-Named by John Phillips in 1871, with earlier material described by Richard Owen in 1841, Cetiosaurus was one of the first sauropods to be scientifically studied and holds a place in the early history of palaeontology. It is placed within the Cetiosauridae, an early-diverging eusauropod family. With 30 PBDB occurrences across England, Morocco, Spain, and France, Cetiosaurus-referred material has a wide geographic spread, though some referrals may be erroneous or involve distinct taxa.
+It was named early in the history of dinosaur study, and many species were later placed in it that may not belong together.
 
 ## Anatomy & life
 
-Cetiosaurus was among the first sauropod dinosaurs to be described scientifically and played a key role in the gradual recognition of giant terrestrial dinosaurs. Early confusion over its nature—sea monster or land animal—reflects the early state of palaeontology in the 19th century. Its eventual recognition as a terrestrial herbivore contributed to the emerging concept of Dinosauria as a group including very large land animals.
+It was a sturdy four-legged plant-eater. Little is known of its head.
 
 ## Fossil record
 
-Material now attributed to Cetiosaurus was first collected from Jurassic outcrops in England during the 1830s and described by Richard Owen in 1841, who initially considered it a giant crocodilian or marine reptile. The name Cetiosaurus ('whale lizard') reflects this misidentification. John Phillips formally described the best-known species, C. oxoniensis, in 1871 from more complete Oxfordshire material, establishing it as a land-dwelling sauropod.
-
-Several partial postcranial skeletons and very limited cranial material.
-
-- C. oxoniensis was conserved as the type species to stabilise the long-used genus name.
-- Most historical Cetiosaurus species are not necessarily congeneric with C. oxoniensis.
+Several partial skeletons of the body are known. A well-preserved one from Rutland includes nearly the whole neck, parts of the back and tail, a thigh bone and ribs.
 
 ## Where it lived
 
-During the Middle Jurassic, England lay at a subtropical latitude and was covered by shallow tropical seas interspersed with low islands. Cetiosaurus lived on these landmasses, browsing on vegetation. Its solid vertebrae and large body mass suggest it was less agile than the hollow-boned sauropods of the Late Jurassic, but it was one of the dominant large herbivores of its time and region.
-
-Middle Jurassic limestone deposits yielding the most complete and well-documented Cetiosaurus material.
-
-Secure C. oxoniensis material is Bathonian in the Great Oolite Group.
+The fossils come from Middle Jurassic rocks of the Great Oolite Group and equivalent beds in England.
 
 ## Classification
 
-Cetiosaurus had a moderately long neck and tail, solid (not highly pneumatised) vertebrae compared to later sauropods, and robust limbs. Its solidly built vertebrae distinguish it from the hollow-boned titanosaurs and diplodocids, placing it among more basal eusauropods. Multiple species have been assigned to Cetiosaurus historically, but most are now considered nomina dubia or reassigned to other genera.
+Cetiosaurus oxoniensis is the species that anchors the name. It is an early eusauropod; a 2002 analysis placed it as probably the closest relative of the neosauropods.
 
 ## Open questions
 
-- Historical referrals are taxonomically heterogeneous.
-- Its exact position among basal eusauropods varies.
-- No complete skull is known.
+- Which of the other historical species belong in the genus, and how large it grew, remain uncertain.

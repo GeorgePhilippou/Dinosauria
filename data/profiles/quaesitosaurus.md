@@ -38,7 +38,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/quaesitosaurus.html"
   - cite: "PBDB: Quaesitosaurus occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Quaesitosaurus&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

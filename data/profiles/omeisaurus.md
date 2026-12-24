@@ -45,7 +45,7 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38702"
   - cite: "Wikipedia: Omeisaurus"
     url: "https://en.wikipedia.org/wiki/Omeisaurus"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

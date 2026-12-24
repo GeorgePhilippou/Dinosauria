@@ -35,39 +35,32 @@ sources:
     doi: 10.1098/rspb.2006.3566
   - cite: "Natural History Museum Dino Directory: yinlong"
     url: "https://www.nhm.ac.uk/discover/dino-directory/yinlong.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Yinlong ('hidden dragon') was a small, basal ceratopsian dinosaur from the Middle to Late Jurassic of Xinjiang, China. Reaching about 1.2 metres in length, it was a bipedal or semi-quadrupedal herbivore with a relatively large head compared to its body. The type and only species, Yinlong downsi, was described in 2006 from the Shishugou Formation of Xinjiang and is recognised as the earliest known unambiguous ceratopsian dinosaur.
-
-Named by Xu Xing, Forster, Clark, and Mo in 2006, Yinlong is scientifically extraordinary because it documents the origin of Ceratopsia at a time and place previously unknown to yield this group. Its anatomy shows a mosaic of features linking ceratopsians, pachycephalosaurs, and heterodontosaurids, and it is placed at or near the base of the ceratopsian family tree, making it crucial for understanding the origins of one of the most spectacularly diverse dinosaur groups of the Cretaceous.
+Yinlong was a small early member of the horned dinosaur line from the Late Jurassic of Xinjiang, China, named by Xu Xing and colleagues in 2006. Its name means "hidden dragon".
 
 ## Anatomy & life
 
-Yinlong is the earliest well-documented ceratopsian dinosaur, pushing back the origins of the group into the Late Jurassic. Prior to its discovery, the ceratopsian record was largely Cretaceous. Its existence implies that the Marginocephalia — the group uniting ceratopsians and pachycephalosaurs — had already diverged from other ornithischians by the Jurassic, consistent with molecular-clock estimates but previously lacking fossil evidence.
+Its skull has the rostral bone, the extra beak bone that marks ceratopsians, alongside features of earlier ornithischians.
 
-Yinlong combines features seen in ceratopsians (a rostral bone forming the tip of the upper beak, key ceratopsian synapomorphies) with characters reminiscent of pachycephalosaurs (thickened skull roof) and heterodontosaurids (fang-like teeth in the lower jaw). This mosaic anatomy confirms the phylogenetic hypothesis that Marginocephalia is sister to Ornithopoda within Neornithischia and helps illuminate the ancestral body plan of the ceratopsian lineage.
-
-The Shishugou Formation of Xinjiang also yielded the primitive tyrannosaur Guanlong wucaii from the same locality, providing an important window into Jurassic Asian ecosystems. The fauna includes early members of theropod, sauropod, and ornithischian lineages, suggesting that the Jurassic of Central Asia harboured the early diversification of many major dinosaur groups that would dominate the later Cretaceous worldwide.
+Stones found with skeletons may have been swallowed to help digestion. They do not show which foods it ate.
 
 ## Fossil record
 
-Yinlong downsi was described in 2006 by Xu Xing, Catherine Forster, James Clark, and Mo Jinyou from a nearly complete skeleton recovered from the Shishugou Formation of Xinjiang. The genus name means 'hidden dragon' in Chinese, a reference to the 2000 film 'Crouching Tiger, Hidden Dragon' partly filmed near the discovery locality. The species name honours American palaeontologist Will Downs who collected the specimen.
-
-Several partial to articulated skeletons with skulls.
-
-- Its skull combines early ornithischian features with a ceratopsian rostral bone.
-- Gastrolith-like stones occur with specimens, but exact diet remains broadly herbivorous or omnivorous rather than categorically established.
+Several partial to joined skeletons with skulls are known.
 
 ## Where it lived
 
-The Oxfordian-age formation from which Yinlong downsi was recovered, also yielding the giant theropod Guanlong wucaii.
+It comes from the upper part of the Shishugou Formation.
 
-The upper Shishugou type horizon is Oxfordian near 160 Ma.
+## Classification
+
+Yinlong is an early ceratopsian. It shares features with both heterodontosaurids and pachycephalosaurs, which its describers took as support for uniting horned and dome-headed dinosaurs in Marginocephalia.
 
 ## Open questions
 
-- Diet breadth and exact basal ceratopsian branching remain uncertain.
+- The exact order of branching among the earliest ceratopsians is uncertain.

@@ -35,7 +35,7 @@ sources:
     doi: 10.4202/app.2012.0151
   - cite: "Natural History Museum Dino Directory: yuanmousaurus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/yuanmousaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

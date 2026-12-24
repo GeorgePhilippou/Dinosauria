@@ -36,7 +36,7 @@ sources:
     doi: 10.1080/14772019.2011.630927
   - cite: "Natural History Museum Dino Directory: marshosaurus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/marshosaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

@@ -38,7 +38,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/nanshiungosaurus.html"
   - cite: "PBDB: Nanshiungosaurus occurrences"
     url: "https://paleobiodb.org/navigator/?taxon_id=54831"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

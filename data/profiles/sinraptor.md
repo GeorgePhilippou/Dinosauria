@@ -1,6 +1,6 @@
 ---
 name: Sinraptor
-species: Sinraptor hepingensis
+species: Sinraptor dongi
 meaning: Chinese plunderer
 pronunciation: sien-rap-tor
 status: valid
@@ -39,41 +39,32 @@ sources:
     doi: 10.1080/14772019.2011.630927
   - cite: "Natural History Museum Dino Directory: sinraptor"
     url: "https://www.nhm.ac.uk/discover/dino-directory/sinraptor.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Sinraptor (meaning 'Chinese plunderer') was a large carnivorous theropod from the Late Jurassic of Xinjiang and Inner Mongolia, China. Nearly complete skeletons are known, and size estimates place it at about 7.6 metres in length, making it one of the largest predators of its time and place. Sinraptor is classified within Sinraptoridae, a family of allosauroid carnosaurs known primarily from China and thought to be closely related to or possibly synonymous with Metriacanthosauridae.
+Sinraptor was a large predatory theropod from the Late Jurassic of China.
 
-Named by Gao in 1992 (with fuller description by Currie and Zhao in 1993), Sinraptor hepingensis is one of the best-known large Jurassic theropods from Asia. It provides important data on allosauroid evolution outside of North America and helps demonstrate that a diverse radiation of large tetanuran predators occurred independently across different continents during the Jurassic. The well-preserved skulls reveal pathologies consistent with intraspecific combat or prey struggle, giving insights into sinraptorid behaviour.
+The genus rests mainly on the species S. dongi, known from a skeleton with an excellent skull.
 
 ## Anatomy & life
 
-Sinraptor was a large-bodied carnosaur reaching approximately 7.6 metres in length. The skull is elongated and bears numerous large, blade-like serrated teeth. The forelimbs, while shorter than those of some relatives, bore large recurved claws. The nearly complete skeletal material has allowed detailed biomechanical studies of predatory locomotion in this group.
-
-Examination of Sinraptor skulls has revealed healed bite marks and bone injuries consistent with biting by other individuals of similar size. This evidence is interpreted as the result of intraspecific combat — fights between Sinraptor individuals — or possibly feeding interactions at carcasses. Such pathologies offer rare direct evidence of dinosaur social and feeding behaviour.
+It was a two-legged carnivore. A 2020 study of its teeth found them broadly similar to those of Allosaurus, with blade-like, serrated side teeth suited to predation.
 
 ## Fossil record
 
-Sinraptor hepingensis was briefly named by Gao in 1992 and fully described by Philip Currie and Zhao Xijin in 1993 from specimens collected in Xinjiang during the Sino-Canadian Dinosaur Project in the late 1980s and early 1990s. A second species, S. dongi, was also described from Sichuan. The genus name reflects both its Chinese origin and its large predatory nature; the species name references Heping County in Xinjiang.
-
-Type species represented by a substantial skull and skeleton; second species by separate material.
-
-- The type species preserves an excellent skull and much of the postcranium.
-- Genus-level age and anatomy should not blend S. dongi and the debated combination S. hepingensis without qualification.
+S. dongi preserves the skull and much of the body. A second species from Sichuan, hepingensis, is based on separate material and less securely belongs here.
 
 ## Where it lived
 
-The holotype and primary referred specimens of Sinraptor were recovered from this Late Jurassic formation in the Junggar Basin, one of the richest Jurassic dinosaur sites in Asia.
-
-The upper Shishugou type horizon of S. dongi is Oxfordian, approximately 161-158 Ma. S. hepingensis should not extend the genus range automatically because its assignment remains disputed.
+S. dongi comes from the Shishugou Formation of Xinjiang.
 
 ## Classification
 
-Sinraptor belongs to Allosauroidea, the group that also includes the famous North American Allosaurus. Allosauroids were globally distributed during the Jurassic, and the Sinraptoridae represent a distinct Asian radiation. Their relationships to other allosauroids, including possible synonymy of Sinraptoridae with Metriacanthosauridae, remain under discussion.
+Sinraptor is an allosauroid in Metriacanthosauridae, a family also called Sinraptoridae.
 
 ## Open questions
 
-- The generic placement of S. hepingensis remains uncertain.
+- Whether hepingensis belongs in Sinraptor is unresolved.

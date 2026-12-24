@@ -40,7 +40,7 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38823"
   - cite: "Wikipedia: Nodosaurus"
     url: "https://en.wikipedia.org/wiki/Nodosaurus"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

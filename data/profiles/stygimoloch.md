@@ -48,42 +48,34 @@ sources:
     doi: 10.1080/02724634.1998.10011064
   - cite: "Natural History Museum Dino Directory: stygimoloch"
     url: "https://www.nhm.ac.uk/discover/dino-directory/stygimoloch.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Stygimoloch (meaning 'Styx demon') was a pachycephalosaurid dinosaur from the Late Cretaceous Hell Creek Formation of the western USA, living approximately 67–66 million years ago — right up to the end-Cretaceous mass extinction. It is distinguished by an array of prominent spikes and horns around the skull margin, combined with a moderately domed skull roof. Most current researchers consider Stygimoloch spinifer to represent a juvenile growth stage of the much larger Pachycephalosaurus wyomingensis rather than a distinct genus.
+Stygimoloch is a name for spiky-headed pachycephalosaur skulls from the latest Cretaceous of North America.
 
-Named by Galton and Sues in 1983, Stygimoloch had a relatively brief formal existence as a separate genus. The ontogenetic synonymy hypothesis, developed by Horner and Goodwin in 2009, proposes that the distinctive spiky morphology of Stygimoloch and the flat-headed Dracorex hogwartsia represent successively younger growth stages of Pachycephalosaurus. Under this model, the skull dome grows and the marginal spikes become proportionally smaller as the animal matures. This interpretation, while widely accepted, is still debated by some researchers.
+It is usually treated as a young Pachycephalosaurus. The page is kept because the name is familiar and one question about it is still open.
 
 ## Anatomy & life
 
-In 2009, Jack Horner and Mark Goodwin proposed that Stygimoloch, along with Dracorex hogwartsia, represented juvenile and sub-adult growth stages of Pachycephalosaurus, respectively. Their argument rested on the observation that bone texture in Stygimoloch specimens is immature, and that marginal cranial spikes are known to resorb and change during pachycephalosaur ontogeny. This hypothesis is now the dominant view, though some palaeontologists maintain that Stygimoloch may be a valid taxon.
-
-Whatever its ontogenetic status, Stygimoloch-grade individuals display a striking array of elongate squamosal spikes at the rear of the skull dome, a more modest dome height than adult Pachycephalosaurus, and smaller parietal nodes. This ornamentation was presumably used in intraspecific display or combat, consistent with the function proposed for pachycephalosaur cranial modification generally.
+The best skull has a long, narrow, high dome and a shelf at the back bearing three or four large horns among clusters of smaller nodes. A 1998 study judged the narrow dome poorly suited to head-butting and read the horns as display structures.
 
 ## Fossil record
 
-Stygimoloch spinifer was formally described by Peter Galton and Hans-Dieter Sues in 1983 from skull material collected from the Hell Creek Formation of Montana. The evocative name — combining the River Styx of Greek mythology with the Hebrew demon Moloch — references both the Hell Creek provenance and the fearsome array of cranial spikes. The species name spinifer means 'spine-bearing'.
-
-Partial skull roofs and skulls with domes and posterior spikes; no independent complete postcranial skeleton.
-
-- The holotype and referred material are incomplete skull roofs and skulls, not complete skeletons.
-- The best-preserved skull shows a small dome with long rear spikes.
-- Horner and Goodwin interpreted the porous, rapidly changing skull tissue as subadult anatomy between Dracorex-like juveniles and adult Pachycephalosaurus.
-- The page is retained to explain the familiar historical name and the continuing species-level question.
+The material consists of incomplete skulls and skull roofs. No separate body skeleton is known.
 
 ## Where it lived
 
-The Hell Creek Formation preserves the last known dinosaur community before the end-Cretaceous extinction, including Tyrannosaurus rex, Triceratops, Ankylosaurus, Edmontosaurus, and various small theropods. Stygimoloch or Pachycephalosaurus-grade individuals were among the smaller ornithischians in this famous terminal Cretaceous fauna.
+The skulls come from the Hell Creek and Lance formations of the western United States.
 
-The type and most referred specimens of Stygimoloch come from Maastrichtian Hell Creek Formation outcrops in eastern Montana.
+## Classification
 
-The relevant material is from latest Maastrichtian Hell Creek and equivalent deposits. Occurrence counts do not distinguish growth stages reliably.
+Horner and Goodwin found that the joint along the middle of the skull roof was still open and the bone still changing quickly, marks of a subadult. In their reading it is a stage between the Dracorex form and the adult Pachycephalosaurus.
 
 ## Open questions
 
-- The genus-level synonymy is well supported but not universally adopted in phylogenetic datasets.
-- Whether spinifer is merely an ontogenetic stage of P. wyomingensis or a second Pachycephalosaurus species remains unresolved.
+### A stage or a species?
+
+Whether spinifer is simply a growth stage of Pachycephalosaurus wyomingensis or a second species of Pachycephalosaurus is unresolved. Some analyses still treat Stygimoloch separately.

@@ -39,7 +39,7 @@ sources:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC4690359/"
   - cite: "Natural History Museum Dino Directory: yandusaurus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/yandusaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

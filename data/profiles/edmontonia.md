@@ -53,43 +53,30 @@ sources:
     url: "https://en.wikipedia.org/wiki/Edmontonia"
   - cite: "PBDB: Edmontonia occurrences"
     url: "https://paleobiodb.org/data1.2/occs/list.json?base_name=Edmontonia&show=loc,time,strat,ident,phylo"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Edmontonia was a large armoured nodosaurid dinosaur from the Late Cretaceous of western North America. Estimated at around 6–7 metres in length (though NHM lists specimens around 4 metres, possibly referring to smaller individuals), it was a quadrupedal herbivore covered in bony plates and spikes, including prominent shoulder spines that projected outward and forward. It is named after the Edmonton Formation of Alberta, where the first specimens were found.
-
-Edmontonia was described by Charles M. Sternberg in 1928 and belongs to Nodosauridae — armoured dinosaurs that, unlike ankylosaurs, lacked a tail club. Its fossils have been recovered across a broad geographic range from Alaska to Texas and from Alberta to Montana, suggesting it was a widespread and ecologically successful taxon. PBDB records 16 occurrences across the USA and Canada, placing it among the better-documented nodosaurids.
+Edmontonia was a large armoured dinosaur from the Late Cretaceous of western Canada.
 
 ## Anatomy & life
 
-Edmontonia was protected by a mosaic of bony osteoderms across its back, flanks, and tail, supplemented by large conical shoulder spines that projected forward and outward. These lateral spines are thought to have deterred predators or been used in intraspecific confrontations; their forward-angling would have been effective in a broadside defensive posture against a theropod attack.
-
-As a nodosaurid, Edmontonia was a committed herbivore with a narrow beaked snout suggesting selective low-browsing behaviour on ferns, cycads, and ground-level vegetation. Unlike ankylosaurids, nodosaurids relied entirely on passive armour and the spines for defence, lacking any active tail weapon. Edmontonia coexisted with hadrosaurs, ceratopsids, and tyrannosaurs across its range.
+It was a four-legged plant-eater with large shoulder spines and many other bony plates. Unlike ankylosaurids it had no tail club. Full armour restorations combine several individuals.
 
 ## Fossil record
 
-Edmontonia was described by Charles M. Sternberg in 1928, based on material from the Edmonton Formation (now largely reassigned to the Horseshoe Canyon Formation) of Alberta. Two species are recognised: E. longiceps and E. rugosidens, differing primarily in skull proportions and armour configuration. Sternberg's original description was part of a broader effort to document the diverse dinosaur fauna of the Edmonton Group.
-
-Diagnostic skull and several partial skeletons with osteoderms.
-
-- It lacked the bony tail club of ankylosaurids.
-- Large shoulder spines and other osteoderms are documented, but complete armour layouts combine multiple individuals.
-- E. rugosidens is commonly separated as Panoplosaurus or treated in other revised combinations rather than automatically included here.
+A skull and several partial skeletons with armour are known. Much material once assigned to Edmontonia belongs to other species or cannot be identified so precisely.
 
 ## Where it lived
 
-The primary Canadian locality; multiple specimens from this Campanian formation document both cranial and postcranial anatomy.
-
-Age tied to the Horseshoe Canyon Formation; species-level referral outside it requires direct anatomical support.
+Edmontonia longiceps comes from the Horseshoe Canyon Formation of Alberta.
 
 ## Classification
 
-Edmontonia is placed within Panoplosaurini, a clade that also includes Panoplosaurus. Nodosauridae and Ankylosauridae together form Ankylosauria, the armoured dinosaur group nested within Thyreophora. The distinction between the two families primarily rests on the presence (Ankylosauridae) or absence (Nodosauridae) of a bony tail club.
+It is a nodosaurid ankylosaur. The species rugosidens is often separated from it.
 
 ## Open questions
 
-- Historic referrals have mixed several nodosaurid taxa.
-- Armour arrangement and exact formation-level ranges remain incomplete.
+- Earlier referrals mixed several nodosaurids, so its limits in time and place are still incomplete.

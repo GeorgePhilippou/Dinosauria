@@ -34,7 +34,7 @@ sources:
     doi: 10.1098/rsos.252219
   - cite: "Natural History Museum Dino Directory: yimenosaurus"
     url: "https://www.nhm.ac.uk/discover/dino-directory/yimenosaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 

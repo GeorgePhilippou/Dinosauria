@@ -37,43 +37,30 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/mononykus.html"
   - cite: "PBDB: Mononykus occurrences"
     url: "https://paleobiodb.org/navigator/?taxon_id=53210"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Mononykus (meaning 'single claw') was a small alvarezsaurid theropod that lived during the Late Cretaceous, in what is now Mongolia. It is known from partial skeletal material recovered from the Nemegt and Djadokhta Formations of the Omnogovi region. Estimated at roughly 1 metre in length, it was a lightly built, ground-dwelling carnivore that walked on two legs.
+Mononykus was a small alvarezsaurid theropod from the Late Cretaceous of Mongolia. Its name means "single claw".
 
-Named by Perle, Norell, Chiappe and Clark in 1993, Mononykus is among the best-studied alvarezsaurids and has been central to debates about the relationship between birds and non-avian theropods. Its most distinctive feature is the extreme reduction of the forelimb to a single robust functional claw, thought to have been used for digging into insect nests. Its placement within Parvicursorinae makes it a key taxon for understanding the evolution of this unusual clade.
+It was first described by Perle Altangerel and colleagues in 1993 as a flightless bird.
 
 ## Anatomy & life
 
-The most striking feature of Mononykus is its forelimb: the radius and ulna are fused and very short, while digits II and III are vestigial, leaving only digit I as a powerful, stout claw. The hindlimbs are long and slender, consistent with a fast-running lifestyle. The skull was small and lightly built with relatively large eye sockets.
+The forelimb was very short and powerful, with one dominant working finger. One proposal is that it broke open insect nests, but this is a hypothesis about function, not something observed.
 
-Palaeontological consensus regards Mononykus as a carnivore, most plausibly specialised for breaking open termite mounds or similar colonial insect nests — a diet analogous to modern anteaters. PBDB ecospace data categorises it as ground-dwelling and solitary. It inhabited the arid-to-semi-arid environments of Late Cretaceous central Asia.
+Its head and body covering are inferred from related alvarezsaurs.
 
 ## Fossil record
 
-Mononykus was described in 1993 by Perle, Norell, Chiappe and Clark on the basis of partial skeletons from Mongolia. The genus name means 'single claw' in Greek, referring to the animal's dramatically reduced forelimb ending in one large functional digit. Earlier material had been referred to 'Mononychus' but that name was preoccupied, leading to the amended spelling.
-
-One incomplete postcranial skeleton with diagnostic forelimbs and hindlimb material.
-
-- Its very short, powerful forelimb bears one dominant functional digit.
-- The specialised arm is directly preserved, but proposed use in opening insect nests remains a functional hypothesis.
-- The skull, diet and external covering are inferred mainly from other alvarezsaurs.
+The main specimen is an incomplete postcranial skeleton, lacking a skull,, preserving the distinctive forelimbs and parts of the hindlimbs.
 
 ## Where it lived
 
-Rich Late Cretaceous site that has yielded partial Mononykus skeletal material alongside numerous other theropods.
-
-The holotype is from the Maastrichtian Nemegt Formation; older intervals should not be added from relatives.
+It comes from the Nemegt Formation of the Gobi Desert.
 
 ## Classification
 
-When first described, Mononykus was controversially proposed as a flightless bird more derived than Archaeopteryx, sparking intense debate about the bird–dinosaur boundary. Subsequent cladistic analyses placed it firmly within Alvarezsauridae, a clade of maniraptorans, and it is no longer considered a flightless bird. Nevertheless, the controversy spurred important work clarifying the characters that diagnose Avialae.
-
-## Open questions
-
-- No skull is known for the holotype.
-- Forelimb function and diet are not directly demonstrated.
+Mononykus belongs to Alvarezsauridae, now generally placed among non-avian theropods rather than birds.

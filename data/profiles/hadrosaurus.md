@@ -44,41 +44,28 @@ sources:
     url: "https://paleobiodb.org/navigator/?taxon_id=38762"
   - cite: "NHM: Hadrosaurus profile"
     url: "https://www.nhm.ac.uk/discover/dino-directory/hadrosaurus.html"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
 ## Overview
 
-Hadrosaurus (meaning 'big lizard' or 'bulky lizard') was a large herbivorous hadrosaur from the Late Cretaceous of eastern North America, living approximately 78–74 million years ago. The type species, Hadrosaurus foulkii, is known from the Woodbury Formation of New Jersey and is estimated to have reached about 9 metres in length. It was a bipedally capable ornithopod that used a toothless beak to crop vegetation and possessed the battery of grinding teeth characteristic of hadrosaurs. Large theropods and giant crocodilians would likely have been among its predators.
+Hadrosaurus was a duck-billed dinosaur from the Late Cretaceous of New Jersey.
 
-Hadrosaurus holds exceptional historical significance as the first hadrosaur ever formally named, described by Joseph Leidy in 1858. It was also the first reasonably complete dinosaur skeleton discovered in North America and played a pivotal role in early dinosaur palaeontology, including the first life-size skeletal mount of any dinosaur. The genus is placed within Hadrosaurinae and is related to genera such as Gryposaurus. However, because no skull has been found for Hadrosaurus, many anatomical details of its head remain inferred from relatives.
+Its skeleton was the first mounted dinosaur skeleton displayed to the public, and the animal gives its name to the hadrosaurids.
 
 ## Anatomy & life
 
-Hadrosaurus reached an estimated 9 metres in length and possessed the characteristic hadrosaur dental battery — hundreds of tightly packed teeth forming a grinding surface for processing tough plant material. It could walk on two or four legs and cropped vegetation with its broad, toothless beak. Without a skull, reconstruction of the head relies on closely related genera such as Gryposaurus.
-
-As the first named hadrosaur, Hadrosaurus is the namesake genus of the family Hadrosauridae, one of the most successful dinosaur groups of the Late Cretaceous. Its early discovery and mounting helped establish public and scientific interest in dinosaur palaeontology in the nineteenth century. New Jersey declared Hadrosaurus foulkii its state fossil in 1991.
+It was a large plant-eater that could move on two legs or four, as other hadrosaurids did. The appearance of its head is unknown.
 
 ## Fossil record
 
-Hadrosaurus foulkii was formally described in 1858 by Joseph Leidy from a partial skeleton unearthed in Haddonfield, New Jersey, originally discovered by William Parker Foulke, after whom the species is named. It was the first hadrosaur named and the first reasonably complete dinosaur skeleton mounted for public display in North America, with a cast exhibited at the Academy of Natural Sciences in Philadelphia from 1868. The absence of cranial material in the holotype means the animal's head remains poorly understood for this genus specifically.
-
-One diagnostic incomplete postcranial skeleton lacking a skull.
-
-- The holotype was the first mounted dinosaur skeleton displayed to the public, but it is far from complete.
-- No skull is preserved with the type.
-- It was a large herbivore capable of bipedal and quadrupedal locomotion, as inferred from hadrosaurid anatomy.
+The type is one incomplete skeleton with vertebrae, pelvis and limb bones but no skull.
 
 ## Where it lived
 
-During the Campanian, the eastern coast of North America was a mosaic of coastal plain, river delta, and shallow marine environments. Hadrosaurus lived in this low-lying, subtropical setting near what is now New Jersey. Large theropods and substantial crocodilians inhabited the same region, providing ecological context for understanding predation pressures on large herbivores.
+It was found in the Woodbury Formation of New Jersey.
 
-The Haddonfield, New Jersey locality where the holotype of Hadrosaurus foulkii was excavated in 1858, the first reasonably complete dinosaur skeleton found in North America.
+## Classification
 
-The type specimen comes from the late Campanian Woodbury Formation.
-
-## Open questions
-
-- The skull is unknown and the skeleton is incomplete.
-- Its exact position near the base of Saurolophinae varies among analyses.
+It is usually placed near the base of Saurolophinae, the branch of hadrosaurids without hollow crests, though its exact position varies between analyses.

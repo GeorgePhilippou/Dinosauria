@@ -35,7 +35,7 @@ sources:
     url: "https://www.nhm.ac.uk/discover/dino-directory/pantydraco.html"
   - cite: "PBDB: Pantydraco occurrences"
     url: "https://paleobiodb.org/navigator/?taxon_id=117152"
-reviewed: 2026-07-16
+reviewed: 2026-12-24
 tier: drafted
 ---
 
